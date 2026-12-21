@@ -1,48 +1,76 @@
 ---
 import { site, url } from "../lib/i18n";
 import Icon from "./Icon.astro";
+import Logo from "./Logo.astro";
 import T from "./T.astro";
 
-const { nav, company, quoteCta } = site;
+const { nav, contact, quoteCta } = site;
 const current = Astro.url.pathname.replace(/\/$/, "");
 
 function isActive(href: string): boolean {
   const target = url(href).replace(/\/$/, "");
-  return current === target;
+  return current === target || (href !== "/" && current.startsWith(`${target}/`));
 }
+
+const quoteActive = isActive(quoteCta.href);
+const topItems = [
+  { icon: "location", label: contact.location, href: contact.mapUrl, external: true },
+  { icon: "mail", text: contact.email, href: `mailto:${contact.email}` },
+  { icon: "phone", text: contact.phone, href: `https://wa.me/${contact.phoneRaw}`, external: true },
+];
 ---
 
-<header class="border-line sticky top-0 z-50 border-b bg-white/90 backdrop-blur">
-  <div class="container-wide flex h-16 items-center justify-between">
-    <a href={url("/")} class="flex items-center gap-2.5">
-      <span
-        class="bg-brand-500 font-display flex h-9 items-center justify-center rounded-lg px-2 text-base font-bold tracking-tight text-white"
-        >HAX</span
-      >
-      <span class="leading-tight">
-        <span class="font-display text-brand-700 block text-sm font-bold tracking-wide uppercase"
-          >{company.shortName.en}</span
-        >
-        <span class="text-muted block text-xs">
-          <span lang="zh">{company.shortName.zh}五金塑胶</span><span lang="en"
-            >Hardware &amp; Plastic</span
-          >
-        </span>
+<div class="bg-brand-900 text-brand-100/85 hidden md:block">
+  <div class="container-wide flex h-9 items-center justify-between text-xs">
+    <ul class="flex items-center gap-6">
+      {
+        topItems.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noopener" : undefined}
+              class="hover:text-ember-300 inline-flex items-center gap-1.5 transition-colors"
+            >
+              <Icon name={item.icon} class="text-ember-400 h-3.5 w-3.5" />
+              {item.label ? <T text={item.label} /> : item.text}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="hidden items-center gap-1.5 lg:inline-flex">
+      <span class="relative flex h-2 w-2">
+        <span class="bg-spark-400 absolute inline-flex h-full w-full rounded-full opacity-60"
+        ></span>
+        <span class="bg-spark-400 relative inline-flex h-2 w-2 rounded-full"></span>
       </span>
+      <T text={contact.hours} />
+    </p>
+  </div>
+</div>
+
+<header
+  data-site-header
+  class="group/header border-line sticky top-0 z-50 border-b bg-white/88 backdrop-blur-xl transition-shadow duration-300 data-[scrolled]:shadow-[0_14px_40px_-28px_rgb(10_31_77/0.55)]"
+>
+  <div
+    class="container-wide flex h-[4.5rem] items-center justify-between gap-6 transition-[height] duration-300 group-data-[scrolled]/header:h-16"
+  >
+    <a href={url("/")} class="shrink-0" aria-label="He An Xin Plastic — Home">
+      <Logo />
     </a>
 
-    <!-- Desktop nav -->
     <nav class="hidden items-center gap-0.5 min-[1180px]:flex" aria-label="Primary">
       {
         nav.map((item) => (
           <a
             href={url(item.href)}
             aria-current={isActive(item.href) ? "page" : undefined}
-            class={`relative rounded-md px-2.5 py-2 text-[13px] font-medium transition-colors ${
-              isActive(item.href)
-                ? "text-brand-700 after:bg-ember-500 after:absolute after:right-2.5 after:bottom-0 after:left-2.5 after:h-0.5"
-                : "text-ink hover:text-brand-600 hover:bg-brand-50/60"
-            }`}
+            class:list={[
+              "nav-link relative rounded-md px-2.5 py-2 text-[13.5px] font-medium transition-colors xl:px-3",
+              isActive(item.href) ? "text-brand-700" : "text-ink hover:text-brand-500",
+            ]}
           >
             <T text={item.label} />
           </a>
@@ -50,14 +78,7 @@ function isActive(href: string): boolean {
       }
     </nav>
 
-    <div class="hidden items-center gap-2 min-[1180px]:flex">
-      <a
-        href={url(quoteCta.href)}
-        class="bg-ember-500 hover:bg-ember-600 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white transition hover:-translate-y-0.5"
-      >
-        <T text={quoteCta.label} />
-        <Icon name="arrowRight" class="h-4 w-4" />
-      </a>
+    <div class="hidden items-center gap-2.5 min-[1180px]:flex">
       <button
         type="button"
         data-lang-toggle
@@ -67,12 +88,20 @@ function isActive(href: string): boolean {
         <Icon name="globe" class="h-4 w-4" />
         <span lang="zh">EN</span><span lang="en">中文</span>
       </button>
+      <a
+        href={url(quoteCta.href)}
+        aria-current={quoteActive ? "page" : undefined}
+        class="btn btn-solid px-5 py-2.5"
+      >
+        <T text={quoteCta.label} />
+        <Icon name="arrowRight" class="h-4 w-4" />
+      </a>
     </div>
 
     <!-- Mobile menu (pure CSS, no JS) -->
-    <details class="group relative min-[1180px]:hidden">
+    <details class="group min-[1180px]:hidden">
       <summary
-        class="text-brand-700 flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-md"
+        class="text-brand-700 flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-md"
         aria-label="Menu"
       >
         <svg
@@ -88,52 +117,92 @@ function isActive(href: string): boolean {
         </svg>
       </summary>
       <nav
-        class="border-line absolute right-0 mt-2 w-[min(22rem,calc(100vw-2.5rem))] rounded-[var(--radius-card)] border bg-white p-2 shadow-[var(--shadow-card)]"
+        class="mobile-menu border-line absolute inset-x-0 top-full max-h-[calc(100svh-4rem)] overflow-y-auto border-b bg-white p-4 shadow-[var(--shadow-card)]"
         aria-label="Mobile"
       >
-        {
-          nav.map((item) => (
-            <a
-              href={url(item.href)}
-              aria-current={isActive(item.href) ? "page" : undefined}
-              class={`block rounded-md px-3 py-2 text-sm font-medium ${
-                isActive(item.href) ? "text-brand-600 bg-brand-50" : "text-ink hover:bg-brand-50/60"
-              }`}
-            >
-              <T text={item.label} />
-            </a>
-          ))
-        }
-        <a
-          href={url(quoteCta.href)}
-          class="bg-ember-500 mt-1 flex items-center justify-between rounded-md px-3 py-2 text-sm font-semibold text-white"
-        >
-          <T text={quoteCta.label} />
-          <Icon name="arrowRight" class="h-4 w-4" />
-        </a>
-        <button
-          type="button"
-          data-lang-toggle
-          class="text-brand-700 hover:bg-brand-50 mt-1 flex w-full items-center gap-1.5 rounded-md px-3 py-2 text-sm font-semibold"
-        >
-          <Icon name="globe" class="h-4 w-4" />
-          <span lang="zh">Switch to English</span><span lang="en">切换为中文</span>
-        </button>
+        <div class="mx-auto grid max-w-md gap-1">
+          {
+            nav.map((item, index) => (
+              <a
+                href={url(item.href)}
+                style={`--i:${index}`}
+                aria-current={isActive(item.href) ? "page" : undefined}
+                class:list={[
+                  "mobile-menu__item flex items-center justify-between rounded-md px-3 py-3 text-base font-medium",
+                  isActive(item.href)
+                    ? "text-brand-700 bg-brand-50"
+                    : "text-ink hover:bg-brand-50/60",
+                ]}
+              >
+                <T text={item.label} />
+                <Icon name="chevronRight" class="text-brand-300 h-4 w-4" />
+              </a>
+            ))
+          }
+          <a
+            href={url(quoteCta.href)}
+            style={`--i:${nav.length}`}
+            class="btn btn-ember mobile-menu__item mt-2 justify-between"
+          >
+            <T text={quoteCta.label} />
+            <Icon name="arrowRight" class="h-4 w-4" />
+          </a>
+          <button
+            type="button"
+            data-lang-toggle
+            style={`--i:${nav.length + 1}`}
+            class="text-brand-700 hover:bg-brand-50 mobile-menu__item mt-1 flex w-full items-center gap-1.5 rounded-md px-3 py-3 text-sm font-semibold"
+          >
+            <Icon name="globe" class="h-4 w-4" />
+            <span lang="zh">Switch to English</span><span lang="en">切换为中文</span>
+          </button>
+        </div>
       </nav>
     </details>
   </div>
 </header>
 
 <style>
-  details[open] > nav {
-    animation: mobile-menu-in 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
-    transform-origin: top right;
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    inset: auto 0.75rem 0.2rem;
+    height: 2px;
+    background: var(--color-ember-500);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s var(--ease-out-expo);
+  }
+
+  .nav-link:hover::after,
+  .nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
+  }
+
+  details[open] > .mobile-menu {
+    animation: mobile-menu-in 0.3s var(--ease-out-expo) both;
+  }
+
+  details[open] .mobile-menu__item {
+    animation: mobile-item-in 0.5s var(--ease-out-expo) both;
+    animation-delay: calc(var(--i, 0) * 45ms + 60ms);
   }
 
   @keyframes mobile-menu-in {
     from {
       opacity: 0;
-      transform: translateY(-6px) scale(0.985);
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes mobile-item-in {
+    from {
+      opacity: 0;
+      transform: translateX(-12px);
     }
     to {
       opacity: 1;
@@ -142,7 +211,8 @@ function isActive(href: string): boolean {
   }
 
   @media (prefers-reduced-motion: reduce) {
-    details[open] > nav {
+    details[open] > .mobile-menu,
+    details[open] .mobile-menu__item {
       animation: none;
     }
   }

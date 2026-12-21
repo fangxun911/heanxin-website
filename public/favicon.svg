@@ -1,13 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="12" fill="#1a3a8f" />
-  <text
-    x="50%"
-    y="54%"
-    dominant-baseline="middle"
-    text-anchor="middle"
-    font-family="'Outfit', system-ui, sans-serif"
-    font-size="24"
-    font-weight="800"
-    letter-spacing="-1"
-    fill="#ffffff">HAX</text>
+<svg
+  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#0a1f4d"/>
+  <g transform="translate(0 3)" fill="#ffffff">
+    <path d="M2 3h7v12h6V3h7v34h-7V23H9v14H2z"/>
+    <path fill-rule="evenodd" d="M24.5 37 33 3h4l8.5 34h-7l-1.4-6h-4.2l-1.4 6zM35 14.5 32.9 24h4.2z"/>
+  </g>
+  <rect x="4" y="43" width="40" height="2" rx="1" fill="#f97316"/>
 </svg>

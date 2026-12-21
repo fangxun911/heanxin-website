@@ -12,7 +12,8 @@ interface ImageAsset {
 
 interface Props {
   image: ImageAsset;
-  aspect?: "auto" | "square" | "video" | "wide" | "banner" | "portrait";
+  aspect?: "auto" | "square" | "video" | "photo" | "wide" | "banner" | "cinema" | "portrait";
+  bg?: "surface" | "white" | "none";
   class?: string;
   imgClass?: string;
   loading?: "lazy" | "eager";
@@ -25,6 +26,7 @@ interface Props {
 const {
   image,
   aspect = "auto",
+  bg = "surface",
   class: className = "",
   imgClass = "",
   loading = "lazy",
@@ -38,22 +40,25 @@ const aspectClass = {
   auto: "",
   square: "aspect-square",
   video: "aspect-video",
+  photo: "aspect-[4/3]",
   wide: "aspect-[16/7]",
   banner: "aspect-[16/9]",
+  cinema: "aspect-[21/9]",
   portrait: "aspect-[4/5]",
 }[aspect];
+const bgClass = { surface: "bg-surface", white: "bg-white", none: "" }[bg];
 
 const fitClass = fit === "contain" ? "object-contain" : "object-cover";
 const loadingValue = priority ? "eager" : loading;
 const fetchPriority = priority ? "high" : undefined;
-const alt = `${image.alt.en} / ${image.alt.zh}`;
+const alt = image.alt.zh;
 const source = resolveImage(image.src);
 const outputWidths = responsiveWidths(source, widths);
 const outputWidth = outputWidths.at(-1) ?? source.width;
 const outputHeight = Math.round((outputWidth / source.width) * source.height);
 ---
 
-<div class:list={["bg-surface relative overflow-hidden", aspectClass, className]}>
+<div class:list={[bgClass, "relative overflow-hidden", aspectClass, className]}>
   <Picture
     src={source}
     formats={["avif"]}
@@ -62,6 +67,8 @@ const outputHeight = Math.round((outputWidth / source.width) * source.height);
     width={outputWidth}
     height={outputHeight}
     alt={alt}
+    data-alt-en={image.alt.en}
+    data-alt-zh={image.alt.zh}
     loading={loadingValue}
     decoding="async"
     fetchpriority={fetchPriority}

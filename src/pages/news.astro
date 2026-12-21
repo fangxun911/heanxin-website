@@ -1,33 +1,25 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import NewsSearch from "../components/NewsSearch.astro";
-import SectionHeader from "../components/SectionHeader.astro";
+import NewsExplorer from "../components/NewsExplorer.astro";
+import PageHero from "../components/PageHero.astro";
+import media from "../content/media.json";
 import news from "../content/news.json";
+
+const assets = media.assetMap;
 ---
 
-<BaseLayout
-  title="新闻资讯"
-  description="禾安鑫新闻资讯提供塑胶注塑、材料选择、电子外壳选材、定制塑胶项目启动和模具开发流程等制造知识。"
->
-  <section class="container-page py-12 sm:py-14">
-    <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
-      <SectionHeader
-        title={news.header.title}
-        subtitle={news.header.subtitle}
-        as="h1"
-        align="left"
-        size="page"
-      />
-      <p
-        class="font-display text-brand-100 hidden text-right text-[8rem] leading-none font-semibold lg:block"
-        aria-hidden="true"
-      >
-        {String(news.articles.length).padStart(2, "0")}
-      </p>
-    </div>
-  </section>
-
-  <section class="container-page pb-14 sm:pb-16">
-    <NewsSearch articles={news.articles} />
+<BaseLayout title={news.seo.title} description={news.seo.description} keywords={news.seo.keywords}>
+  <PageHero
+    title={news.hero.title}
+    subtitle={news.hero.subtitle}
+    image={assets[news.hero.image]}
+    position="50% 40%"
+    breadcrumb={[
+      { label: { en: "Home", zh: "首页" }, href: "/" },
+      { label: news.hero.title },
+    ]}
+  />
+  <section class="container-wide py-16 lg:py-20">
+    <NewsExplorer />
   </section>
 </BaseLayout>

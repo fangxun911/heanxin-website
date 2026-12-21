@@ -1,11 +1,238 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import CapabilitiesPage from "../components/CapabilitiesPage.astro";
+import CtaBand from "../components/CtaBand.astro";
+import IconFeatureCard from "../components/IconFeatureCard.astro";
+import Icon from "../components/Icon.astro";
+import PageHero from "../components/PageHero.astro";
+import ProcessSteps from "../components/ProcessSteps.astro";
+import ResponsiveImage from "../components/ResponsiveImage.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import SectionNav from "../components/SectionNav.astro";
+import StatStrip from "../components/StatStrip.astro";
+import T from "../components/T.astro";
+import capabilities from "../content/capabilities.json";
+import media from "../content/media.json";
+
+const assets = media.assetMap;
+const navItems = capabilities.items.map((item) => ({
+  id: item.id,
+  no: item.no,
+  label: item.title,
+}));
 ---
 
 <BaseLayout
-  title="制造能力"
-  description="禾安鑫提供塑胶注塑生产、塑胶模具设计制造、嵌件注塑、产品组装、OEM / ODM 定制和品质控制，支持从图纸到量产交付。"
+  title={capabilities.seo.title}
+  description={capabilities.seo.description}
+  keywords={capabilities.seo.keywords}
 >
-  <CapabilitiesPage />
+  <PageHero
+    overlap
+    title={capabilities.hero.title}
+    subtitle={capabilities.hero.subtitle}
+    image={assets[capabilities.hero.image]}
+    ctas={capabilities.hero.ctas}
+    breadcrumb={[
+      { label: { en: "Home", zh: "首页" }, href: "/" },
+      { label: { en: "Capabilities", zh: "制造能力" } },
+    ]}
+  />
+  <StatStrip overlap items={capabilities.stats} />
+  <div class="h-14"></div>
+  <SectionNav items={navItems} label={capabilities.indexLabel.en} />
+
+  {
+    capabilities.items.map((item, index) => {
+      const reverse = index % 2 === 1;
+      return (
+        <section
+          id={item.id}
+          class:list={[
+            "border-line scroll-mt-32 border-b py-16 lg:py-24",
+            reverse && "bg-surface/70",
+          ]}
+        >
+          <div class="container-page grid gap-12 lg:grid-cols-12 lg:items-center xl:gap-16">
+            <div
+              data-reveal={reverse ? "right" : "left"}
+              class:list={["lg:col-span-6", reverse && "lg:order-2"]}
+            >
+              <div class="flex items-end gap-4">
+                <span
+                  class="font-display text-outline text-8xl leading-none font-bold select-none"
+                  aria-hidden="true"
+                >
+                  {item.no}
+                </span>
+                <span class="bg-brand-500 mb-3 inline-flex h-12 w-12 items-center justify-center rounded-lg text-white">
+                  <Icon name={item.icon} class="h-6 w-6" />
+                </span>
+              </div>
+              <h2 class="font-display text-brand-700 mt-2 text-3xl leading-tight font-bold sm:text-4xl">
+                <T text={item.title} />
+              </h2>
+              <p class="text-ember-700 mt-2 text-lg font-semibold">
+                <T text={item.subtitle} />
+              </p>
+              <div class="accent-bar mt-4" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </div>
+              <p class="text-muted mt-6 text-lg leading-relaxed">
+                <T text={item.intro} />
+              </p>
+
+              {item.listTitle && (
+                <p class="text-brand-700 mt-6 text-sm font-semibold">
+                  <T text={item.listTitle} />
+                </p>
+              )}
+              {item.list && (
+                <ul class="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+                  {item.list.map((entry) => (
+                    <li class="text-ink flex items-start gap-2.5">
+                      <Icon name="check" class="text-ember-600 mt-1 h-4 w-4 shrink-0" />
+                      <T text={entry} />
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              {item.checks && (
+                <ol class="mt-4 space-y-3">
+                  {item.checks.map((check, checkIndex) => (
+                    <li class="border-line flex gap-4 rounded-lg border bg-white p-4 shadow-sm">
+                      <span class="bg-brand-500 font-display inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white">
+                        {checkIndex + 1}
+                      </span>
+                      <div>
+                        <p class="font-display text-brand-700 font-semibold">
+                          <T text={check.title} />
+                        </p>
+                        <p class="text-muted mt-1 text-sm">
+                          <T text={check.desc} />
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              )}
+
+              {item.note && (
+                <div class="border-ember-500 bg-ember-50 mt-7 rounded-r-lg border-l-4 px-5 py-4">
+                  {item.note.title && (
+                    <p class="text-ember-700 text-sm font-bold">
+                      <T text={item.note.title} />
+                    </p>
+                  )}
+                  {item.note.text && (
+                    <p class="text-ink mt-1 leading-relaxed">
+                      <T text={item.note.text} />
+                    </p>
+                  )}
+                  {item.note.list && (
+                    <ul class="mt-2 flex flex-wrap gap-2">
+                      {item.note.list.map((entry) => (
+                        <li class="text-brand-700 rounded-full bg-white px-3 py-1 text-sm font-medium">
+                          <T text={entry} />
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              )}
+            </div>
+
+            <div
+              data-reveal={reverse ? "left" : "right"}
+              class:list={["lg:col-span-6", reverse && "lg:order-1"]}
+            >
+              <div class="relative">
+                <span
+                  class:list={[
+                    "border-brand-200 absolute -top-3 h-24 w-24 border-t-2",
+                    reverse ? "-left-3 border-l-2" : "-right-3 border-r-2",
+                  ]}
+                  aria-hidden="true"
+                />
+                {item.images ? (
+                  <div class="grid grid-cols-2 gap-3">
+                    {item.images.map((id) => (
+                      <div class="group overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-card)]">
+                        <div class="img-zoom">
+                          <ResponsiveImage
+                            image={assets[id]}
+                            aspect="square"
+                            sizes="(min-width: 1024px) 24vw, 46vw"
+                            widths={[320, 480, 640, 800]}
+                          />
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ) : (
+                  <div class="group overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-lift)]">
+                    <div class="img-zoom">
+                      <ResponsiveImage
+                        image={assets[item.image]}
+                        aspect="photo"
+                        sizes="(min-width: 1024px) 46vw, 100vw"
+                        widths={[480, 768, 1024, 1448]}
+                      />
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    })
+  }
+
+  <section class="bg-deep relative overflow-hidden py-20 text-white lg:py-24">
+    <div class="bg-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true"></div>
+    <div class="container-wide relative">
+      <SectionHeader
+        eyebrow={capabilities.process.eyebrow}
+        title={capabilities.process.title}
+        tone="dark"
+      />
+      <div class="mt-14">
+        <ProcessSteps steps={capabilities.process.steps} tone="dark" />
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-deep relative overflow-hidden py-20 text-white lg:py-24">
+    <div class="bg-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true"></div>
+    <div class="container-wide relative">
+      <SectionHeader
+        eyebrow={capabilities.advantages.eyebrow}
+        title={capabilities.advantages.title}
+        tone="dark"
+      />
+      <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5">
+        {
+          capabilities.advantages.items.map((item, index) => (
+            <IconFeatureCard
+              variant="dark"
+              icon={item.icon}
+              title={item.title}
+              desc={item.desc}
+              number={String(index + 1).padStart(2, "0")}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    title={capabilities.cta.title}
+    desc={capabilities.cta.desc}
+    primary={capabilities.cta.primary}
+    secondary={capabilities.cta.secondary}
+  />
 </BaseLayout>

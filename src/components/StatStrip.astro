@@ -1,0 +1,57 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import Icon from "./Icon.astro";
+import T from "./T.astro";
+
+interface Stat {
+  /** Numeric value animated by motion.ts; omit for text-only stats. */
+  value?: number;
+  suffix?: string;
+  text?: LocalizedText;
+  label: LocalizedText;
+  icon?: string;
+}
+
+interface Props {
+  items: Stat[];
+  overlap?: boolean;
+}
+
+const { items, overlap = false } = Astro.props;
+---
+
+<section class:list={["relative z-10", overlap && "-mt-16 sm:-mt-20"]}>
+  <div class="container-wide">
+    <ul
+      data-reveal="scale"
+      class="border-line bg-line grid gap-px overflow-hidden rounded-[var(--radius-card)] border shadow-[var(--shadow-lift)] sm:grid-cols-2 lg:grid-cols-4"
+    >
+      {
+        items.map((item) => (
+          <li class="group spotlight flex items-center gap-4 bg-white px-6 py-6 sm:py-7">
+            {item.icon && (
+              <span class="bg-brand-50 text-brand-500 group-hover:bg-ember-500 group-hover:text-brand-900 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full transition-colors duration-300">
+                <Icon name={item.icon} class="h-6 w-6" />
+              </span>
+            )}
+            <div class="min-w-0">
+              <p class="font-display text-brand-700 flex items-baseline text-3xl leading-none font-bold sm:text-4xl">
+                {item.value !== undefined ? (
+                  <>
+                    <span data-count={item.value}>{item.value.toLocaleString("en-US")}</span>
+                    {item.suffix && <span class="text-ember-600">{item.suffix}</span>}
+                  </>
+                ) : (
+                  item.text && <T text={item.text} />
+                )}
+              </p>
+              <p class="text-muted mt-2 text-sm leading-snug font-medium">
+                <T text={item.label} />
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

@@ -1,290 +1,561 @@
 {
-  "header": {
-    "eyebrow": { "en": "Materials & Finishes", "zh": "材料与工艺" },
+  "seo": {
+    "title": "Plastic Materials & Selection | ABS, PC, PC+ABS, PP, PA, PMMA Injection Molding",
+    "description": "He An Xin Plastic helps you select the right engineering plastic — ABS, PC, PC+ABS, PP, PA (Nylon) or PMMA — and combines material knowledge with mold making and injection molding for custom plastic components.",
+    "keywords": [
+      "plastic materials selection",
+      "engineering plastic injection molding",
+      "ABS plastic parts manufacturer",
+      "PC plastic injection molding",
+      "custom plastic components China"
+    ]
+  },
+  "hero": {
     "title": {
-      "en": "Built from the right material.",
-      "zh": "从选对材料开始。"
+      "en": "Plastic Materials & Selection",
+      "zh": "塑胶材料与选型"
     },
     "subtitle": {
-      "en": "Match resin performance with the right surface process to make every part work better, look sharper and stay cost-effective.",
-      "zh": "让材料性能与表面工艺精准匹配，让每一个零件更好用、更好看，也更具成本效率。"
+      "en": "Selecting the right plastic material is essential for product performance, durability, and production stability. We provide professional material recommendations based on product requirements, application environments, and manufacturing needs.",
+      "zh": "选择合适的塑胶材料对于产品性能、耐用性和生产稳定性非常重要。我们根据客户产品要求、使用环境及生产需求，为客户提供专业的材料选择建议。"
     },
-    "primaryCta": { "en": "Explore materials", "zh": "浏览材料" },
-    "secondaryCta": { "en": "Discuss a project", "zh": "沟通项目" },
-    "materialCount": { "en": "Material routes", "zh": "材料路线" },
-    "processCount": { "en": "Finishing options", "zh": "表面工艺" },
-    "signalLabel": { "en": "Material signal map", "zh": "材料信号图" },
-    "signalCenter": {
-      "en": "Performance\nAppearance\nCost",
-      "zh": "性能\n外观\n成本"
-    }
+    "image": "injection-workshop",
+    "ctas": [
+      {
+        "label": {
+          "en": "Explore Materials",
+          "zh": "了解材料"
+        },
+        "href": "#materials",
+        "icon": "layers",
+        "variant": "ember"
+      },
+      {
+        "label": {
+          "en": "Get A Quote",
+          "zh": "获取报价"
+        },
+        "href": "/get-a-quote",
+        "variant": "ghost"
+      }
+    ],
+    "floating": ["material-abs", "material-pc-abs", "material-pa"]
   },
-  "marquee": {
-    "label": { "en": "Material and process index", "zh": "材料与工艺索引" }
-  },
-  "materialsSection": {
-    "eyebrow": { "en": "01 · Resin library", "zh": "01 · 材料实验室" },
-    "title": { "en": "Start with what the part needs to do", "zh": "先从零件要做什么出发" },
-    "subtitle": {
-      "en": "Strength, clarity, wear resistance or safety — each resin route is selected around the real application, not a one-size-fits-all list.",
-      "zh": "强度、透明度、耐磨性或安全要求——我们从真实应用出发匹配材料，而不是套用单一答案。"
+  "materials": {
+    "eyebrow": {
+      "en": "Materials",
+      "zh": "常用材料"
     },
-    "itemLabel": { "en": "Resin route", "zh": "材料路线" },
-    "countLabel": { "en": "routes ready to compare", "zh": "条路线可供比较" }
-  },
-  "materials": [
-    {
-      "no": "01",
-      "title": { "en": "ABS", "zh": "ABS" },
-      "desc": {
-        "en": "Good impact resistance and easy finishing, widely used for electronic housings, small appliance parts and general plastic components.",
-        "zh": "抗冲击性能和加工性能较好，适用于电子产品外壳、小家电配件及通用塑胶零部件。"
-      },
-      "imageAlt": { "en": "ABS resin and molded part sample", "zh": "ABS 原料与注塑件样品" },
-      "tags": [
-        { "en": "Impact resistant", "zh": "抗冲击" },
-        { "en": "Easy finishing", "zh": "易后处理" }
-      ]
-    },
-    {
-      "no": "02",
-      "title": { "en": "PC", "zh": "PC" },
-      "desc": {
-        "en": "High strength, optical clarity and impact resistance for transparent covers, protective windows and demanding structural parts.",
-        "zh": "强度高、透明性好且抗冲击，适用于透明罩、防护窗口及高要求结构件。"
-      },
-      "imageAlt": { "en": "PC transparent molded part sample", "zh": "PC 透明注塑件样品" },
-      "tags": [
-        { "en": "High strength", "zh": "高强度" },
-        { "en": "Optical clarity", "zh": "高透明" }
-      ]
-    },
-    {
-      "no": "03",
-      "title": { "en": "PC+ABS", "zh": "PC+ABS" },
-      "desc": {
-        "en": "Balances PC strength with ABS moldability, commonly used in electronic housings, automotive plastic parts and industrial components.",
-        "zh": "结合 PC 强度与 ABS 加工性，常用于电子外壳、汽车塑胶件和工业塑胶零部件。"
-      },
-      "imageAlt": { "en": "PC and ABS blend molded housing sample", "zh": "PC+ABS 合金外壳样品" },
-      "tags": [
-        { "en": "Balanced", "zh": "性能均衡" },
-        { "en": "Housing ready", "zh": "适合外壳" }
-      ]
-    },
-    {
-      "no": "04",
-      "title": { "en": "PP", "zh": "PP" },
-      "desc": {
-        "en": "Lightweight with good chemical resistance, suitable for home products, containers, fittings and functional plastic parts.",
-        "zh": "材料轻、耐化学性较好，适用于家居产品、容器、配件及功能性塑胶件。"
-      },
-      "imageAlt": { "en": "PP lightweight molded part sample", "zh": "PP 轻量注塑件样品" },
-      "tags": [
-        { "en": "Lightweight", "zh": "轻量" },
-        { "en": "Chemical resistant", "zh": "耐化学性" }
-      ]
-    },
-    {
-      "no": "05",
-      "title": { "en": "PE", "zh": "PE" },
-      "desc": {
-        "en": "Flexible and chemically stable for packaging parts, protective components and general molded plastic parts.",
-        "zh": "韧性和耐化学性较好，适用于包装件、防护件及通用塑胶零部件。"
-      },
-      "imageAlt": { "en": "PE flexible molded part sample", "zh": "PE 柔韧注塑件样品" },
-      "tags": [
-        { "en": "Flexible", "zh": "柔韧" },
-        { "en": "Chemically stable", "zh": "化学稳定" }
-      ]
-    },
-    {
-      "no": "06",
-      "title": { "en": "PA / Nylon", "zh": "PA / 尼龙" },
-      "desc": {
-        "en": "High strength, wear resistance and mechanical performance for gears, brackets, connectors and structural parts.",
-        "zh": "强度高、耐磨性和机械性能好，适用于齿轮、支架、连接件及结构件。"
-      },
-      "imageAlt": {
-        "en": "PA nylon gear and structural part sample",
-        "zh": "PA 尼龙齿轮与结构件样品"
-      },
-      "tags": [
-        { "en": "Wear resistant", "zh": "耐磨" },
-        { "en": "Structural", "zh": "结构强度" }
-      ]
-    },
-    {
-      "no": "07",
-      "title": { "en": "POM", "zh": "POM" },
-      "desc": {
-        "en": "High hardness, wear resistance and dimensional stability for precision plastic parts, gears and sliding mechanisms.",
-        "zh": "硬度高、耐磨且尺寸稳定，适用于精密塑胶件、齿轮和滑动结构。"
-      },
-      "imageAlt": { "en": "POM precision component sample", "zh": "POM 精密零件样品" },
-      "tags": [
-        { "en": "Precision", "zh": "高精度" },
-        { "en": "Low friction", "zh": "低摩擦" }
-      ]
-    },
-    {
-      "no": "08",
-      "title": { "en": "PMMA", "zh": "PMMA" },
-      "desc": {
-        "en": "Excellent transparency and surface gloss for clear covers, display parts and appearance-focused plastic products.",
-        "zh": "透明度和表面光泽优良，适用于透明罩、展示件及外观塑胶件。"
-      },
-      "imageAlt": { "en": "PMMA clear high-gloss part sample", "zh": "PMMA 高透明高光泽零件样品" },
-      "tags": [
-        { "en": "Crystal clear", "zh": "高透明" },
-        { "en": "High gloss", "zh": "高光泽" }
-      ]
-    },
-    {
-      "no": "09",
-      "title": { "en": "Flame-retardant Materials", "zh": "阻燃材料" },
-      "desc": {
-        "en": "Used for electronics, electrical components and plastic products with flame-retardant safety requirements.",
-        "zh": "适用于电子产品、电气部件及对阻燃性能有要求的塑胶产品。"
-      },
-      "imageAlt": { "en": "Flame-retardant plastic component sample", "zh": "阻燃塑胶零件样品" },
-      "tags": [
-        { "en": "Safety focused", "zh": "安全导向" },
-        { "en": "Electrical", "zh": "电气应用" }
-      ]
-    },
-    {
-      "no": "10",
-      "title": { "en": "Transparent Materials", "zh": "透明材料" },
-      "desc": {
-        "en": "Used for transparent housings, display components, protective parts and products requiring visible internal structure.",
-        "zh": "适用于透明外壳、展示部件、防护件及对透明度有要求的产品。"
-      },
-      "imageAlt": {
-        "en": "Transparent housing and display part sample",
-        "zh": "透明外壳与展示件样品"
-      },
-      "tags": [
-        { "en": "Visible structure", "zh": "结构可视" },
-        { "en": "Appearance", "zh": "外观应用" }
-      ]
-    }
-  ],
-  "processesSection": {
-    "eyebrow": { "en": "02 · Surface studio", "zh": "02 · 表面工作室" },
-    "title": { "en": "Give every part its final character", "zh": "让零件拥有最后的质感" },
-    "subtitle": {
-      "en": "Color, marking, texture and assembly turn a molded component into a finished product experience.",
-      "zh": "颜色、标识、质感与组装，让注塑件真正成为完整的产品体验。"
-    },
-    "itemLabel": { "en": "Process option", "zh": "工艺选项" },
-    "scrollHint": { "en": "Swipe or scroll to explore", "zh": "左右滑动查看更多" }
-  },
-  "processes": [
-    {
-      "no": "01",
-      "title": { "en": "Spray Painting", "zh": "喷涂" },
-      "desc": { "en": "Add color and surface protection.", "zh": "增加颜色与表面保护。" },
-      "imageAlt": { "en": "Spray-painted plastic surface sample", "zh": "塑胶件喷涂表面样品" },
-      "tags": [
-        { "en": "Color", "zh": "色彩" },
-        { "en": "Protection", "zh": "表面保护" }
-      ]
-    },
-    {
-      "no": "02",
-      "title": { "en": "Screen Printing", "zh": "丝印" },
-      "desc": { "en": "Print graphics or labels cleanly.", "zh": "适合图案与标识印刷。" },
-      "imageAlt": { "en": "Screen-printed graphic on a plastic part", "zh": "塑胶件丝印图案样品" },
-      "tags": [
-        { "en": "Graphics", "zh": "图案" },
-        { "en": "Clean labels", "zh": "清晰标识" }
-      ]
-    },
-    {
-      "no": "03",
-      "title": { "en": "Pad Printing", "zh": "移印" },
-      "desc": { "en": "Print on curved or complex surfaces.", "zh": "适合曲面与异形表面。" },
-      "imageAlt": { "en": "Pad printing on a curved plastic surface", "zh": "塑胶曲面移印样品" },
-      "tags": [
-        { "en": "Curved surfaces", "zh": "曲面适用" },
-        { "en": "Fine marks", "zh": "精细标识" }
-      ]
-    },
-    {
-      "no": "04",
-      "title": { "en": "Laser Engraving", "zh": "激光雕刻" },
-      "desc": { "en": "Permanent marking and traceability.", "zh": "永久标记与追溯。" },
-      "imageAlt": {
-        "en": "Laser-engraved marking on a plastic part",
-        "zh": "塑胶件激光雕刻标识样品"
-      },
-      "tags": [
-        { "en": "Permanent", "zh": "永久标记" },
-        { "en": "Traceable", "zh": "可追溯" }
-      ]
-    },
-    {
-      "no": "05",
-      "title": { "en": "Electroplating", "zh": "电镀" },
-      "desc": { "en": "Enhance appearance and durability.", "zh": "提升外观和耐久性。" },
-      "imageAlt": { "en": "Electroplated plastic surface sample", "zh": "塑胶件电镀表面样品" },
-      "tags": [
-        { "en": "Metallic look", "zh": "金属质感" },
-        { "en": "Durability", "zh": "耐久" }
-      ]
-    },
-    {
-      "no": "06",
-      "title": { "en": "Assembly", "zh": "组装" },
-      "desc": {
-        "en": "Combine plastic parts with metal hardware, screws, electronics or other accessories according to project needs.",
-        "zh": "根据客户需求，将塑胶件与五金件、电子件、螺丝及其他配件进行组装。"
-      },
-      "imageAlt": {
-        "en": "Assembled plastic and metal component sample",
-        "zh": "塑胶与五金组合件样品"
-      },
-      "tags": [
-        { "en": "Integrated", "zh": "整合组装" },
-        { "en": "Ready to use", "zh": "成品交付" }
-      ]
-    }
-  ],
-  "route": {
-    "eyebrow": { "en": "One part · One route", "zh": "一个零件 · 一条路线" },
     "title": {
-      "en": "Material and finish should be decided together",
-      "zh": "材料与工艺，需要一起决定"
+      "en": "Engineering Plastic Materials We Work With",
+      "zh": "我们常用的塑胶材料"
     },
-    "desc": {
-      "en": "Share the application, environment and appearance target early. We will review the material, molding and finishing route as one connected decision.",
-      "zh": "尽早告诉我们应用场景、使用环境和外观目标，我们会把材料、成型与表面工艺作为一条完整路线来评估。"
+    "featuresLabel": {
+      "en": "Key Features",
+      "zh": "主要特点"
+    },
+    "applicationsLabel": {
+      "en": "Common Applications",
+      "zh": "常见应用"
+    },
+    "items": [
+      {
+        "abbr": "ABS",
+        "image": "material-abs",
+        "name": {
+          "en": "Acrylonitrile Butadiene Styrene",
+          "zh": "丙烯腈-丁二烯-苯乙烯"
+        },
+        "desc": {
+          "en": "ABS is one of the most widely used engineering plastics due to its excellent balance of strength, appearance, and processing performance.",
+          "zh": "ABS 是应用最广泛的工程塑料之一，在强度、外观与加工性能之间取得了出色的平衡。"
+        },
+        "features": [
+          {
+            "en": "Good impact resistance",
+            "zh": "良好的抗冲击性"
+          },
+          {
+            "en": "Easy processing",
+            "zh": "易于加工"
+          },
+          {
+            "en": "Excellent surface appearance",
+            "zh": "出色的表面外观"
+          },
+          {
+            "en": "Cost-effective solution",
+            "zh": "高性价比"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Electronic housings",
+            "zh": "电子外壳"
+          },
+          {
+            "en": "Control boxes",
+            "zh": "控制盒"
+          },
+          {
+            "en": "Consumer products",
+            "zh": "消费品"
+          },
+          {
+            "en": "Appliance components",
+            "zh": "家电部件"
+          }
+        ]
+      },
+      {
+        "abbr": "PC",
+        "name": {
+          "en": "Polycarbonate",
+          "zh": "聚碳酸酯"
+        },
+        "desc": {
+          "en": "PC provides excellent impact strength, heat resistance, and transparency, making it suitable for demanding applications.",
+          "zh": "PC 具有出色的冲击强度、耐热性与透明度，适用于要求严苛的应用。"
+        },
+        "features": [
+          {
+            "en": "High impact strength",
+            "zh": "高冲击强度"
+          },
+          {
+            "en": "Good heat resistance",
+            "zh": "良好的耐热性"
+          },
+          {
+            "en": "Excellent durability",
+            "zh": "出色的耐用性"
+          },
+          {
+            "en": "Transparent options available",
+            "zh": "可选透明款"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Protective covers",
+            "zh": "保护盖"
+          },
+          {
+            "en": "Electronic components",
+            "zh": "电子部件"
+          },
+          {
+            "en": "Industrial parts",
+            "zh": "工业零件"
+          },
+          {
+            "en": "Transparent products",
+            "zh": "透明制品"
+          }
+        ]
+      },
+      {
+        "abbr": "PC+ABS",
+        "image": "material-pc-abs",
+        "name": {
+          "en": "PC/ABS Alloy",
+          "zh": "PC/ABS 合金"
+        },
+        "desc": {
+          "en": "PC+ABS combines the advantages of polycarbonate and ABS, offering good mechanical properties and excellent appearance.",
+          "zh": "PC+ABS 结合了聚碳酸酯与 ABS 的优点，兼具良好的机械性能与出色的外观。"
+        },
+        "features": [
+          {
+            "en": "High strength",
+            "zh": "高强度"
+          },
+          {
+            "en": "Good dimensional stability",
+            "zh": "良好的尺寸稳定性"
+          },
+          {
+            "en": "Excellent surface quality",
+            "zh": "出色的表面品质"
+          },
+          {
+            "en": "Balanced performance and cost",
+            "zh": "性能与成本均衡"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Smart device housings",
+            "zh": "智能设备外壳"
+          },
+          {
+            "en": "Electronic enclosures",
+            "zh": "电子外壳"
+          },
+          {
+            "en": "Industrial equipment covers",
+            "zh": "工业设备外罩"
+          },
+          {
+            "en": "Consumer products",
+            "zh": "消费品"
+          }
+        ]
+      },
+      {
+        "abbr": "PP",
+        "image": "material-pp",
+        "name": {
+          "en": "Polypropylene",
+          "zh": "聚丙烯"
+        },
+        "desc": {
+          "en": "PP is a lightweight and chemical-resistant material widely used for functional plastic components.",
+          "zh": "PP 轻质且耐化学腐蚀，广泛用于功能性塑胶零部件。"
+        },
+        "features": [
+          {
+            "en": "Lightweight",
+            "zh": "轻量"
+          },
+          {
+            "en": "Good chemical resistance",
+            "zh": "良好的耐化学性"
+          },
+          {
+            "en": "Good fatigue resistance",
+            "zh": "良好的耐疲劳性"
+          },
+          {
+            "en": "Cost-effective",
+            "zh": "高性价比"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Appliance components",
+            "zh": "家电部件"
+          },
+          {
+            "en": "Functional parts",
+            "zh": "功能件"
+          },
+          {
+            "en": "Containers",
+            "zh": "容器"
+          },
+          {
+            "en": "Industrial components",
+            "zh": "工业部件"
+          }
+        ]
+      },
+      {
+        "abbr": "PA",
+        "image": "material-pa",
+        "name": {
+          "en": "Nylon",
+          "zh": "尼龙"
+        },
+        "desc": {
+          "en": "PA (Nylon) provides excellent mechanical strength, wear resistance, and durability.",
+          "zh": "PA（尼龙）具有出色的机械强度、耐磨性与耐用性。"
+        },
+        "features": [
+          {
+            "en": "High strength",
+            "zh": "高强度"
+          },
+          {
+            "en": "Wear resistance",
+            "zh": "耐磨"
+          },
+          {
+            "en": "Good mechanical performance",
+            "zh": "良好的机械性能"
+          },
+          {
+            "en": "Suitable for functional parts",
+            "zh": "适合功能件"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Mechanical components",
+            "zh": "机械部件"
+          },
+          {
+            "en": "Gears",
+            "zh": "齿轮"
+          },
+          {
+            "en": "Industrial parts",
+            "zh": "工业零件"
+          },
+          {
+            "en": "Structural components",
+            "zh": "结构部件"
+          }
+        ]
+      },
+      {
+        "abbr": "PMMA",
+        "name": {
+          "en": "Acrylic",
+          "zh": "亚克力"
+        },
+        "desc": {
+          "en": "PMMA provides excellent transparency and optical appearance for products requiring a clear visual effect.",
+          "zh": "PMMA 具有出色的透明度与光学外观，适用于需要清晰视觉效果的产品。"
+        },
+        "features": [
+          {
+            "en": "High transparency",
+            "zh": "高透明度"
+          },
+          {
+            "en": "Excellent appearance",
+            "zh": "出色的外观"
+          },
+          {
+            "en": "Good weather resistance",
+            "zh": "良好的耐候性"
+          }
+        ],
+        "applications": [
+          {
+            "en": "Display products",
+            "zh": "展示制品"
+          },
+          {
+            "en": "Transparent covers",
+            "zh": "透明盖板"
+          },
+          {
+            "en": "Decorative components",
+            "zh": "装饰部件"
+          },
+          {
+            "en": "Optical parts",
+            "zh": "光学部件"
+          }
+        ]
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": {
+      "en": "Material Selection Support",
+      "zh": "材料选型支持"
+    },
+    "title": {
+      "en": "Material Selection Support",
+      "zh": "材料选型支持"
+    },
+    "paragraphs": [
+      {
+        "en": "Choosing the right plastic material depends on many factors, including product structure, mechanical requirements, operating environment, appearance requirements, and cost targets.",
+        "zh": "选择合适的塑胶材料取决于多种因素，包括产品结构、机械性能要求、使用环境、外观要求与成本目标。"
+      },
+      {
+        "en": "Our engineering team can provide professional recommendations to help customers select suitable materials for their projects.",
+        "zh": "我们的工程团队可以提供专业建议，帮助客户为项目选择合适的材料。"
+      }
+    ],
+    "considerLabel": {
+      "en": "We Consider:",
+      "zh": "我们会综合考虑："
+    },
+    "image": "mold-workshop",
+    "considerations": [
+      {
+        "icon": "target",
+        "label": {
+          "en": "Product application requirements",
+          "zh": "产品应用要求"
+        }
+      },
+      {
+        "icon": "shield",
+        "label": {
+          "en": "Strength and durability",
+          "zh": "强度与耐用性"
+        }
+      },
+      {
+        "icon": "thermo",
+        "label": {
+          "en": "Temperature resistance",
+          "zh": "耐温性能"
+        }
+      },
+      {
+        "icon": "eye",
+        "label": {
+          "en": "Surface appearance",
+          "zh": "表面外观"
+        }
+      },
+      {
+        "icon": "clock",
+        "label": {
+          "en": "Production efficiency",
+          "zh": "生产效率"
+        }
+      },
+      {
+        "icon": "price",
+        "label": {
+          "en": "Cost optimization",
+          "zh": "成本优化"
+        }
+      }
+    ]
+  },
+  "finishing": {
+    "eyebrow": {
+      "en": "Surface Finishing",
+      "zh": "表面处理"
+    },
+    "title": {
+      "en": "Surface Finishing Options",
+      "zh": "表面处理选择"
+    },
+    "intro": {
+      "en": "Besides injection molding, we provide different surface finishing solutions to improve product appearance and functionality.",
+      "zh": "除注塑成型外，我们还提供多种表面处理方案，以提升产品外观与功能。"
+    },
+    "items": [
+      {
+        "icon": "brush",
+        "image": "finish-painting",
+        "title": {
+          "en": "Painting",
+          "zh": "喷涂"
+        },
+        "desc": {
+          "en": "Customized colors and surface effects.",
+          "zh": "满足颜色及外观需求。"
+        }
+      },
+      {
+        "icon": "print",
+        "image": "finish-silk-printing",
+        "title": {
+          "en": "Silk Printing",
+          "zh": "丝印"
+        },
+        "desc": {
+          "en": "Logos, symbols, and product markings.",
+          "zh": "用于 LOGO 和标识。"
+        }
+      },
+      {
+        "icon": "laser",
+        "image": "finish-laser-engraving",
+        "title": {
+          "en": "Laser Engraving",
+          "zh": "激光雕刻"
+        },
+        "desc": {
+          "en": "Precise permanent markings.",
+          "zh": "精细文字及标识加工。"
+        }
+      },
+      {
+        "icon": "texture",
+        "image": "finish-texture",
+        "title": {
+          "en": "Texture Finishing",
+          "zh": "纹理处理"
+        },
+        "desc": {
+          "en": "Customized surface textures for better appearance and product feel.",
+          "zh": "提升产品质感。"
+        }
+      }
+    ]
+  },
+  "flow": {
+    "eyebrow": {
+      "en": "Materials + Manufacturing",
+      "zh": "材料与制造"
+    },
+    "title": {
+      "en": "Materials + Manufacturing Capability",
+      "zh": "材料与制造能力结合"
+    },
+    "intro": {
+      "en": "With professional material knowledge and injection molding experience, we help customers achieve reliable products from concept development to mass production. Our complete manufacturing process includes:",
+      "zh": "凭借专业的材料知识与注塑经验，我们帮助客户从概念开发到批量生产实现可靠的产品。我们完整的制造流程包括："
     },
     "steps": [
       {
-        "no": "A",
-        "title": { "en": "Performance first", "zh": "先定性能" },
-        "desc": { "en": "Strength, heat, wear and safety.", "zh": "强度、耐热、耐磨与安全。" }
+        "icon": "layers",
+        "title": {
+          "en": "Material Selection",
+          "zh": "材料选择"
+        }
       },
       {
-        "no": "B",
-        "title": { "en": "Appearance matched", "zh": "再配外观" },
-        "desc": { "en": "Color, clarity, texture and marking.", "zh": "颜色、透明度、质感与标识。" }
+        "icon": "drawing",
+        "title": {
+          "en": "Product Design Evaluation",
+          "zh": "产品设计评估"
+        }
       },
       {
-        "no": "C",
-        "title": { "en": "Cost balanced", "zh": "平衡成本" },
-        "desc": { "en": "Process, volume and delivery target.", "zh": "工艺、数量与交付目标。" }
+        "icon": "mold",
+        "title": {
+          "en": "Mold Development",
+          "zh": "模具开发"
+        }
+      },
+      {
+        "icon": "press",
+        "title": {
+          "en": "Injection Molding",
+          "zh": "注塑成型"
+        }
+      },
+      {
+        "icon": "shield",
+        "title": {
+          "en": "Quality Inspection",
+          "zh": "品质检验"
+        }
+      },
+      {
+        "icon": "truck",
+        "title": {
+          "en": "Final Delivery",
+          "zh": "最终交付"
+        }
       }
     ]
   },
   "cta": {
-    "title": { "en": "Need help selecting a material?", "zh": "需要帮您选材吗？" },
-    "button": { "en": "Get a Quote", "zh": "获取报价" },
+    "title": {
+      "en": "Need Help Choosing The Right Material?",
+      "zh": "不确定选择哪种塑胶材料？"
+    },
     "desc": {
-      "en": "Send us your drawings and performance requirements, and we will recommend the right resin and finishing route.",
-      "zh": "发送图纸和性能要求，我们会为您推荐合适的材料与工艺路线。"
+      "en": "Send us your product drawings, samples, or application requirements. Our engineering team will help evaluate the suitable material and manufacturing solution for your project.",
+      "zh": "请将您的图纸、样品或应用需求发送给我们，我们的工程团队将为您评估合适的材料与制造方案。"
+    },
+    "primary": {
+      "label": {
+        "en": "Get A Quote",
+        "zh": "获取报价"
+      },
+      "href": "/get-a-quote"
+    },
+    "secondary": {
+      "label": {
+        "en": "Contact Us",
+        "zh": "联系我们"
+      },
+      "href": "/contact"
     }
   }
 }

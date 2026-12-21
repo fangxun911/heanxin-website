@@ -5,6 +5,9 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
 const base = "/heanxin-website/";
+const HERO_BUDGET_BYTES = 100 * 1024;
+const HERO_CANDIDATE_WIDTH = 1280;
+const GALLERY_PHOTO_COUNT = 69;
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -49,14 +52,25 @@ let imageCount = 0;
 for (const file of htmlFiles) {
   const relativeFile = path.relative(dist, file);
   const html = readFileSync(file, "utf8");
+  const isRedirect = html.includes('http-equiv="refresh"');
   const pictures = html.match(/<picture\b[\s\S]*?<\/picture>/g) ?? [];
   const images = html.match(/<img\b[^>]*>/g) ?? [];
   const highPriorityImages = images.filter((image) => attribute(image, "fetchpriority") === "high");
+  const eagerImages = images.filter((image) => attribute(image, "loading") === "eager");
 
   assert(
     highPriorityImages.length <= 1,
     `${relativeFile} contains more than one high-priority image`
   );
+  assert(
+    eagerImages.every((image) => highPriorityImages.includes(image)),
+    `${relativeFile} contains an eager image that is not the high-priority hero`
+  );
+
+  const isHeroPage = !isRedirect && relativeFile !== "404.html";
+  if (isHeroPage) {
+    assert(highPriorityImages.length === 1, `${relativeFile} must contain exactly one hero image`);
+  }
 
   for (const image of images) {
     const src = attribute(image, "src");
@@ -71,6 +85,7 @@ for (const file of htmlFiles) {
       attribute(image, "loading"),
       `${relativeFile} contains an image without loading: ${src}`
     );
+    assert(attribute(image, "alt") !== undefined, `${relativeFile} has an image without alt: ${src}`);
 
     assertOutputExists(src, `${relativeFile} image`);
     for (const entry of srcsetEntries(srcset)) {
@@ -95,8 +110,8 @@ for (const file of htmlFiles) {
   }
 
   assert(
-    !html.includes(`${base}images/products/`),
-    `${relativeFile} still references an unoptimized public product image`
+    !html.includes(`${base}images/`),
+    `${relativeFile} still references an unoptimized public image folder`
   );
 }
 
@@ -114,43 +129,23 @@ for (const [label, srcset] of [
   ["AVIF", attribute(homeHeroSource, "srcset")],
   ["WebP", attribute(homeHeroImage, "srcset")],
 ]) {
-  const candidate = srcsetEntries(srcset).find((entry) => entry.width === 1280);
-  assert(candidate, `Home hero ${label} srcset must contain a 1280w candidate`);
+  const candidate = srcsetEntries(srcset).find((entry) => entry.width === HERO_CANDIDATE_WIDTH);
+  assert(candidate, `Home hero ${label} srcset must contain a ${HERO_CANDIDATE_WIDTH}w candidate`);
   const size = statSync(assertOutputExists(candidate.url, `Home hero ${label} candidate`)).size;
-  assert(size <= 100 * 1024, `Home hero ${label} 1280w candidate exceeds 100 KiB`);
+  assert(size <= HERO_BUDGET_BYTES, `Home hero ${label} ${HERO_CANDIDATE_WIDTH}w candidate exceeds 100 KiB`);
 }
 
 const productsHtml = readFileSync(path.join(dist, "products/index.html"), "utf8");
-const productImages = productsHtml.match(/<img\b[^>]*>/g) ?? [];
-const eagerProductImages = productImages.filter((image) => attribute(image, "loading") === "eager");
-const highPriorityProductImages = productImages.filter(
-  (image) => attribute(image, "fetchpriority") === "high"
-);
-const productMarkupBeforeTemplates = productsHtml.split(
-  "<template data-product-panel-template="
-)[0];
-const initialPreviewCount = (productMarkupBeforeTemplates.match(/data-product-image/g) ?? [])
-  .length;
-assert(productImages.length > 0, "Products page must contain product images");
+const lightboxButtons = productsHtml.match(/<button\b[^>]*data-lightbox-open[^>]*>/g) ?? [];
 assert(
-  eagerProductImages.length === 1 && highPriorityProductImages.length === 1,
-  "Products page must only prioritize the portfolio hero image"
+  lightboxButtons.length === GALLERY_PHOTO_COUNT,
+  `Products page must expose ${GALLERY_PHOTO_COUNT} gallery photos, found ${lightboxButtons.length}`
 );
-assert(
-  productImages.every(
-    (image) => attribute(image, "loading") === "lazy" || highPriorityProductImages.includes(image)
-  ),
-  "Products page contains an unexpected eager image"
-);
-assert(initialPreviewCount === 5, "Products page must initially render exactly five previews");
-assert(
-  (productsHtml.match(/<template data-product-panel-template=/g) ?? []).length === 7,
-  "Products page must contain seven inert category templates"
-);
-assert(
-  (productsHtml.match(/<template data-product-gallery-template=/g) ?? []).length === 7,
-  "Products page must contain seven inert gallery templates"
-);
+for (const button of lightboxButtons) {
+  const full = attribute(button, "data-full");
+  assert(full, "Every gallery photo needs a data-full lightbox image");
+  assertOutputExists(full, "Products lightbox image");
+}
 
 console.log(
   `Image performance checks passed (${htmlFiles.length} pages, ${pictureCount} pictures, ${imageCount} raster images)`

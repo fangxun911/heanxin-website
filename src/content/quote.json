@@ -1,65 +1,717 @@
 {
-  "sectionId": "quote",
-  "header": {
-    "eyebrow": { "en": "Request a Quote", "zh": "项目询盘" },
+  "seo": {
+    "title": "Get A Quote | Custom Plastic Injection Molding Manufacturer China",
+    "description": "Request a quotation from He An Xin Plastic for custom injection molding, mold manufacturing, OEM/ODM plastic parts production, and complete manufacturing solutions.",
+    "keywords": [
+      "plastic injection molding quote",
+      "custom plastic parts quotation",
+      "injection molding manufacturer China",
+      "OEM plastic manufacturer",
+      "plastic mold supplier China"
+    ]
+  },
+  "hero": {
     "title": {
-      "en": "Send Your Plastic Part Requirements",
-      "zh": "提交您的塑胶件定制需求"
+      "en": "Get A Quote",
+      "zh": "获取报价"
     },
     "subtitle": {
-      "en": "Share drawings, material requirements, quantity and project details. Our team will review the information and reply with the next manufacturing step.",
-      "zh": "请提供图纸、材料要求、数量和项目细节。我们会评估需求，并回复下一步制造建议。"
+      "en": "Send us your drawings, samples, quantities, materials, and project requirements. Our engineering team will review and provide you with a professional quotation promptly.",
+      "zh": "请发送您的图纸、样品、数量、材料及项目需求，我们的工程团队将认真评估并尽快为您提供专业报价。"
+    },
+    "image": "hero-workshop",
+    "ctas": [
+      {
+        "label": {
+          "en": "Submit RFQ",
+          "zh": "提交报价申请"
+        },
+        "href": "#rfq",
+        "icon": "send",
+        "variant": "ember"
+      },
+      {
+        "label": {
+          "en": "Contact Us",
+          "zh": "联系我们"
+        },
+        "href": "/contact",
+        "variant": "ghost"
+      }
+    ]
+  },
+  "intro": {
+    "eyebrow": {
+      "en": "Request for Quotation",
+      "zh": "报价申请"
+    },
+    "title": {
+      "en": "Tell Us About Your Project",
+      "zh": "告诉我们您的项目"
+    },
+    "text": {
+      "en": "The more details you provide, the more accurate and faster we can quote for your project.",
+      "zh": "您提供的信息越详细，我们的报价就越准确、越迅速。"
+    },
+    "benefits": [
+      {
+        "icon": "target",
+        "title": {
+          "en": "Accurate Quotation",
+          "zh": "精准报价"
+        },
+        "desc": {
+          "en": "Detailed project information helps us provide precise and competitive pricing.",
+          "zh": "详细的项目信息有助于我们给出精准且有竞争力的价格。"
+        }
+      },
+      {
+        "icon": "drawing",
+        "title": {
+          "en": "Engineering Support",
+          "zh": "工程支持"
+        },
+        "desc": {
+          "en": "Professional DFM analysis and manufacturing guidance to improve product manufacturability.",
+          "zh": "专业的 DFM 分析与制造指导，提升产品的可制造性。"
+        }
+      },
+      {
+        "icon": "clock",
+        "title": {
+          "en": "Fast Response",
+          "zh": "快速响应"
+        },
+        "desc": {
+          "en": "We will review your requirements and reply within 24 hours on business days.",
+          "zh": "我们将评估您的需求，并在工作日 24 小时内回复。"
+        }
+      },
+      {
+        "icon": "lock",
+        "title": {
+          "en": "Confidentiality Guaranteed",
+          "zh": "保密保障"
+        },
+        "desc": {
+          "en": "Your drawings and project information are kept strictly confidential.",
+          "zh": "您的图纸与项目信息将被严格保密。"
+        }
+      }
+    ]
+  },
+  "form": {
+    "id": "rfq-form",
+    "title": {
+      "en": "Request for Quotation",
+      "zh": "报价申请"
+    },
+    "mailSubject": "RFQ - He An Xin Plastic",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "required": true,
+        "autocomplete": "name",
+        "label": {
+          "en": "Name",
+          "zh": "姓名"
+        },
+        "placeholder": {
+          "en": "Your full name",
+          "zh": "您的全名"
+        }
+      },
+      {
+        "name": "company",
+        "type": "text",
+        "required": true,
+        "autocomplete": "organization",
+        "label": {
+          "en": "Company",
+          "zh": "公司"
+        },
+        "placeholder": {
+          "en": "Company name",
+          "zh": "公司名称"
+        }
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "required": true,
+        "autocomplete": "email",
+        "label": {
+          "en": "Email",
+          "zh": "邮箱"
+        },
+        "placeholder": {
+          "en": "your@company.com",
+          "zh": "your@company.com"
+        }
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "required": true,
+        "autocomplete": "tel",
+        "label": {
+          "en": "Phone / WhatsApp",
+          "zh": "电话 / WhatsApp"
+        },
+        "placeholder": {
+          "en": "+1 234 567 8900",
+          "zh": "+86 138 0000 0000"
+        }
+      },
+      {
+        "name": "country",
+        "type": "text",
+        "required": true,
+        "autocomplete": "country-name",
+        "label": {
+          "en": "Country / Region",
+          "zh": "国家 / 地区"
+        },
+        "placeholder": {
+          "en": "e.g. United States",
+          "zh": "例如：美国"
+        }
+      },
+      {
+        "name": "category",
+        "type": "select",
+        "required": true,
+        "label": {
+          "en": "Product Category",
+          "zh": "产品类别"
+        },
+        "options": [
+          {
+            "value": "Plastic Electronic Enclosures",
+            "slug": "plastic-electronic-enclosures",
+            "label": {
+              "en": "Plastic Electronic Enclosures",
+              "zh": "塑胶电子外壳"
+            }
+          },
+          {
+            "value": "Industrial Plastic Components",
+            "slug": "industrial-plastic-components",
+            "label": {
+              "en": "Industrial Plastic Components",
+              "zh": "工业塑胶零部件"
+            }
+          },
+          {
+            "value": "Smart Home & Small Appliance Parts",
+            "slug": "smart-home-small-appliance-parts",
+            "label": {
+              "en": "Smart Home & Small Appliance Parts",
+              "zh": "智能家居及小家电塑胶件"
+            }
+          },
+          {
+            "value": "Automotive Plastic Components",
+            "slug": "automotive-electronics-components",
+            "label": {
+              "en": "Automotive Plastic Components",
+              "zh": "汽车塑胶零部件"
+            }
+          },
+          {
+            "value": "Plastic & Metal Insert Molding Parts",
+            "slug": "plastic-metal-insert-molding-parts",
+            "label": {
+              "en": "Plastic & Metal Insert Molding Parts",
+              "zh": "五金塑胶嵌件注塑件"
+            }
+          },
+          {
+            "value": "Custom Plastic Products",
+            "slug": "custom-plastic-products",
+            "label": {
+              "en": "Custom Plastic Products",
+              "zh": "定制塑胶产品"
+            }
+          },
+          {
+            "value": "Display Boxes",
+            "slug": "display-boxes",
+            "label": {
+              "en": "Display Boxes",
+              "zh": "展示盒"
+            }
+          }
+        ]
+      },
+      {
+        "name": "material",
+        "type": "select",
+        "label": {
+          "en": "Material Preference",
+          "zh": "材料偏好"
+        },
+        "options": [
+          {
+            "value": "ABS",
+            "label": {
+              "en": "ABS",
+              "zh": "ABS"
+            }
+          },
+          {
+            "value": "PC",
+            "label": {
+              "en": "PC",
+              "zh": "PC"
+            }
+          },
+          {
+            "value": "PC+ABS",
+            "label": {
+              "en": "PC+ABS",
+              "zh": "PC+ABS"
+            }
+          },
+          {
+            "value": "PP",
+            "label": {
+              "en": "PP",
+              "zh": "PP"
+            }
+          },
+          {
+            "value": "PA (Nylon)",
+            "label": {
+              "en": "PA (Nylon)",
+              "zh": "PA（尼龙）"
+            }
+          },
+          {
+            "value": "PMMA",
+            "label": {
+              "en": "PMMA",
+              "zh": "PMMA"
+            }
+          },
+          {
+            "value": "Other",
+            "label": {
+              "en": "Other",
+              "zh": "其他"
+            }
+          }
+        ]
+      },
+      {
+        "name": "quantity",
+        "type": "number",
+        "label": {
+          "en": "Quantity Needed (pcs)",
+          "zh": "需求数量（件）"
+        },
+        "placeholder": {
+          "en": "e.g. 1,000",
+          "zh": "例如：1000"
+        }
+      },
+      {
+        "name": "annualQuantity",
+        "type": "number",
+        "label": {
+          "en": "Annual Quantity (pcs)",
+          "zh": "年采购量（件）"
+        },
+        "placeholder": {
+          "en": "e.g. 100,000",
+          "zh": "例如：100000"
+        }
+      },
+      {
+        "name": "targetAnnualVolume",
+        "type": "number",
+        "label": {
+          "en": "Target Annual Volume (pcs)",
+          "zh": "目标年用量（件）"
+        },
+        "placeholder": {
+          "en": "e.g. 50,000",
+          "zh": "例如：50000"
+        }
+      },
+      {
+        "name": "finish",
+        "type": "text",
+        "label": {
+          "en": "Surface Finish / Color Requirement",
+          "zh": "表面处理 / 颜色要求"
+        },
+        "placeholder": {
+          "en": "e.g. Texture, Polished, Pantone Code",
+          "zh": "例如：纹理、抛光、潘通色号"
+        }
+      },
+      {
+        "name": "description",
+        "type": "textarea",
+        "required": true,
+        "label": {
+          "en": "Project Description",
+          "zh": "项目描述"
+        },
+        "placeholder": {
+          "en": "Please describe your product, application, performance requirements, or any special notes.",
+          "zh": "请描述您的产品、应用场景、性能要求或其他特别说明。"
+        }
+      }
+    ],
+    "checkboxes": {
+      "name": "services",
+      "legend": {
+        "en": "Services Needed (you can select multiple)",
+        "zh": "所需服务（可多选）"
+      },
+      "options": [
+        {
+          "value": "Mold Manufacturing",
+          "label": {
+            "en": "Mold Manufacturing",
+            "zh": "模具制造"
+          }
+        },
+        {
+          "value": "Injection Molding",
+          "label": {
+            "en": "Injection Molding",
+            "zh": "注塑成型"
+          }
+        },
+        {
+          "value": "Assembly",
+          "label": {
+            "en": "Assembly",
+            "zh": "组装"
+          }
+        },
+        {
+          "value": "Packaging",
+          "label": {
+            "en": "Packaging",
+            "zh": "包装"
+          }
+        },
+        {
+          "value": "OEM / ODM",
+          "label": {
+            "en": "OEM / ODM",
+            "zh": "OEM / ODM"
+          }
+        }
+      ]
+    },
+    "upload": {
+      "title": {
+        "en": "Upload Drawing / File",
+        "zh": "上传图纸 / 文件"
+      },
+      "hint": {
+        "en": "Upload your product drawings or project files. Maximum file size: 20MB.",
+        "zh": "上传您的产品图纸或项目文件，单个文件最大 20MB。"
+      },
+      "formats": "PDF, DWG, STEP, STP, IGES, JPG, PNG",
+      "accepted": {
+        "en": "2D / 3D CAD, drawings, product images",
+        "zh": "2D / 3D CAD、图纸、产品图片"
+      },
+      "extensions": ["pdf", "dwg", "step", "stp", "iges", "igs", "jpg", "jpeg", "png"],
+      "maxMb": 20,
+      "dropLabel": {
+        "en": "Click to upload or drag & drop",
+        "zh": "点击上传或拖拽文件到此处"
+      }
+    },
+    "submit": {
+      "en": "Prepare RFQ Email",
+      "zh": "生成报价邮件"
+    },
+    "note": {
+      "en": "Your drawings and project information are kept strictly confidential.",
+      "zh": "您的图纸与项目信息将被严格保密。"
+    },
+    "deliveryNotice": {
+      "en": "Selected files stay in this browser. Please add them manually to your email before sending.",
+      "zh": "所选文件保留在当前浏览器中。发送前，请手动将文件添加到邮件中。"
     }
   },
-  "fields": [
-    {
-      "id": "name",
-      "label": { "en": "Name", "zh": "姓名" }
+  "canQuote": {
+    "eyebrow": {
+      "en": "Product Scope",
+      "zh": "报价范围"
     },
-    {
-      "id": "company",
-      "label": { "en": "Company Name", "zh": "公司名称" }
+    "title": {
+      "en": "What We Can Quote For",
+      "zh": "我们可报价的产品"
     },
-    {
-      "id": "email",
-      "label": { "en": "Email", "zh": "邮箱" }
+    "items": [
+      {
+        "slug": "plastic-electronic-enclosures",
+        "image": "cover-electronic",
+        "title": {
+          "en": "Plastic Electronic Enclosures",
+          "zh": "塑胶电子外壳"
+        }
+      },
+      {
+        "slug": "industrial-plastic-components",
+        "image": "cover-industrial",
+        "title": {
+          "en": "Industrial Plastic Components",
+          "zh": "工业塑胶零部件"
+        }
+      },
+      {
+        "slug": "smart-home-small-appliance-parts",
+        "image": "cover-smart-home",
+        "title": {
+          "en": "Smart Home & Small Appliance Parts",
+          "zh": "智能家居及小家电塑胶件"
+        }
+      },
+      {
+        "slug": "automotive-electronics-components",
+        "image": "cover-automotive",
+        "title": {
+          "en": "Automotive Plastic Components",
+          "zh": "汽车塑胶零部件"
+        }
+      },
+      {
+        "slug": "plastic-metal-insert-molding-parts",
+        "image": "cover-insert",
+        "title": {
+          "en": "Plastic & Metal Insert Molding Parts",
+          "zh": "五金塑胶嵌件注塑件"
+        }
+      },
+      {
+        "slug": "custom-plastic-products",
+        "image": "cover-custom",
+        "title": {
+          "en": "Custom Plastic Products",
+          "zh": "定制塑胶产品"
+        }
+      },
+      {
+        "slug": "display-boxes",
+        "image": "cover-display",
+        "title": {
+          "en": "Display Boxes",
+          "zh": "展示盒"
+        }
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": {
+      "en": "How It Works",
+      "zh": "报价流程"
     },
-    {
-      "id": "phone",
-      "label": { "en": "WhatsApp / Phone", "zh": "WhatsApp / 电话" }
+    "title": {
+      "en": "Quotation Process",
+      "zh": "报价流程"
     },
-    {
-      "id": "productType",
-      "label": { "en": "Product Type", "zh": "产品类型" }
+    "steps": [
+      {
+        "icon": "send",
+        "title": {
+          "en": "Submit Inquiry",
+          "zh": "提交询盘"
+        }
+      },
+      {
+        "icon": "search",
+        "title": {
+          "en": "Review Drawings",
+          "zh": "审核图纸"
+        }
+      },
+      {
+        "icon": "oem",
+        "title": {
+          "en": "Engineering Evaluation",
+          "zh": "工程评估"
+        }
+      },
+      {
+        "icon": "document",
+        "title": {
+          "en": "Quotation Offer",
+          "zh": "报价方案"
+        }
+      },
+      {
+        "icon": "mold",
+        "title": {
+          "en": "Sample / Mold Discussion",
+          "zh": "样品 / 模具讨论"
+        }
+      },
+      {
+        "icon": "calendar",
+        "title": {
+          "en": "Production Planning",
+          "zh": "生产计划"
+        }
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": {
+      "en": "Why Us",
+      "zh": "选择我们"
     },
-    {
-      "id": "material",
-      "label": { "en": "Material Requirement", "zh": "材料要求" }
+    "title": {
+      "en": "Why Request a Quote from He An Xin?",
+      "zh": "为什么向禾安鑫询价？"
     },
-    {
-      "id": "quantity",
-      "label": { "en": "Estimated Quantity", "zh": "预计数量" }
+    "items": [
+      {
+        "icon": "clock",
+        "title": {
+          "en": "24-Hour Response",
+          "zh": "24 小时响应"
+        }
+      },
+      {
+        "icon": "handshake",
+        "title": {
+          "en": "OEM / ODM Support",
+          "zh": "OEM / ODM 支持"
+        }
+      },
+      {
+        "icon": "mold",
+        "title": {
+          "en": "In-House Mold Workshop",
+          "zh": "自有模具车间"
+        }
+      },
+      {
+        "icon": "press",
+        "title": {
+          "en": "Up to 800T Injection Machines",
+          "zh": "最大 800T 注塑机"
+        }
+      },
+      {
+        "icon": "lock",
+        "title": {
+          "en": "Confidential Project Handling",
+          "zh": "项目保密处理"
+        }
+      }
+    ]
+  },
+  "tips": {
+    "title": {
+      "en": "Information That Helps Us Quote Faster",
+      "zh": "以下信息有助于更快报价"
     },
-    {
-      "id": "drawingStatus",
-      "label": { "en": "Drawings / 3D Files Available?", "zh": "是否已有图纸 / 3D 文件？" }
+    "items": [
+      {
+        "en": "2D/3D Drawings (PDF, DWG, STEP, IGES, etc.)",
+        "zh": "2D/3D 图纸（PDF、DWG、STEP、IGES 等）"
+      },
+      {
+        "en": "Product Specifications and Performance Requirements",
+        "zh": "产品规格与性能要求"
+      },
+      {
+        "en": "Material Preference or Equivalent Requirements",
+        "zh": "材料偏好或同等替代要求"
+      },
+      {
+        "en": "Quantity (Prototype / Trial / Mass Production)",
+        "zh": "数量（样品 / 试产 / 批量生产）"
+      },
+      {
+        "en": "Surface Finish, Color, Logo or Special Requirements",
+        "zh": "表面处理、颜色、LOGO 或特殊要求"
+      },
+      {
+        "en": "Target Price Range (if any) & Project Timeline",
+        "zh": "目标价格区间（如有）与项目周期"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": {
+      "en": "FAQ",
+      "zh": "常见问题"
     },
-    {
-      "id": "message",
-      "label": { "en": "Project Details", "zh": "项目详情" }
+    "title": {
+      "en": "RFQ FAQ",
+      "zh": "报价常见问题"
     },
-    {
-      "id": "files",
-      "label": { "en": "Files to Attach by Email", "zh": "通过邮件附上的文件" }
-    }
-  ],
-  "channels": {
-    "title": { "en": "Quote Channels", "zh": "询盘方式" },
-    "emailCta": { "en": "Email Project Details", "zh": "发送项目邮件" },
-    "whatsappCta": { "en": "Chat on WhatsApp", "zh": "WhatsApp 沟通" },
-    "note": {
-      "en": "For faster evaluation, attach 2D drawings, 3D files or sample photos when available.",
-      "zh": "如已有 2D 图纸、3D 文件或样品照片，请一并通过邮件发送，便于更快评估。"
+    "items": [
+      {
+        "q": {
+          "en": "How soon will I receive a quotation?",
+          "zh": "多久能收到报价？"
+        },
+        "a": {
+          "en": "We usually reply within 24 hours after receiving complete project information.",
+          "zh": "通常在收到完整项目资料后 24 小时内回复。"
+        }
+      },
+      {
+        "q": {
+          "en": "What file formats do you accept?",
+          "zh": "支持哪些文件格式？"
+        },
+        "a": {
+          "en": "We accept PDF, DWG, STEP, STP, IGES and other common engineering file formats.",
+          "zh": "我们接受 PDF、DWG、STEP、STP、IGES 等常见工程文件格式。"
+        }
+      },
+      {
+        "q": {
+          "en": "Do you provide free DFM analysis?",
+          "zh": "是否提供免费 DFM 分析？"
+        },
+        "a": {
+          "en": "Yes. Our engineering team can provide professional DFM suggestions based on your project requirements.",
+          "zh": "是的，我们的工程团队可根据您的项目需求提供专业的 DFM 建议。"
+        }
+      },
+      {
+        "q": {
+          "en": "Is my project information kept confidential?",
+          "zh": "我的项目资料会保密吗？"
+        },
+        "a": {
+          "en": "Yes. We strictly protect customer drawings and project information.",
+          "zh": "会的，我们严格保护客户图纸与项目资料。"
+        }
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Ready to Start Your Plastic Project?",
+      "zh": "准备启动您的塑胶项目了吗？"
+    },
+    "desc": {
+      "en": "Submit your inquiry now and let our team provide you with professional manufacturing solutions and competitive quotation.",
+      "zh": "立即提交询盘，让我们的团队为您提供专业的制造方案与有竞争力的报价。"
+    },
+    "primary": {
+      "label": {
+        "en": "Get A Quote",
+        "zh": "获取报价"
+      },
+      "href": "#rfq"
     }
   }
 }

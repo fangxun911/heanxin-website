@@ -1,0 +1,54 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import Icon from "./Icon.astro";
+import T from "./T.astro";
+
+interface Props {
+  items: { q: LocalizedText; a: LocalizedText }[];
+}
+
+const { items } = Astro.props;
+---
+
+<div class="border-line divide-line divide-y overflow-hidden rounded-[var(--radius-card)] border bg-white">
+  {
+    items.map((item, index) => (
+      <details data-reveal class="faq group" open={index === 0}>
+        <summary class="hover:bg-brand-50/60 flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 transition-colors">
+          <span class="font-display text-brand-700 text-lg font-semibold">
+            <T text={item.q} />
+          </span>
+          <span class="bg-brand-50 text-brand-500 group-open:bg-ember-500 group-open:text-brand-900 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-all duration-300 group-open:rotate-45">
+            <Icon name="plus" class="h-4 w-4" />
+          </span>
+        </summary>
+        <p class="text-muted faq__body px-6 pb-6 leading-relaxed">
+          <T text={item.a} />
+        </p>
+      </details>
+    ))
+  }
+</div>
+
+<style>
+  .faq[open] .faq__body {
+    animation: faq-in 0.45s var(--ease-out-expo) both;
+  }
+
+  @keyframes faq-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .faq[open] .faq__body {
+      animation: none;
+    }
+  }
+</style>

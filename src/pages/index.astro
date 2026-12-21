@@ -1,55 +1,203 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import CapabilityStrip from "../components/CapabilityStrip.astro";
-import HomeHero from "../components/HomeHero.astro";
-import HomeQuoteCta from "../components/HomeQuoteCta.astro";
-import HomeSolutionCard from "../components/HomeSolutionCard.astro";
+import CtaBand from "../components/CtaBand.astro";
+import IconFeatureCard from "../components/IconFeatureCard.astro";
+import Icon from "../components/Icon.astro";
+import ImageCard from "../components/ImageCard.astro";
+import PageHero from "../components/PageHero.astro";
+import ResponsiveImage from "../components/ResponsiveImage.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import StatStrip from "../components/StatStrip.astro";
 import T from "../components/T.astro";
 import home from "../content/home.json";
 import media from "../content/media.json";
+import { url } from "../lib/i18n";
 
 const assets = media.assetMap;
+const tickerItems = home.ticker;
 ---
 
-<BaseLayout
-  title="塑胶注塑与模具定制制造商"
-  description="禾安鑫专注塑胶注塑、模具开发、嵌件注塑与五金塑胶组合件，为电子、汽车、医疗等行业提供 OEM / ODM 一站式定制制造服务。"
->
-  <HomeHero
+<BaseLayout title={home.seo.title} description={home.seo.description} keywords={home.seo.keywords}>
+  <PageHero
+    size="home"
     title={home.hero.title}
     subtitle={home.hero.subtitle}
     image={assets[home.hero.image]}
-    primaryCta={{ label: home.hero.primaryCta, href: "/contact#quote", icon: "document" }}
-    secondaryCta={{ label: home.hero.secondaryCta, href: "/contact", icon: "mail" }}
+    ctas={home.hero.ctas}
+    position="74% 50%"
   />
+  <StatStrip overlap items={home.stats} />
 
-  <section class="container-page py-14 sm:py-16">
-    <div class="border-line flex items-end justify-between gap-8 border-b pb-6">
-      <h2 class="font-display text-brand-800 text-3xl font-bold sm:text-4xl">
-        <T text={home.coreSolutions.title} />
-      </h2>
-      <span class="bg-ember-500 hidden h-1 w-20 sm:block" aria-hidden="true"></span>
-    </div>
-    <div class="mt-8 grid gap-5 md:grid-cols-2 2xl:grid-cols-4">
-      {
-        home.coreSolutions.items.map((item) => (
-          <HomeSolutionCard
-            icon={item.icon}
-            title={item.title}
-            desc={item.desc}
-            image={assets[item.image]}
-            href={item.href}
+  <section class="container-page py-20 lg:py-28">
+    <div class="grid gap-14 lg:grid-cols-[1.05fr_1fr] lg:items-center xl:gap-20">
+      <div data-reveal="left">
+        <SectionHeader eyebrow={home.who.eyebrow} title={home.who.title} align="left" />
+        <div class="text-muted mt-8 space-y-5 text-lg leading-relaxed">
+          {
+            home.who.paragraphs.map((paragraph) => (
+              <p>
+                <T text={paragraph} />
+              </p>
+            ))
+          }
+        </div>
+        <a href={url("/about")} class="btn btn-solid mt-9">
+          <T text={home.who.cta} />
+          <Icon name="arrowRight" class="h-4 w-4" />
+        </a>
+      </div>
+
+      <div data-reveal="right" class="relative pr-4 pb-10 sm:pr-6">
+        <span
+          class="border-brand-100 absolute top-6 -right-0 h-[calc(100%-2.5rem)] w-[calc(100%-1.5rem)] rounded-[var(--radius-card)] border-2"
+          aria-hidden="true"></span>
+        <div class="relative">
+          <ResponsiveImage
+            image={assets[home.who.image]}
+            aspect="photo"
+            class="rounded-[var(--radius-card)] shadow-[var(--shadow-lift)]"
+            sizes="(min-width: 1024px) 46vw, 100vw"
+            widths={[480, 768, 1024, 1448]}
           />
+          <div
+            class="bg-brand-800 absolute -bottom-8 left-4 flex items-center gap-3 rounded-lg px-5 py-4 text-white shadow-[var(--shadow-lift)] sm:left-[-1.5rem]"
+          >
+            <Icon name="location" class="text-ember-400 h-6 w-6" />
+            <span class="font-display text-lg font-semibold"><T text={home.who.badge} /></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-wide">
+      <SectionHeader eyebrow={home.categories.eyebrow} title={home.categories.title} />
+      <div class="mt-10 grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-4">
+        {
+          home.categories.items.map((item) => (
+            <ImageCard
+              compact
+              image={assets[item.image]}
+              title={item.title}
+              desc={item.desc}
+              href={`/products#${item.slug}`}
+              linkLabel={home.categories.explore}
+              aspect="square"
+              fit="contain"
+              bg="white"
+            />
+          ))
+        }
+        <a
+          href={url("/products")}
+          data-reveal
+          class="bg-deep group relative flex min-h-64 flex-col justify-between overflow-hidden rounded-[var(--radius-card)] p-8 text-white transition-transform duration-300 hover:-translate-y-1.5"
+        >
+          <span
+            class="bg-ember-500/25 animate-glow absolute -top-10 -right-10 h-40 w-40 rounded-full blur-3xl"
+            aria-hidden="true"></span>
+          <Icon name="boxes" class="text-ember-300 relative h-10 w-10" />
+          <span class="font-display relative mt-10 text-2xl leading-snug font-semibold">
+            <T text={home.categories.viewAll} />
+          </span>
+          <span
+            class="bg-ember-500 text-brand-900 relative mt-6 inline-flex h-11 w-11 items-center justify-center rounded-full transition-transform duration-300 group-hover:translate-x-2"
+          >
+            <Icon name="arrowRight" class="h-5 w-5" />
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-brand-900 overflow-hidden py-5" aria-label="Services">
+    <div class="marquee-track">
+      {
+        tickerItems.map((item) => (
+          <span class="font-display text-brand-100 flex shrink-0 items-center gap-8 pr-8 text-lg font-medium tracking-wide uppercase">
+            <T text={item} />
+            <span class="bg-ember-500 h-2 w-2 rotate-45" aria-hidden="true" />
+          </span>
         ))
       }
     </div>
-  </section>
+  </div>
 
-  <section class="border-line section-tint border-y">
-    <div class="container-wide py-10 sm:py-12">
-      <CapabilityStrip items={home.capabilityStrip.items} />
+  <section class="container-page py-20 lg:py-28">
+    <div class="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:items-center xl:gap-20">
+      <div data-reveal="left" class="relative pb-14 lg:pr-10">
+        <ResponsiveImage
+          image={assets["injection-workshop"]}
+          aspect="photo"
+          class="rounded-[var(--radius-card)] shadow-[var(--shadow-lift)]"
+          sizes="(min-width: 1024px) 40vw, 100vw"
+          widths={[480, 768, 1024, 1448]}
+        />
+        <div
+          class="absolute right-0 -bottom-0 w-1/2 overflow-hidden rounded-[var(--radius-card)] border-8 border-white shadow-[var(--shadow-lift)] lg:right-[-0.5rem]"
+        >
+          <ResponsiveImage
+            image={assets["mold-workshop"]}
+            aspect="photo"
+            sizes="(min-width: 1024px) 20vw, 50vw"
+            widths={[320, 480, 640]}
+          />
+        </div>
+        <p class="text-muted mt-4 max-w-[45%] text-xs leading-snug">
+          <T text={home.capabilities.caption} />
+        </p>
+      </div>
+
+      <div>
+        <SectionHeader
+          eyebrow={home.capabilities.eyebrow}
+          title={home.capabilities.title}
+          align="left"
+        />
+        <div class="mt-10 grid gap-4 sm:grid-cols-2">
+          {
+            home.capabilities.items.map((item, index) => (
+              <IconFeatureCard
+                icon={item.icon}
+                title={item.title}
+                desc={item.desc}
+                href={item.href}
+                number={String(index + 1).padStart(2, "0")}
+              />
+            ))
+          }
+        </div>
+        <a href={url("/capabilities")} class="btn btn-outline mt-8">
+          <T text={home.capabilities.cta} />
+          <Icon name="arrowRight" class="h-4 w-4" />
+        </a>
+      </div>
     </div>
   </section>
 
-  <HomeQuoteCta {...home.quoteCta} />
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-page">
+      <SectionHeader eyebrow={home.why.eyebrow} title={home.why.title} />
+      <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          home.why.items.map((item, index) => (
+            <IconFeatureCard
+              icon={item.icon}
+              title={item.title}
+              desc={item.desc}
+              number={String(index + 1).padStart(2, "0")}
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    title={home.cta.title}
+    desc={home.cta.desc}
+    primary={home.cta.primary}
+    secondary={home.cta.secondary}
+  />
 </BaseLayout>

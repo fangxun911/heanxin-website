@@ -1,319 +1,579 @@
 {
+  "seo": {
+    "title": "Custom Plastic Manufacturing Capabilities | Mold Making & Injection Molding in China",
+    "description": "From product development and in-house mold manufacturing to injection molding up to 800T, secondary processing, assembly and quality control, He An Xin Plastic delivers complete OEM/ODM plastic manufacturing.",
+    "keywords": [
+      "plastic mold manufacturing China",
+      "injection molding up to 800T",
+      "OEM plastic manufacturer",
+      "plastic product development",
+      "plastic assembly and packaging"
+    ]
+  },
   "hero": {
-    "eyebrow": {
-      "en": "Manufacturing Capabilities",
-      "zh": "制造能力"
-    },
     "title": {
-      "en": "From Mold Development to Stable Production",
-      "zh": "从模具开发到稳定量产"
+      "en": "Custom Plastic Manufacturing Capabilities",
+      "zh": "定制塑胶产品制造能力"
     },
     "subtitle": {
-      "en": "Heanxin supports custom plastic projects from requirement review, mold design and injection molding to insert molding, assembly, quality inspection and delivery.",
-      "zh": "禾安鑫支持从需求评审、模具设计、注塑生产到嵌件注塑、组装、品质检验与交付的定制塑胶项目。"
-    }
-  },
-  "services": [
-    {
-      "icon": "injection",
-      "title": {
-        "en": "Plastic Injection Molding",
-        "zh": "塑胶注塑生产"
+      "en": "From product development and mold manufacturing to injection molding, secondary processing, assembly, and shipment, we provide complete plastic manufacturing solutions for global customers.",
+      "zh": "从产品开发、模具制造、注塑生产到组装出货，为全球客户提供一站式塑胶制造解决方案。"
+    },
+    "image": "about-hero",
+    "ctas": [
+      {
+        "label": {
+          "en": "Get A Quote",
+          "zh": "获取报价"
+        },
+        "href": "/get-a-quote",
+        "icon": "document",
+        "variant": "ember"
       },
-      "desc": {
-        "en": "Stable production for small and medium custom plastic parts with process and appearance control.",
-        "zh": "面向中小型定制塑胶件的稳定注塑生产，兼顾工艺、尺寸和外观控制。"
+      {
+        "label": {
+          "en": "Contact Us",
+          "zh": "联系我们"
+        },
+        "href": "/contact",
+        "variant": "ghost"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": 20,
+      "suffix": "+",
+      "icon": "calendar",
+      "label": {
+        "en": "Years of Manufacturing Experience",
+        "zh": "年制造经验"
       }
     },
     {
+      "value": 800,
+      "suffix": "T",
+      "icon": "press",
+      "label": {
+        "en": "Max Injection Machine Capacity",
+        "zh": "最大注塑机吨位"
+      }
+    },
+    {
+      "text": {
+        "en": "In-house",
+        "zh": "自有"
+      },
+      "icon": "mold",
+      "label": {
+        "en": "Mold Workshop",
+        "zh": "模具车间"
+      }
+    },
+    {
+      "text": {
+        "en": "OEM / ODM",
+        "zh": "OEM / ODM"
+      },
+      "icon": "handshake",
+      "label": {
+        "en": "One-stop Custom Solutions",
+        "zh": "一站式定制方案"
+      }
+    }
+  ],
+  "indexLabel": {
+    "en": "Capability overview",
+    "zh": "制造能力导览"
+  },
+  "items": [
+    {
+      "id": "product-development",
+      "no": "01",
+      "icon": "drawing",
+      "title": {
+        "en": "Product Development",
+        "zh": "产品开发"
+      },
+      "subtitle": {
+        "en": "From Concept To Production",
+        "zh": "从概念到量产"
+      },
+      "intro": {
+        "en": "We support customers from early product concepts to mass production.",
+        "zh": "我们支持客户从早期产品概念到批量生产的全过程。"
+      },
+      "listTitle": {
+        "en": "Our engineering team provides:",
+        "zh": "我们的工程团队提供："
+      },
+      "list": [
+        {
+          "en": "Product structure evaluation",
+          "zh": "产品结构评估"
+        },
+        {
+          "en": "DFM analysis",
+          "zh": "DFM 可制造性分析"
+        },
+        {
+          "en": "3D modeling support",
+          "zh": "3D 建模支持"
+        },
+        {
+          "en": "Prototype development",
+          "zh": "样品开发"
+        },
+        {
+          "en": "Mold feasibility assessment",
+          "zh": "模具可行性评估"
+        }
+      ],
+      "note": {
+        "title": {
+          "en": "Why it matters:",
+          "zh": "为什么重要："
+        },
+        "text": {
+          "en": "Helping customers reduce development risks and improve production efficiency.",
+          "zh": "帮助客户降低开发风险，提升生产效率。"
+        }
+      },
+      "image": "electronics-group"
+    },
+    {
+      "id": "mold-manufacturing",
+      "no": "02",
       "icon": "mold",
       "title": {
-        "en": "Mold Design & Manufacturing",
-        "zh": "塑胶模具设计与制造"
+        "en": "Mold Manufacturing",
+        "zh": "模具制造"
       },
-      "desc": {
-        "en": "Tooling support from drawings, samples or product ideas through design, machining and trial molding.",
-        "zh": "根据图纸、样品或产品想法完成模具设计、加工与试模支持。"
-      }
+      "subtitle": {
+        "en": "In-house Mold Development",
+        "zh": "自有模具开发"
+      },
+      "intro": {
+        "en": "With our own mold workshop, we provide professional mold design and manufacturing services.",
+        "zh": "凭借自有模具车间，我们提供专业的模具设计与制造服务。"
+      },
+      "listTitle": {
+        "en": "Capabilities include:",
+        "zh": "能力包括："
+      },
+      "list": [
+        {
+          "en": "Mold design",
+          "zh": "模具设计"
+        },
+        {
+          "en": "Precision machining",
+          "zh": "精密加工"
+        },
+        {
+          "en": "CNC processing",
+          "zh": "CNC 加工"
+        },
+        {
+          "en": "EDM processing",
+          "zh": "EDM 放电加工"
+        },
+        {
+          "en": "Mold assembly",
+          "zh": "模具装配"
+        },
+        {
+          "en": "Mold testing",
+          "zh": "试模验证"
+        }
+      ],
+      "note": {
+        "title": {
+          "en": "Benefits:",
+          "zh": "优势："
+        },
+        "list": [
+          {
+            "en": "Better quality control",
+            "zh": "更好的质量控制"
+          },
+          {
+            "en": "Faster project communication",
+            "zh": "更快的项目沟通"
+          },
+          {
+            "en": "Reduced development time",
+            "zh": "缩短开发周期"
+          }
+        ]
+      },
+      "image": "mold-workshop"
     },
     {
-      "icon": "insert",
+      "id": "injection-molding",
+      "no": "03",
+      "icon": "press",
       "title": {
-        "en": "Insert Molding",
-        "zh": "嵌件注塑"
+        "en": "Injection Molding",
+        "zh": "注塑成型"
       },
-      "desc": {
-        "en": "Metal inserts, nuts, pins and screws integrated with plastic for stronger functional structures.",
-        "zh": "将五金嵌件、螺母、金属针或螺丝与塑胶结合，形成更强的功能结构。"
-      }
+      "subtitle": {
+        "en": "Stable Mass Production Capability",
+        "zh": "稳定的批量生产能力"
+      },
+      "intro": {
+        "en": "Our injection molding workshop is equipped with machines from small to large tonnage, including up to 800T injection molding machines.",
+        "zh": "我们的注塑车间配备从小吨位到大吨位的注塑机，最大可达 800T。"
+      },
+      "listTitle": {
+        "en": "We provide:",
+        "zh": "我们提供："
+      },
+      "list": [
+        {
+          "en": "Precision injection molding",
+          "zh": "精密注塑"
+        },
+        {
+          "en": "Engineering plastic molding",
+          "zh": "工程塑胶成型"
+        },
+        {
+          "en": "Mass production",
+          "zh": "批量生产"
+        },
+        {
+          "en": "Process optimization",
+          "zh": "工艺优化"
+        },
+        {
+          "en": "Production monitoring",
+          "zh": "生产监控"
+        },
+        {
+          "en": "Insert molding and plastic-metal integration",
+          "zh": "嵌件注塑与塑胶五金一体成型"
+        }
+      ],
+      "note": {
+        "title": {
+          "en": "Suitable for:",
+          "zh": "适用于："
+        },
+        "list": [
+          {
+            "en": "Electronic housings",
+            "zh": "电子外壳"
+          },
+          {
+            "en": "Industrial components",
+            "zh": "工业部件"
+          },
+          {
+            "en": "Automotive plastic parts",
+            "zh": "汽车塑胶件"
+          },
+          {
+            "en": "Smart device components",
+            "zh": "智能设备部件"
+          }
+        ]
+      },
+      "image": "injection-workshop"
     },
     {
-      "icon": "assembly",
+      "id": "secondary-processing",
+      "no": "04",
+      "icon": "brush",
       "title": {
-        "en": "Assembly Service",
-        "zh": "产品组装服务"
+        "en": "Secondary Processing",
+        "zh": "二次加工"
       },
-      "desc": {
-        "en": "Plastic, hardware, screws and simple accessories assembled, packed and prepared for shipment.",
-        "zh": "提供塑胶件、五金件、螺丝及简单配件装配、包装和出货准备。"
-      }
+      "subtitle": {
+        "en": "Complete Post-processing Solutions",
+        "zh": "完整的后处理解决方案"
+      },
+      "intro": {
+        "en": "To meet different product requirements, we provide additional processing services:",
+        "zh": "为满足不同产品需求，我们提供多种附加加工服务："
+      },
+      "list": [
+        {
+          "en": "Printing",
+          "zh": "印刷"
+        },
+        {
+          "en": "Laser engraving",
+          "zh": "激光雕刻"
+        },
+        {
+          "en": "Painting",
+          "zh": "喷涂"
+        },
+        {
+          "en": "Texture finishing",
+          "zh": "纹理处理"
+        },
+        {
+          "en": "Ultrasonic welding",
+          "zh": "超声波焊接"
+        },
+        {
+          "en": "Assembly processing",
+          "zh": "组装加工"
+        }
+      ],
+      "images": [
+        "finish-silk-printing",
+        "finish-laser-engraving",
+        "finish-painting",
+        "finish-texture"
+      ]
     },
     {
-      "icon": "oem",
+      "id": "assembly-packaging",
+      "no": "05",
+      "icon": "boxes",
       "title": {
-        "en": "OEM & ODM Service",
-        "zh": "OEM / ODM 定制服务"
+        "en": "Assembly & Packaging",
+        "zh": "组装与包装"
       },
-      "desc": {
-        "en": "Flexible support for drawings, samples, colors, surface processes, logos and packaging.",
-        "zh": "支持图纸、样品、颜色、表面工艺、LOGO 加工与包装方案等定制需求。"
-      }
+      "subtitle": {
+        "en": "From Components To Finished Products",
+        "zh": "从零部件到成品"
+      },
+      "intro": {
+        "en": "We provide integrated assembly solutions including:",
+        "zh": "我们提供集成化的组装解决方案，包括："
+      },
+      "list": [
+        {
+          "en": "Component assembly",
+          "zh": "部件组装"
+        },
+        {
+          "en": "Hardware installation",
+          "zh": "五金安装"
+        },
+        {
+          "en": "Product testing",
+          "zh": "产品测试"
+        },
+        {
+          "en": "Customized packaging",
+          "zh": "定制包装"
+        },
+        {
+          "en": "Shipment preparation",
+          "zh": "出货准备"
+        }
+      ],
+      "note": {
+        "text": {
+          "en": "Helping customers simplify supply chain management.",
+          "zh": "帮助客户简化供应链管理。"
+        }
+      },
+      "image": "warehouse-shipping"
     },
     {
+      "id": "quality-control",
+      "no": "06",
       "icon": "shield",
       "title": {
         "en": "Quality Control",
         "zh": "品质控制"
       },
-      "desc": {
-        "en": "Inspection from incoming material and trial molding to production, assembly and final shipment.",
-        "zh": "从来料、试模、注塑、组装到出货的流程检验，保障批量一致性。"
-      }
+      "subtitle": {
+        "en": "Reliable Quality Management",
+        "zh": "可靠的质量管理"
+      },
+      "intro": {
+        "en": "Quality is controlled throughout the entire manufacturing process.",
+        "zh": "质量管控贯穿整个制造过程。"
+      },
+      "listTitle": {
+        "en": "Our quality control includes:",
+        "zh": "我们的品质控制包括："
+      },
+      "checks": [
+        {
+          "title": {
+            "en": "Incoming Inspection",
+            "zh": "来料检验"
+          },
+          "desc": {
+            "en": "Checking raw materials and purchased components.",
+            "zh": "检查原材料与外购部件。"
+          }
+        },
+        {
+          "title": {
+            "en": "Process Inspection",
+            "zh": "过程检验"
+          },
+          "desc": {
+            "en": "Monitoring production quality during manufacturing.",
+            "zh": "监控制造过程中的生产质量。"
+          }
+        },
+        {
+          "title": {
+            "en": "Final Inspection",
+            "zh": "出货检验"
+          },
+          "desc": {
+            "en": "Ensuring finished products meet customer requirements before shipment.",
+            "zh": "确保成品在出货前满足客户要求。"
+          }
+        }
+      ],
+      "image": "quality-inspection"
     }
   ],
-  "projectFlow": {
+  "advantages": {
+    "eyebrow": {
+      "en": "Manufacturing Advantages",
+      "zh": "制造优势"
+    },
     "title": {
-      "en": "Custom Project Flow",
-      "zh": "定制项目流程"
+      "en": "Why Choose He An Xin Plastic?",
+      "zh": "为什么选择禾安鑫塑胶？"
     },
-    "subtitle": {
-      "en": "A clear workflow helps buyers know what to prepare and when key manufacturing decisions are made.",
-      "zh": "清晰流程帮助买家了解需要准备哪些资料，以及制造决策在哪些阶段完成。"
-    },
-    "steps": [
+    "items": [
       {
-        "icon": "chat",
+        "icon": "calendar",
         "title": {
-          "en": "Idea / Concept",
-          "zh": "需求沟通"
+          "en": "20+ Years Experience",
+          "zh": "20 年以上经验"
         },
         "desc": {
-          "en": "Discuss product use, drawings, samples and quantity.",
-          "zh": "沟通产品用途、图纸、样品和数量。"
+          "en": "Professional plastic manufacturing experience.",
+          "zh": "专业的塑胶制造经验。"
+        }
+      },
+      {
+        "icon": "press",
+        "title": {
+          "en": "Up To 800T Injection Machines",
+          "zh": "最大 800T 注塑机"
+        },
+        "desc": {
+          "en": "Supporting different product sizes and production requirements.",
+          "zh": "满足不同产品尺寸与生产需求。"
         }
       },
       {
         "icon": "drawing",
         "title": {
-          "en": "Design Review",
-          "zh": "结构评估"
+          "en": "Engineering Support",
+          "zh": "工程支持"
         },
         "desc": {
-          "en": "Review structure, material, DFM and quotation direction.",
-          "zh": "评估结构、材料、DFM 和报价方向。"
+          "en": "Professional team for product optimization and manufacturing solutions.",
+          "zh": "专业团队提供产品优化与制造方案。"
+        }
+      },
+      {
+        "icon": "handshake",
+        "title": {
+          "en": "Flexible OEM/ODM Service",
+          "zh": "灵活的 OEM/ODM 服务"
+        },
+        "desc": {
+          "en": "From prototype to mass production.",
+          "zh": "从样品到批量生产。"
+        }
+      },
+      {
+        "icon": "factory",
+        "title": {
+          "en": "Stable Production Capacity",
+          "zh": "稳定的产能"
+        },
+        "desc": {
+          "en": "Reliable production scheduling and delivery.",
+          "zh": "可靠的生产排期与交付。"
+        }
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Have A Plastic Project?",
+      "zh": "有塑胶项目需要合作？"
+    },
+    "desc": {
+      "en": "Send us your drawings, samples, or requirements. Our engineering team will provide professional suggestions and quotation.",
+      "zh": "请发送您的图纸、样品或需求，我们的工程团队将为您提供专业建议与报价。"
+    },
+    "primary": {
+      "label": {
+        "en": "Get A Quote",
+        "zh": "获取报价"
+      },
+      "href": "/get-a-quote"
+    },
+    "secondary": {
+      "label": {
+        "en": "Contact Us",
+        "zh": "联系我们"
+      },
+      "href": "/contact"
+    }
+  },
+  "process": {
+    "eyebrow": {
+      "en": "From Concept To Delivery",
+      "zh": "从产品概念到产品交付"
+    },
+    "title": {
+      "en": "One Team At Every Manufacturing Stage",
+      "zh": "一站式协同推进每个制造环节"
+    },
+    "steps": [
+      {
+        "icon": "drawing",
+        "title": {
+          "en": "Product Development",
+          "zh": "产品开发与工程评估"
         }
       },
       {
         "icon": "mold",
         "title": {
-          "en": "Mold Making",
-          "zh": "模具开发"
-        },
-        "desc": {
-          "en": "Build the mold after design confirmation.",
-          "zh": "设计确认后进行模具制造。"
-        }
-      },
-      {
-        "icon": "tray",
-        "title": {
-          "en": "Sample Trial",
-          "zh": "打样试模"
-        },
-        "desc": {
-          "en": "Trial mold, inspect samples and tune the process.",
-          "zh": "试模、检查样品并优化工艺。"
-        }
-      },
-      {
-        "icon": "factory",
-        "title": {
-          "en": "Mass Production",
-          "zh": "批量生产"
-        },
-        "desc": {
-          "en": "Run stable production after sample approval.",
-          "zh": "样品确认后进入稳定量产。"
-        }
-      },
-      {
-        "icon": "boxes",
-        "title": {
-          "en": "Delivery",
-          "zh": "交付"
-        },
-        "desc": {
-          "en": "Inspect, assemble, pack and ship the order.",
-          "zh": "检验、组装、包装并完成出货。"
-        }
-      }
-    ]
-  },
-  "moldFlow": {
-    "title": {
-      "en": "Mold Development & Production Capacity",
-      "zh": "模具开发与生产能力"
-    },
-    "subtitle": {
-      "en": "We work from samples, 2D drawings, 3D files or custom requirements to support efficient sampling and reliable mass production.",
-      "zh": "可根据样品、2D 图纸、3D 文件或定制需求进行开发，支持高效打样与稳定量产。"
-    },
-    "steps": [
-      {
-        "icon": "document",
-        "title": {
-          "en": "Requirement",
-          "zh": "需求"
-        },
-        "desc": {
-          "en": "Confirm drawings, samples and target use.",
-          "zh": "确认图纸、样品和目标用途。"
-        }
-      },
-      {
-        "icon": "drawing",
-        "title": {
-          "en": "Drawing Review",
-          "zh": "图纸评估"
-        },
-        "desc": {
-          "en": "Check structure, draft and tooling risks.",
-          "zh": "检查结构、脱模和开模风险。"
-        }
-      },
-      {
-        "icon": "monitor",
-        "title": {
-          "en": "Mold Design",
-          "zh": "模具设计"
-        },
-        "desc": {
-          "en": "Design mold structure for production.",
-          "zh": "设计适合量产的模具结构。"
-        }
-      },
-      {
-        "icon": "cnc",
-        "title": {
           "en": "Mold Manufacturing",
-          "zh": "模具加工"
-        },
-        "desc": {
-          "en": "Machine, assemble and fit the mold.",
-          "zh": "完成模具加工、装配与合模。"
+          "zh": "模具制造"
         }
       },
       {
-        "icon": "injection",
+        "icon": "press",
         "title": {
-          "en": "Trial Molding",
-          "zh": "试模打样"
-        },
-        "desc": {
-          "en": "Produce samples for dimension and appearance review.",
-          "zh": "生产样品用于尺寸和外观确认。"
+          "en": "Injection & Insert Molding",
+          "zh": "注塑与嵌件成型"
         }
       },
       {
-        "icon": "factory",
+        "icon": "brush",
         "title": {
-          "en": "Mass Production",
-          "zh": "批量生产"
-        },
-        "desc": {
-          "en": "Move into stable production after approval.",
-          "zh": "确认后进入稳定批量生产。"
+          "en": "Secondary Processing",
+          "zh": "二次加工"
+        }
+      },
+      {
+        "icon": "assembly",
+        "title": {
+          "en": "Assembly & Packaging",
+          "zh": "组装与包装"
+        }
+      },
+      {
+        "icon": "shield",
+        "title": {
+          "en": "Quality Inspection & Shipment",
+          "zh": "品质检验与出货"
         }
       }
     ]
-  },
-  "gallery": [
-    {
-      "alt": {
-        "en": "Project discussion with drawings",
-        "zh": "图纸项目沟通"
-      },
-      "image": "custom-plastic-03"
-    },
-    {
-      "alt": {
-        "en": "Precision mold manufacturing",
-        "zh": "精密模具制造"
-      },
-      "image": "insert-molding-06"
-    },
-    {
-      "alt": {
-        "en": "Injection molding machines",
-        "zh": "注塑机生产线"
-      },
-      "image": "industrial-component-08"
-    },
-    {
-      "alt": {
-        "en": "Inspection and samples",
-        "zh": "样品检验"
-      },
-      "image": "display-box-01"
-    }
-  ],
-  "capacityStats": [
-    {
-      "icon": "mold",
-      "title": {
-        "en": "Custom Mold Development",
-        "zh": "定制模具开发"
-      },
-      "desc": {
-        "en": "Tooling from drawings, samples or product requirements.",
-        "zh": "支持图纸、样品或项目需求开模。"
-      }
-    },
-    {
-      "icon": "press",
-      "title": {
-        "en": "Up to 800T Injection Machines",
-        "zh": "注塑机最大 800T"
-      },
-      "desc": {
-        "en": "Capacity for varied small and medium plastic products.",
-        "zh": "覆盖多类中小型塑胶产品生产。"
-      }
-    },
-    {
-      "icon": "shield",
-      "title": {
-        "en": "Stable OEM / ODM Production",
-        "zh": "稳定 OEM / ODM 生产"
-      },
-      "desc": {
-        "en": "Process control supports repeated production orders.",
-        "zh": "通过过程管控支持多批次稳定交付。"
-      }
-    }
-  ],
-  "cta": {
-    "title": {
-      "en": "Ready to review your plastic part project?",
-      "zh": "准备评估您的塑胶件项目？"
-    },
-    "desc": {
-      "en": "Send drawings, samples, material requirements and quantity so our team can evaluate tooling and production feasibility.",
-      "zh": "发送图纸、样品、材料要求和数量，我们会评估开模与生产可行性。"
-    },
-    "button": {
-      "en": "Get a Quote",
-      "zh": "获取报价"
-    }
   }
 }

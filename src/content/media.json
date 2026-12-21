@@ -1,775 +1,361 @@
 {
-  "banners": {
-    "home": {
-      "id": "homeBanner",
-      "src": "images/products/banner-home.png",
-      "source": "docs/产品画册/产品图片/首页Banner图.png",
-      "width": 1672,
-      "height": 941,
-      "alt": {
-        "en": "Custom plastic injection product group homepage background",
-        "zh": "首页首屏定制塑胶注塑产品组合背景图"
-      }
-    },
-    "productLine": {
-      "id": "productLineBanner",
-      "src": "images/products/banner-product-line.webp",
-      "source": "docs/产品画册/产品图片/Banner图-2.png",
-      "width": 1600,
-      "height": 640,
-      "alt": {
-        "en": "Custom plastic product group banner",
-        "zh": "定制塑胶产品组合横幅图"
-      }
-    }
-  },
-  "categories": {
-    "electronicHousings": [
-      {
-        "id": "electronic-housing-01",
-        "src": "images/products/electronic-housing-01.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/1.jfif",
-        "width": 800,
-        "height": 800,
-        "alt": {
-          "en": "Plastic electronic enclosure 1",
-          "zh": "塑胶电子外壳 1"
-        }
-      },
-      {
-        "id": "electronic-housing-02",
-        "src": "images/products/electronic-housing-02.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/2.jfif",
-        "width": 480,
-        "height": 480,
-        "alt": {
-          "en": "Plastic electronic enclosure 2",
-          "zh": "塑胶电子外壳 2"
-        }
-      },
-      {
-        "id": "electronic-housing-03",
-        "src": "images/products/electronic-housing-03.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/3.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 3",
-          "zh": "塑胶电子外壳 3"
-        }
-      },
-      {
-        "id": "electronic-housing-04",
-        "src": "images/products/electronic-housing-04.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/4.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 4",
-          "zh": "塑胶电子外壳 4"
-        }
-      },
-      {
-        "id": "electronic-housing-05",
-        "src": "images/products/electronic-housing-05.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/5.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 5",
-          "zh": "塑胶电子外壳 5"
-        }
-      },
-      {
-        "id": "electronic-housing-06",
-        "src": "images/products/electronic-housing-06.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/6.png",
-        "width": 800,
-        "height": 800,
-        "alt": {
-          "en": "Plastic electronic enclosure 6",
-          "zh": "塑胶电子外壳 6"
-        }
-      },
-      {
-        "id": "electronic-housing-07",
-        "src": "images/products/electronic-housing-07.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 7",
-          "zh": "塑胶电子外壳 7"
-        }
-      },
-      {
-        "id": "electronic-housing-08",
-        "src": "images/products/electronic-housing-08.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/8.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 8",
-          "zh": "塑胶电子外壳 8"
-        }
-      },
-      {
-        "id": "electronic-housing-09",
-        "src": "images/products/electronic-housing-09.webp",
-        "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/9.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic electronic enclosure 9",
-          "zh": "塑胶电子外壳 9"
-        }
-      }
-    ],
-    "industrialComponents": [
-      {
-        "id": "industrial-component-01",
-        "src": "images/products/industrial-component-01.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/5.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component 5",
-          "zh": "工业塑胶零部件 5"
-        }
-      },
-      {
-        "id": "industrial-component-02",
-        "src": "images/products/industrial-component-02.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/6.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component 6",
-          "zh": "工业塑胶零部件 6"
-        }
-      },
-      {
-        "id": "industrial-component-03",
-        "src": "images/products/industrial-component-03.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component 7",
-          "zh": "工业塑胶零部件 7"
-        }
-      },
-      {
-        "id": "industrial-component-04",
-        "src": "images/products/industrial-component-04.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/8.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component 8",
-          "zh": "工业塑胶零部件 8"
-        }
-      },
-      {
-        "id": "industrial-component-05",
-        "src": "images/products/industrial-component-05.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/Automotive & Mechanical Plastic Parts.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component Automotive & Mechanical Plastic Parts",
-          "zh": "工业塑胶零部件 Automotive & Mechanical Plastic Parts"
-        }
-      },
-      {
-        "id": "industrial-component-06",
-        "src": "images/products/industrial-component-06.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/Electronic Plastic Parts.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component Electronic Plastic Parts",
-          "zh": "工业塑胶零部件 Electronic Plastic Parts"
-        }
-      },
-      {
-        "id": "industrial-component-07",
-        "src": "images/products/industrial-component-07.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/Industrial Plastic Housings.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component Industrial Plastic Housings",
-          "zh": "工业塑胶零部件 Industrial Plastic Housings"
-        }
-      },
-      {
-        "id": "industrial-component-08",
-        "src": "images/products/industrial-component-08.webp",
-        "source": "docs/产品画册/产品图片/2.工业零部件/Plastic Structural Components.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Industrial plastic component Plastic Structural Components",
-          "zh": "工业塑胶零部件 Plastic Structural Components"
-        }
-      }
-    ],
-    "smartHomeAppliance": [
-      {
-        "id": "smart-home-appliance-01",
-        "src": "images/products/smart-home-appliance-01.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/1.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 1",
-          "zh": "智能家居与小家电塑胶件 1"
-        }
-      },
-      {
-        "id": "smart-home-appliance-02",
-        "src": "images/products/smart-home-appliance-02.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/2.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 2",
-          "zh": "智能家居与小家电塑胶件 2"
-        }
-      },
-      {
-        "id": "smart-home-appliance-03",
-        "src": "images/products/smart-home-appliance-03.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/3.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 3",
-          "zh": "智能家居与小家电塑胶件 3"
-        }
-      },
-      {
-        "id": "smart-home-appliance-04",
-        "src": "images/products/smart-home-appliance-04.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/4.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 4",
-          "zh": "智能家居与小家电塑胶件 4"
-        }
-      },
-      {
-        "id": "smart-home-appliance-05",
-        "src": "images/products/smart-home-appliance-05.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/5.png",
-        "width": 1122,
-        "height": 1402,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 5",
-          "zh": "智能家居与小家电塑胶件 5"
-        }
-      },
-      {
-        "id": "smart-home-appliance-06",
-        "src": "images/products/smart-home-appliance-06.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/6.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 6",
-          "zh": "智能家居与小家电塑胶件 6"
-        }
-      },
-      {
-        "id": "smart-home-appliance-07",
-        "src": "images/products/smart-home-appliance-07.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 7",
-          "zh": "智能家居与小家电塑胶件 7"
-        }
-      },
-      {
-        "id": "smart-home-appliance-08",
-        "src": "images/products/smart-home-appliance-08.webp",
-        "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/8.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Smart home and small appliance plastic part 8",
-          "zh": "智能家居与小家电塑胶件 8"
-        }
-      }
-    ],
-    "automotiveComponents": [
-      {
-        "id": "automotive-component-01",
-        "src": "images/products/automotive-component-01.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/2.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 2",
-          "zh": "汽车塑胶零部件 2"
-        }
-      },
-      {
-        "id": "automotive-component-02",
-        "src": "images/products/automotive-component-02.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/3.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 3",
-          "zh": "汽车塑胶零部件 3"
-        }
-      },
-      {
-        "id": "automotive-component-03",
-        "src": "images/products/automotive-component-03.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/4.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 4",
-          "zh": "汽车塑胶零部件 4"
-        }
-      },
-      {
-        "id": "automotive-component-04",
-        "src": "images/products/automotive-component-04.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/5.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 5",
-          "zh": "汽车塑胶零部件 5"
-        }
-      },
-      {
-        "id": "automotive-component-05",
-        "src": "images/products/automotive-component-05.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/6.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 6",
-          "zh": "汽车塑胶零部件 6"
-        }
-      },
-      {
-        "id": "automotive-component-06",
-        "src": "images/products/automotive-component-06.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component 7",
-          "zh": "汽车塑胶零部件 7"
-        }
-      },
-      {
-        "id": "automotive-component-07",
-        "src": "images/products/automotive-component-07.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/8.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Automotive plastic component 8",
-          "zh": "汽车塑胶零部件 8"
-        }
-      },
-      {
-        "id": "automotive-component-08",
-        "src": "images/products/automotive-component-08.webp",
-        "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/Automotive Plastic Brackets.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Automotive plastic component Automotive Plastic Brackets",
-          "zh": "汽车塑胶零部件 Automotive Plastic Brackets"
-        }
-      }
-    ],
-    "insertMolding": [
-      {
-        "id": "insert-molding-01",
-        "src": "images/products/insert-molding-01.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/1.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 1",
-          "zh": "五金塑胶嵌件成型件 1"
-        }
-      },
-      {
-        "id": "insert-molding-02",
-        "src": "images/products/insert-molding-02.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/2.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 2",
-          "zh": "五金塑胶嵌件成型件 2"
-        }
-      },
-      {
-        "id": "insert-molding-03",
-        "src": "images/products/insert-molding-03.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/3.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 3",
-          "zh": "五金塑胶嵌件成型件 3"
-        }
-      },
-      {
-        "id": "insert-molding-04",
-        "src": "images/products/insert-molding-04.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/4.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 4",
-          "zh": "五金塑胶嵌件成型件 4"
-        }
-      },
-      {
-        "id": "insert-molding-05",
-        "src": "images/products/insert-molding-05.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/5.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 5",
-          "zh": "五金塑胶嵌件成型件 5"
-        }
-      },
-      {
-        "id": "insert-molding-06",
-        "src": "images/products/insert-molding-06.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/6.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 6",
-          "zh": "五金塑胶嵌件成型件 6"
-        }
-      },
-      {
-        "id": "insert-molding-07",
-        "src": "images/products/insert-molding-07.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 7",
-          "zh": "五金塑胶嵌件成型件 7"
-        }
-      },
-      {
-        "id": "insert-molding-08",
-        "src": "images/products/insert-molding-08.webp",
-        "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/8.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic and metal insert molded part 8",
-          "zh": "五金塑胶嵌件成型件 8"
-        }
-      }
-    ],
-    "customPlasticProducts": [
-      {
-        "id": "custom-plastic-01",
-        "src": "images/products/custom-plastic-01.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/1.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 1",
-          "zh": "定制塑胶产品 1"
-        }
-      },
-      {
-        "id": "custom-plastic-02",
-        "src": "images/products/custom-plastic-02.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/2.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 2",
-          "zh": "定制塑胶产品 2"
-        }
-      },
-      {
-        "id": "custom-plastic-03",
-        "src": "images/products/custom-plastic-03.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/3.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 3",
-          "zh": "定制塑胶产品 3"
-        }
-      },
-      {
-        "id": "custom-plastic-04",
-        "src": "images/products/custom-plastic-04.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/4.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 4",
-          "zh": "定制塑胶产品 4"
-        }
-      },
-      {
-        "id": "custom-plastic-05",
-        "src": "images/products/custom-plastic-05.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/5.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 5",
-          "zh": "定制塑胶产品 5"
-        }
-      },
-      {
-        "id": "custom-plastic-06",
-        "src": "images/products/custom-plastic-06.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/6.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 6",
-          "zh": "定制塑胶产品 6"
-        }
-      },
-      {
-        "id": "custom-plastic-07",
-        "src": "images/products/custom-plastic-07.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/7.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 7",
-          "zh": "定制塑胶产品 7"
-        }
-      },
-      {
-        "id": "custom-plastic-08",
-        "src": "images/products/custom-plastic-08.webp",
-        "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/8.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Custom plastic product 8",
-          "zh": "定制塑胶产品 8"
-        }
-      }
-    ],
-    "displayBoxes": [
-      {
-        "id": "display-box-01",
-        "src": "images/products/display-box-01.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/106#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 106#",
-          "zh": "塑胶展示盒 106#"
-        }
-      },
-      {
-        "id": "display-box-02",
-        "src": "images/products/display-box-02.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/120#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 120#",
-          "zh": "塑胶展示盒 120#"
-        }
-      },
-      {
-        "id": "display-box-03",
-        "src": "images/products/display-box-03.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/150#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 150#",
-          "zh": "塑胶展示盒 150#"
-        }
-      },
-      {
-        "id": "display-box-04",
-        "src": "images/products/display-box-04.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/150#高.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic display box 150#高",
-          "zh": "塑胶展示盒 150#高"
-        }
-      },
-      {
-        "id": "display-box-05",
-        "src": "images/products/display-box-05.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/163#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 163#",
-          "zh": "塑胶展示盒 163#"
-        }
-      },
-      {
-        "id": "display-box-06",
-        "src": "images/products/display-box-06.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/165#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 165#",
-          "zh": "塑胶展示盒 165#"
-        }
-      },
-      {
-        "id": "display-box-07",
-        "src": "images/products/display-box-07.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/165#1.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 165#1",
-          "zh": "塑胶展示盒 165#1"
-        }
-      },
-      {
-        "id": "display-box-08",
-        "src": "images/products/display-box-08.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/180#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 180#",
-          "zh": "塑胶展示盒 180#"
-        }
-      },
-      {
-        "id": "display-box-09",
-        "src": "images/products/display-box-09.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/185#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 185#",
-          "zh": "塑胶展示盒 185#"
-        }
-      },
-      {
-        "id": "display-box-10",
-        "src": "images/products/display-box-10.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/190#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 190#",
-          "zh": "塑胶展示盒 190#"
-        }
-      },
-      {
-        "id": "display-box-11",
-        "src": "images/products/display-box-11.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/200#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 200#",
-          "zh": "塑胶展示盒 200#"
-        }
-      },
-      {
-        "id": "display-box-12",
-        "src": "images/products/display-box-12.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/330#.png",
-        "width": 1200,
-        "height": 1200,
-        "alt": {
-          "en": "Plastic display box 330#",
-          "zh": "塑胶展示盒 330#"
-        }
-      },
-      {
-        "id": "display-box-13",
-        "src": "images/products/display-box-13.webp",
-        "source": "docs/产品画册/产品图片/7.展示盒/340#.png",
-        "width": 1200,
-        "height": 900,
-        "alt": {
-          "en": "Plastic display box 340#",
-          "zh": "塑胶展示盒 340#"
-        }
-      }
-    ]
-  },
   "assetMap": {
-    "homeBanner": {
-      "id": "homeBanner",
-      "src": "images/products/banner-home.png",
-      "source": "docs/产品画册/产品图片/首页Banner图.png",
-      "width": 1672,
-      "height": 941,
+    "hero-workshop": {
+      "id": "hero-workshop",
+      "src": "images/factory/hero-workshop.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/1.第一屏车间图.png",
+      "width": 1920,
+      "height": 800,
       "alt": {
-        "en": "Custom plastic injection product group homepage background",
-        "zh": "首页首屏定制塑胶注塑产品组合背景图"
+        "en": "Injection molding workshop with rows of injection machines",
+        "zh": "注塑车间全景，注塑机整齐排列"
       }
     },
-    "productLineBanner": {
-      "id": "productLineBanner",
-      "src": "images/products/banner-product-line.webp",
-      "source": "docs/产品画册/产品图片/Banner图-2.png",
+    "about-hero": {
+      "id": "about-hero",
+      "src": "images/factory/about-hero.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/2.关于我们/首图.png",
+      "width": 1920,
+      "height": 800,
+      "alt": {
+        "en": "Injection molding factory floor with technicians at work",
+        "zh": "注塑工厂车间，技术人员正在作业"
+      }
+    },
+    "factory-exterior": {
+      "id": "factory-exterior",
+      "src": "images/factory/factory-exterior.webp",
+      "source": "docs/甲方资料/新建官网资料/公司门口照.png",
+      "width": 1448,
+      "height": 1086,
+      "alt": {
+        "en": "He An Xin Plastic factory building in Dongguan",
+        "zh": "东莞禾安鑫塑胶工厂外观"
+      }
+    },
+    "mold-workshop": {
+      "id": "mold-workshop",
+      "src": "images/factory/mold-workshop.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/2.关于我们/1.模具车间.png",
+      "width": 1448,
+      "height": 1086,
+      "alt": {
+        "en": "In-house mold workshop with CNC machining",
+        "zh": "厂内模具车间与 CNC 加工"
+      }
+    },
+    "injection-workshop": {
+      "id": "injection-workshop",
+      "src": "images/factory/injection-workshop.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/2.关于我们/2注塑车间.png",
+      "width": 1448,
+      "height": 1086,
+      "alt": {
+        "en": "Injection molding workshop with large-tonnage machines",
+        "zh": "大吨位注塑机生产车间"
+      }
+    },
+    "quality-inspection": {
+      "id": "quality-inspection",
+      "src": "images/factory/quality-inspection.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/2.关于我们/3.品质检查.png",
+      "width": 1448,
+      "height": 1086,
+      "alt": {
+        "en": "Quality inspection of molded plastic parts",
+        "zh": "塑胶件品质检验"
+      }
+    },
+    "warehouse-shipping": {
+      "id": "warehouse-shipping",
+      "src": "images/factory/warehouse-shipping.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/2.关于我们/4.仓库出货图.png",
+      "width": 1448,
+      "height": 1086,
+      "alt": {
+        "en": "Packaging and shipment warehouse",
+        "zh": "包装与出货仓库"
+      }
+    },
+    "electronics-group": {
+      "id": "electronics-group",
+      "src": "images/factory/electronics-group.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/电子.png",
+      "width": 1535,
+      "height": 1024,
+      "alt": {
+        "en": "Group of custom plastic electronic enclosures",
+        "zh": "定制塑胶电子外壳组合"
+      }
+    },
+    "banner-electronic": {
+      "id": "banner-electronic",
+      "src": "images/categories/banner-electronic.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/1.电子.png",
+      "width": 1920,
+      "height": 768,
+      "alt": {
+        "en": "Plastic electronic enclosures banner",
+        "zh": "塑胶电子外壳横幅图"
+      }
+    },
+    "banner-industrial": {
+      "id": "banner-industrial",
+      "src": "images/categories/banner-industrial.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/2.工业电子.png",
+      "width": 1920,
+      "height": 757,
+      "alt": {
+        "en": "Industrial plastic components banner",
+        "zh": "工业塑胶零部件横幅图"
+      }
+    },
+    "banner-smart-home": {
+      "id": "banner-smart-home",
+      "src": "images/categories/banner-smart-home.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/3.小家电.jpg",
       "width": 1600,
-      "height": 640,
+      "height": 630,
       "alt": {
-        "en": "Custom plastic product group banner",
-        "zh": "定制塑胶产品组合横幅图"
+        "en": "Smart home and small appliance parts banner",
+        "zh": "智能家居及小家电塑胶件横幅图"
       }
     },
-    "electronic-housing-01": {
-      "id": "electronic-housing-01",
-      "src": "images/products/electronic-housing-01.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/1.jfif",
+    "banner-automotive": {
+      "id": "banner-automotive",
+      "src": "images/categories/banner-automotive.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/4.汽车塑胶件.png",
+      "width": 1920,
+      "height": 756,
+      "alt": {
+        "en": "Automotive plastic components banner",
+        "zh": "汽车塑胶零部件横幅图"
+      }
+    },
+    "banner-insert": {
+      "id": "banner-insert",
+      "src": "images/categories/banner-insert.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/5.五金嵌入件.jpg",
+      "width": 1600,
+      "height": 630,
+      "alt": {
+        "en": "Plastic and metal insert molding parts banner",
+        "zh": "五金塑胶嵌件注塑件横幅图"
+      }
+    },
+    "banner-custom": {
+      "id": "banner-custom",
+      "src": "images/categories/banner-custom.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/6.其他塑件件.png",
+      "width": 1920,
+      "height": 756,
+      "alt": {
+        "en": "Custom plastic products banner",
+        "zh": "定制塑胶产品横幅图"
+      }
+    },
+    "banner-display": {
+      "id": "banner-display",
+      "src": "images/categories/banner-display.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/3.Plastic/7.透明模型盒.png",
+      "width": 1920,
+      "height": 756,
+      "alt": {
+        "en": "Transparent display box banner",
+        "zh": "透明展示盒横幅图"
+      }
+    },
+    "cover-electronic": {
+      "id": "cover-electronic",
+      "src": "images/categories/cover-electronic.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/1.电子外壳.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Black plastic electronic enclosure",
+        "zh": "黑色塑胶电子外壳"
+      }
+    },
+    "cover-industrial": {
+      "id": "cover-industrial",
+      "src": "images/categories/cover-industrial.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/2.工业零部件.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Industrial plastic components",
+        "zh": "工业塑胶零部件"
+      }
+    },
+    "cover-smart-home": {
+      "id": "cover-smart-home",
+      "src": "images/categories/cover-smart-home.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/3.小家电.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Smart home and small appliance plastic parts",
+        "zh": "智能家居及小家电塑胶件"
+      }
+    },
+    "cover-automotive": {
+      "id": "cover-automotive",
+      "src": "images/categories/cover-automotive.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/4.汽车小型塑胶配件.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Automotive plastic components",
+        "zh": "汽车塑胶零部件"
+      }
+    },
+    "cover-insert": {
+      "id": "cover-insert",
+      "src": "images/categories/cover-insert.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/5.五金塑件组合件.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic and metal insert molded parts",
+        "zh": "五金塑胶嵌件注塑件"
+      }
+    },
+    "cover-custom": {
+      "id": "cover-custom",
+      "src": "images/categories/cover-custom.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/6.其他塑胶产品.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Custom plastic products",
+        "zh": "定制塑胶产品"
+      }
+    },
+    "cover-display": {
+      "id": "cover-display",
+      "src": "images/categories/cover-display.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/7.模型盒.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Transparent display case",
+        "zh": "透明展示盒"
+      }
+    },
+    "material-abs": {
+      "id": "material-abs",
+      "src": "images/materials/material-abs.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/ABS.png",
       "width": 800,
       "height": 800,
+      "alt": {
+        "en": "ABS plastic pellets",
+        "zh": "ABS 塑胶粒子"
+      }
+    },
+    "material-pc-abs": {
+      "id": "material-pc-abs",
+      "src": "images/materials/material-pc-abs.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/PC-ABS.png",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "PC+ABS alloy plastic pellets",
+        "zh": "PC+ABS 合金塑胶粒子"
+      }
+    },
+    "material-pp": {
+      "id": "material-pp",
+      "src": "images/materials/material-pp.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/PP.png",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Polypropylene plastic pellets",
+        "zh": "聚丙烯塑胶粒子"
+      }
+    },
+    "material-pa": {
+      "id": "material-pa",
+      "src": "images/materials/material-pa.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/PA.png",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "en": "Nylon PA plastic pellets",
+        "zh": "尼龙 PA 塑胶粒子"
+      }
+    },
+    "finish-painting": {
+      "id": "finish-painting",
+      "src": "images/materials/finish-painting.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/喷油效果图.png",
+      "width": 1400,
+      "height": 788,
+      "alt": {
+        "en": "Painted plastic housing finish",
+        "zh": "塑胶外壳喷涂效果"
+      }
+    },
+    "finish-silk-printing": {
+      "id": "finish-silk-printing",
+      "src": "images/materials/finish-silk-printing.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/丝印效果图.png",
+      "width": 1400,
+      "height": 933,
+      "alt": {
+        "en": "Silk printed logo on plastic housings",
+        "zh": "塑胶外壳丝印 LOGO 效果"
+      }
+    },
+    "finish-laser-engraving": {
+      "id": "finish-laser-engraving",
+      "src": "images/materials/finish-laser-engraving.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/激光雕刻.png",
+      "width": 1400,
+      "height": 933,
+      "alt": {
+        "en": "Laser engraved plastic part",
+        "zh": "塑胶件激光雕刻效果"
+      }
+    },
+    "finish-texture": {
+      "id": "finish-texture",
+      "src": "images/materials/finish-texture.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/5/晒纹效果图.png",
+      "width": 1400,
+      "height": 933,
+      "alt": {
+        "en": "Textured plastic surface finish",
+        "zh": "塑胶表面晒纹效果"
+      }
+    },
+    "electronic-01": {
+      "id": "electronic-01",
+      "src": "images/products/electronic-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/4-4.png",
+      "width": 1200,
+      "height": 1200,
       "alt": {
         "en": "Plastic electronic enclosure 1",
         "zh": "塑胶电子外壳 1"
       }
     },
-    "electronic-housing-02": {
-      "id": "electronic-housing-02",
-      "src": "images/products/electronic-housing-02.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/2.jfif",
-      "width": 480,
-      "height": 480,
+    "electronic-02": {
+      "id": "electronic-02",
+      "src": "images/products/electronic-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/5-5.png",
+      "width": 1200,
+      "height": 1200,
       "alt": {
         "en": "Plastic electronic enclosure 2",
         "zh": "塑胶电子外壳 2"
       }
     },
-    "electronic-housing-03": {
-      "id": "electronic-housing-03",
-      "src": "images/products/electronic-housing-03.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/3.png",
+    "electronic-03": {
+      "id": "electronic-03",
+      "src": "images/products/electronic-03.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/6-1.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -777,21 +363,21 @@
         "zh": "塑胶电子外壳 3"
       }
     },
-    "electronic-housing-04": {
-      "id": "electronic-housing-04",
-      "src": "images/products/electronic-housing-04.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/4.png",
-      "width": 1200,
-      "height": 1200,
+    "electronic-04": {
+      "id": "electronic-04",
+      "src": "images/products/electronic-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/6.png",
+      "width": 800,
+      "height": 800,
       "alt": {
         "en": "Plastic electronic enclosure 4",
         "zh": "塑胶电子外壳 4"
       }
     },
-    "electronic-housing-05": {
-      "id": "electronic-housing-05",
-      "src": "images/products/electronic-housing-05.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/5.png",
+    "electronic-05": {
+      "id": "electronic-05",
+      "src": "images/products/electronic-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/8.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -799,21 +385,21 @@
         "zh": "塑胶电子外壳 5"
       }
     },
-    "electronic-housing-06": {
-      "id": "electronic-housing-06",
-      "src": "images/products/electronic-housing-06.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/6.png",
-      "width": 800,
-      "height": 800,
+    "electronic-06": {
+      "id": "electronic-06",
+      "src": "images/products/electronic-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/9.png",
+      "width": 1200,
+      "height": 1200,
       "alt": {
         "en": "Plastic electronic enclosure 6",
         "zh": "塑胶电子外壳 6"
       }
     },
-    "electronic-housing-07": {
-      "id": "electronic-housing-07",
-      "src": "images/products/electronic-housing-07.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/7.png",
+    "electronic-07": {
+      "id": "electronic-07",
+      "src": "images/categories/cover-electronic.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/1.电子外壳.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -821,10 +407,10 @@
         "zh": "塑胶电子外壳 7"
       }
     },
-    "electronic-housing-08": {
-      "id": "electronic-housing-08",
-      "src": "images/products/electronic-housing-08.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/8.png",
+    "electronic-08": {
+      "id": "electronic-08",
+      "src": "images/products/electronic-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/A.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -832,10 +418,10 @@
         "zh": "塑胶电子外壳 8"
       }
     },
-    "electronic-housing-09": {
-      "id": "electronic-housing-09",
-      "src": "images/products/electronic-housing-09.webp",
-      "source": "docs/产品画册/产品图片/1.电子工业塑胶外壳/9.png",
+    "electronic-09": {
+      "id": "electronic-09",
+      "src": "images/products/electronic-09.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/B.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -843,10 +429,120 @@
         "zh": "塑胶电子外壳 9"
       }
     },
-    "industrial-component-01": {
-      "id": "industrial-component-01",
-      "src": "images/products/industrial-component-01.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/5.png",
+    "electronic-10": {
+      "id": "electronic-10",
+      "src": "images/products/electronic-10.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/C.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 10",
+        "zh": "塑胶电子外壳 10"
+      }
+    },
+    "electronic-11": {
+      "id": "electronic-11",
+      "src": "images/products/electronic-11.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/D.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 11",
+        "zh": "塑胶电子外壳 11"
+      }
+    },
+    "electronic-12": {
+      "id": "electronic-12",
+      "src": "images/products/electronic-12.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/E.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 12",
+        "zh": "塑胶电子外壳 12"
+      }
+    },
+    "electronic-13": {
+      "id": "electronic-13",
+      "src": "images/products/electronic-13.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/F.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 13",
+        "zh": "塑胶电子外壳 13"
+      }
+    },
+    "electronic-14": {
+      "id": "electronic-14",
+      "src": "images/products/electronic-14.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/G.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 14",
+        "zh": "塑胶电子外壳 14"
+      }
+    },
+    "electronic-15": {
+      "id": "electronic-15",
+      "src": "images/products/electronic-15.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/1.电子工业塑胶外壳/H.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Plastic electronic enclosure 15",
+        "zh": "塑胶电子外壳 15"
+      }
+    },
+    "industrial-01": {
+      "id": "industrial-01",
+      "src": "images/products/industrial-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/5.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Industrial plastic component 1",
+        "zh": "工业塑胶零部件 1"
+      }
+    },
+    "industrial-02": {
+      "id": "industrial-02",
+      "src": "images/products/industrial-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/6.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Industrial plastic component 2",
+        "zh": "工业塑胶零部件 2"
+      }
+    },
+    "industrial-03": {
+      "id": "industrial-03",
+      "src": "images/products/industrial-03.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/7.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Industrial plastic component 3",
+        "zh": "工业塑胶零部件 3"
+      }
+    },
+    "industrial-04": {
+      "id": "industrial-04",
+      "src": "images/products/industrial-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/8.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Industrial plastic component 4",
+        "zh": "工业塑胶零部件 4"
+      }
+    },
+    "industrial-05": {
+      "id": "industrial-05",
+      "src": "images/products/industrial-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/aaa.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -854,10 +550,10 @@
         "zh": "工业塑胶零部件 5"
       }
     },
-    "industrial-component-02": {
-      "id": "industrial-component-02",
-      "src": "images/products/industrial-component-02.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/6.png",
+    "industrial-06": {
+      "id": "industrial-06",
+      "src": "images/products/industrial-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/Automotive & Mechanical Plastic Parts.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -865,10 +561,10 @@
         "zh": "工业塑胶零部件 6"
       }
     },
-    "industrial-component-03": {
-      "id": "industrial-component-03",
-      "src": "images/products/industrial-component-03.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/7.png",
+    "industrial-07": {
+      "id": "industrial-07",
+      "src": "images/categories/cover-industrial.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/2.工业零部件.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -876,10 +572,10 @@
         "zh": "工业塑胶零部件 7"
       }
     },
-    "industrial-component-04": {
-      "id": "industrial-component-04",
-      "src": "images/products/industrial-component-04.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/8.png",
+    "industrial-08": {
+      "id": "industrial-08",
+      "src": "images/products/industrial-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/Electronic Plastic Parts.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -887,142 +583,131 @@
         "zh": "工业塑胶零部件 8"
       }
     },
-    "industrial-component-05": {
-      "id": "industrial-component-05",
-      "src": "images/products/industrial-component-05.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/Automotive & Mechanical Plastic Parts.png",
+    "industrial-09": {
+      "id": "industrial-09",
+      "src": "images/products/industrial-09.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/Industrial Plastic Housings.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Industrial plastic component Automotive & Mechanical Plastic Parts",
-        "zh": "工业塑胶零部件 Automotive & Mechanical Plastic Parts"
+        "en": "Industrial plastic component 9",
+        "zh": "工业塑胶零部件 9"
       }
     },
-    "industrial-component-06": {
-      "id": "industrial-component-06",
-      "src": "images/products/industrial-component-06.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/Electronic Plastic Parts.png",
+    "industrial-10": {
+      "id": "industrial-10",
+      "src": "images/products/industrial-10.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/2.工业零部件/Plastic Structural Components.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Industrial plastic component Electronic Plastic Parts",
-        "zh": "工业塑胶零部件 Electronic Plastic Parts"
+        "en": "Industrial plastic component 10",
+        "zh": "工业塑胶零部件 10"
       }
     },
-    "industrial-component-07": {
-      "id": "industrial-component-07",
-      "src": "images/products/industrial-component-07.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/Industrial Plastic Housings.png",
+    "smart-home-01": {
+      "id": "smart-home-01",
+      "src": "images/products/smart-home-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/1.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Industrial plastic component Industrial Plastic Housings",
-        "zh": "工业塑胶零部件 Industrial Plastic Housings"
+        "en": "Smart home and appliance plastic part 1",
+        "zh": "智能家居及小家电塑胶件 1"
       }
     },
-    "industrial-component-08": {
-      "id": "industrial-component-08",
-      "src": "images/products/industrial-component-08.webp",
-      "source": "docs/产品画册/产品图片/2.工业零部件/Plastic Structural Components.png",
+    "smart-home-02": {
+      "id": "smart-home-02",
+      "src": "images/products/smart-home-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/2.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Industrial plastic component Plastic Structural Components",
-        "zh": "工业塑胶零部件 Plastic Structural Components"
+        "en": "Smart home and appliance plastic part 2",
+        "zh": "智能家居及小家电塑胶件 2"
       }
     },
-    "smart-home-appliance-01": {
-      "id": "smart-home-appliance-01",
-      "src": "images/products/smart-home-appliance-01.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/1.png",
+    "smart-home-03": {
+      "id": "smart-home-03",
+      "src": "images/products/smart-home-03.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/3.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Smart home and small appliance plastic part 1",
-        "zh": "智能家居与小家电塑胶件 1"
+        "en": "Smart home and appliance plastic part 3",
+        "zh": "智能家居及小家电塑胶件 3"
       }
     },
-    "smart-home-appliance-02": {
-      "id": "smart-home-appliance-02",
-      "src": "images/products/smart-home-appliance-02.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/2.png",
+    "smart-home-04": {
+      "id": "smart-home-04",
+      "src": "images/products/smart-home-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/4.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Smart home and small appliance plastic part 2",
-        "zh": "智能家居与小家电塑胶件 2"
+        "en": "Smart home and appliance plastic part 4",
+        "zh": "智能家居及小家电塑胶件 4"
       }
     },
-    "smart-home-appliance-03": {
-      "id": "smart-home-appliance-03",
-      "src": "images/products/smart-home-appliance-03.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/3.png",
-      "width": 1200,
-      "height": 1200,
-      "alt": {
-        "en": "Smart home and small appliance plastic part 3",
-        "zh": "智能家居与小家电塑胶件 3"
-      }
-    },
-    "smart-home-appliance-04": {
-      "id": "smart-home-appliance-04",
-      "src": "images/products/smart-home-appliance-04.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/4.png",
-      "width": 1200,
-      "height": 1200,
-      "alt": {
-        "en": "Smart home and small appliance plastic part 4",
-        "zh": "智能家居与小家电塑胶件 4"
-      }
-    },
-    "smart-home-appliance-05": {
-      "id": "smart-home-appliance-05",
-      "src": "images/products/smart-home-appliance-05.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/5.png",
+    "smart-home-05": {
+      "id": "smart-home-05",
+      "src": "images/products/smart-home-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/5.png",
       "width": 1122,
       "height": 1402,
       "alt": {
-        "en": "Smart home and small appliance plastic part 5",
-        "zh": "智能家居与小家电塑胶件 5"
+        "en": "Smart home and appliance plastic part 5",
+        "zh": "智能家居及小家电塑胶件 5"
       }
     },
-    "smart-home-appliance-06": {
-      "id": "smart-home-appliance-06",
-      "src": "images/products/smart-home-appliance-06.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/6.png",
+    "smart-home-06": {
+      "id": "smart-home-06",
+      "src": "images/products/smart-home-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/6.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Smart home and small appliance plastic part 6",
-        "zh": "智能家居与小家电塑胶件 6"
+        "en": "Smart home and appliance plastic part 6",
+        "zh": "智能家居及小家电塑胶件 6"
       }
     },
-    "smart-home-appliance-07": {
-      "id": "smart-home-appliance-07",
-      "src": "images/products/smart-home-appliance-07.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/7.png",
+    "smart-home-07": {
+      "id": "smart-home-07",
+      "src": "images/products/smart-home-07.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/7.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Smart home and small appliance plastic part 7",
-        "zh": "智能家居与小家电塑胶件 7"
+        "en": "Smart home and appliance plastic part 7",
+        "zh": "智能家居及小家电塑胶件 7"
       }
     },
-    "smart-home-appliance-08": {
-      "id": "smart-home-appliance-08",
-      "src": "images/products/smart-home-appliance-08.webp",
-      "source": "docs/产品画册/产品图片/3.智能家居及小型家电塑胶件/8.png",
+    "smart-home-08": {
+      "id": "smart-home-08",
+      "src": "images/products/smart-home-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/3.智能家居及小型家电塑胶件/8.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Smart home and small appliance plastic part 8",
-        "zh": "智能家居与小家电塑胶件 8"
+        "en": "Smart home and appliance plastic part 8",
+        "zh": "智能家居及小家电塑胶件 8"
       }
     },
-    "automotive-component-01": {
-      "id": "automotive-component-01",
-      "src": "images/products/automotive-component-01.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/2.png",
+    "automotive-01": {
+      "id": "automotive-01",
+      "src": "images/products/automotive-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/2.png",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "en": "Automotive plastic component 1",
+        "zh": "汽车塑胶零部件 1"
+      }
+    },
+    "automotive-02": {
+      "id": "automotive-02",
+      "src": "images/products/automotive-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/3.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1030,10 +715,10 @@
         "zh": "汽车塑胶零部件 2"
       }
     },
-    "automotive-component-02": {
-      "id": "automotive-component-02",
-      "src": "images/products/automotive-component-02.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/3.png",
+    "automotive-03": {
+      "id": "automotive-03",
+      "src": "images/products/automotive-03.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/4.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1041,10 +726,10 @@
         "zh": "汽车塑胶零部件 3"
       }
     },
-    "automotive-component-03": {
-      "id": "automotive-component-03",
-      "src": "images/products/automotive-component-03.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/4.png",
+    "automotive-04": {
+      "id": "automotive-04",
+      "src": "images/products/automotive-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/5.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1052,10 +737,10 @@
         "zh": "汽车塑胶零部件 4"
       }
     },
-    "automotive-component-04": {
-      "id": "automotive-component-04",
-      "src": "images/products/automotive-component-04.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/5.png",
+    "automotive-05": {
+      "id": "automotive-05",
+      "src": "images/products/automotive-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/6.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1063,10 +748,10 @@
         "zh": "汽车塑胶零部件 5"
       }
     },
-    "automotive-component-05": {
-      "id": "automotive-component-05",
-      "src": "images/products/automotive-component-05.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/6.png",
+    "automotive-06": {
+      "id": "automotive-06",
+      "src": "images/products/automotive-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/7.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1074,131 +759,120 @@
         "zh": "汽车塑胶零部件 6"
       }
     },
-    "automotive-component-06": {
-      "id": "automotive-component-06",
-      "src": "images/products/automotive-component-06.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/7.png",
+    "automotive-07": {
+      "id": "automotive-07",
+      "src": "images/products/automotive-07.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/8.png",
       "width": 1200,
-      "height": 1200,
+      "height": 900,
       "alt": {
         "en": "Automotive plastic component 7",
         "zh": "汽车塑胶零部件 7"
       }
     },
-    "automotive-component-07": {
-      "id": "automotive-component-07",
-      "src": "images/products/automotive-component-07.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/8.png",
+    "automotive-08": {
+      "id": "automotive-08",
+      "src": "images/products/automotive-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/4.汽车小型塑胶配件/Automotive Plastic Brackets.png",
       "width": 1200,
-      "height": 900,
+      "height": 1200,
       "alt": {
         "en": "Automotive plastic component 8",
         "zh": "汽车塑胶零部件 8"
       }
     },
-    "automotive-component-08": {
-      "id": "automotive-component-08",
-      "src": "images/products/automotive-component-08.webp",
-      "source": "docs/产品画册/产品图片/4.汽车小型塑胶配件/Automotive Plastic Brackets.png",
-      "width": 1200,
-      "height": 1200,
-      "alt": {
-        "en": "Automotive plastic component Automotive Plastic Brackets",
-        "zh": "汽车塑胶零部件 Automotive Plastic Brackets"
-      }
-    },
-    "insert-molding-01": {
-      "id": "insert-molding-01",
-      "src": "images/products/insert-molding-01.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/1.png",
+    "insert-01": {
+      "id": "insert-01",
+      "src": "images/products/insert-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/1.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 1",
-        "zh": "五金塑胶嵌件成型件 1"
+        "zh": "五金塑胶嵌件注塑件 1"
       }
     },
-    "insert-molding-02": {
-      "id": "insert-molding-02",
-      "src": "images/products/insert-molding-02.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/2.png",
+    "insert-02": {
+      "id": "insert-02",
+      "src": "images/products/insert-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/2.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 2",
-        "zh": "五金塑胶嵌件成型件 2"
+        "zh": "五金塑胶嵌件注塑件 2"
       }
     },
-    "insert-molding-03": {
-      "id": "insert-molding-03",
-      "src": "images/products/insert-molding-03.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/3.png",
+    "insert-03": {
+      "id": "insert-03",
+      "src": "images/products/insert-03.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/3.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 3",
-        "zh": "五金塑胶嵌件成型件 3"
+        "zh": "五金塑胶嵌件注塑件 3"
       }
     },
-    "insert-molding-04": {
-      "id": "insert-molding-04",
-      "src": "images/products/insert-molding-04.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/4.png",
+    "insert-04": {
+      "id": "insert-04",
+      "src": "images/products/insert-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/4.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 4",
-        "zh": "五金塑胶嵌件成型件 4"
+        "zh": "五金塑胶嵌件注塑件 4"
       }
     },
-    "insert-molding-05": {
-      "id": "insert-molding-05",
-      "src": "images/products/insert-molding-05.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/5.png",
+    "insert-05": {
+      "id": "insert-05",
+      "src": "images/products/insert-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/5.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 5",
-        "zh": "五金塑胶嵌件成型件 5"
+        "zh": "五金塑胶嵌件注塑件 5"
       }
     },
-    "insert-molding-06": {
-      "id": "insert-molding-06",
-      "src": "images/products/insert-molding-06.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/6.png",
+    "insert-06": {
+      "id": "insert-06",
+      "src": "images/products/insert-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/6.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 6",
-        "zh": "五金塑胶嵌件成型件 6"
+        "zh": "五金塑胶嵌件注塑件 6"
       }
     },
-    "insert-molding-07": {
-      "id": "insert-molding-07",
-      "src": "images/products/insert-molding-07.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/7.png",
+    "insert-07": {
+      "id": "insert-07",
+      "src": "images/products/insert-07.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/7.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 7",
-        "zh": "五金塑胶嵌件成型件 7"
+        "zh": "五金塑胶嵌件注塑件 7"
       }
     },
-    "insert-molding-08": {
-      "id": "insert-molding-08",
-      "src": "images/products/insert-molding-08.webp",
-      "source": "docs/产品画册/产品图片/5.五金塑胶组合件  嵌件注塑件/8.png",
+    "insert-08": {
+      "id": "insert-08",
+      "src": "images/products/insert-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/5.五金塑胶组合件  嵌件注塑件/8.png",
       "width": 1200,
       "height": 1200,
       "alt": {
         "en": "Plastic and metal insert molded part 8",
-        "zh": "五金塑胶嵌件成型件 8"
+        "zh": "五金塑胶嵌件注塑件 8"
       }
     },
-    "custom-plastic-01": {
-      "id": "custom-plastic-01",
-      "src": "images/products/custom-plastic-01.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/1.png",
+    "custom-01": {
+      "id": "custom-01",
+      "src": "images/products/custom-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/1.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1206,10 +880,10 @@
         "zh": "定制塑胶产品 1"
       }
     },
-    "custom-plastic-02": {
-      "id": "custom-plastic-02",
-      "src": "images/products/custom-plastic-02.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/2.png",
+    "custom-02": {
+      "id": "custom-02",
+      "src": "images/products/custom-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/2.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1217,10 +891,10 @@
         "zh": "定制塑胶产品 2"
       }
     },
-    "custom-plastic-03": {
-      "id": "custom-plastic-03",
-      "src": "images/products/custom-plastic-03.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/3.png",
+    "custom-03": {
+      "id": "custom-03",
+      "src": "images/categories/cover-custom.webp",
+      "source": "docs/甲方资料/新建官网资料/图片/1.HOME图/6.其他塑胶产品.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1228,10 +902,10 @@
         "zh": "定制塑胶产品 3"
       }
     },
-    "custom-plastic-04": {
-      "id": "custom-plastic-04",
-      "src": "images/products/custom-plastic-04.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/4.png",
+    "custom-04": {
+      "id": "custom-04",
+      "src": "images/products/custom-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/4.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1239,10 +913,10 @@
         "zh": "定制塑胶产品 4"
       }
     },
-    "custom-plastic-05": {
-      "id": "custom-plastic-05",
-      "src": "images/products/custom-plastic-05.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/5.png",
+    "custom-05": {
+      "id": "custom-05",
+      "src": "images/products/custom-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/5.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1250,10 +924,10 @@
         "zh": "定制塑胶产品 5"
       }
     },
-    "custom-plastic-06": {
-      "id": "custom-plastic-06",
-      "src": "images/products/custom-plastic-06.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/6.png",
+    "custom-06": {
+      "id": "custom-06",
+      "src": "images/products/custom-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/6.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1261,10 +935,10 @@
         "zh": "定制塑胶产品 6"
       }
     },
-    "custom-plastic-07": {
-      "id": "custom-plastic-07",
-      "src": "images/products/custom-plastic-07.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/7.png",
+    "custom-07": {
+      "id": "custom-07",
+      "src": "images/products/custom-07.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/7.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1272,10 +946,10 @@
         "zh": "定制塑胶产品 7"
       }
     },
-    "custom-plastic-08": {
-      "id": "custom-plastic-08",
-      "src": "images/products/custom-plastic-08.webp",
-      "source": "docs/产品画册/产品图片/6.其他定制塑胶产品/8.png",
+    "custom-08": {
+      "id": "custom-08",
+      "src": "images/products/custom-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/6.其他定制塑胶产品/8.png",
       "width": 1200,
       "height": 1200,
       "alt": {
@@ -1283,147 +957,136 @@
         "zh": "定制塑胶产品 8"
       }
     },
-    "display-box-01": {
-      "id": "display-box-01",
-      "src": "images/products/display-box-01.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/106#.png",
+    "display-01": {
+      "id": "display-01",
+      "src": "images/products/display-01.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/120#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 106#",
-        "zh": "塑胶展示盒 106#"
+        "en": "Transparent display box 1",
+        "zh": "透明展示盒 1"
       }
     },
-    "display-box-02": {
-      "id": "display-box-02",
-      "src": "images/products/display-box-02.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/120#.png",
+    "display-02": {
+      "id": "display-02",
+      "src": "images/products/display-02.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/150#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 120#",
-        "zh": "塑胶展示盒 120#"
+        "en": "Transparent display box 2",
+        "zh": "透明展示盒 2"
       }
     },
-    "display-box-03": {
-      "id": "display-box-03",
-      "src": "images/products/display-box-03.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/150#.png",
-      "width": 1200,
-      "height": 900,
-      "alt": {
-        "en": "Plastic display box 150#",
-        "zh": "塑胶展示盒 150#"
-      }
-    },
-    "display-box-04": {
-      "id": "display-box-04",
-      "src": "images/products/display-box-04.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/150#高.png",
+    "display-03": {
+      "id": "display-03",
+      "src": "images/materials/material-pmma.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/150#高.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Plastic display box 150#高",
-        "zh": "塑胶展示盒 150#高"
+        "en": "Transparent display box 3",
+        "zh": "透明展示盒 3"
       }
     },
-    "display-box-05": {
-      "id": "display-box-05",
-      "src": "images/products/display-box-05.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/163#.png",
+    "display-04": {
+      "id": "display-04",
+      "src": "images/products/display-04.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/163#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 163#",
-        "zh": "塑胶展示盒 163#"
+        "en": "Transparent display box 4",
+        "zh": "透明展示盒 4"
       }
     },
-    "display-box-06": {
-      "id": "display-box-06",
-      "src": "images/products/display-box-06.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/165#.png",
+    "display-05": {
+      "id": "display-05",
+      "src": "images/products/display-05.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/165#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 165#",
-        "zh": "塑胶展示盒 165#"
+        "en": "Transparent display box 5",
+        "zh": "透明展示盒 5"
       }
     },
-    "display-box-07": {
-      "id": "display-box-07",
-      "src": "images/products/display-box-07.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/165#1.png",
+    "display-06": {
+      "id": "display-06",
+      "src": "images/products/display-06.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/165#1.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 165#1",
-        "zh": "塑胶展示盒 165#1"
+        "en": "Transparent display box 6",
+        "zh": "透明展示盒 6"
       }
     },
-    "display-box-08": {
-      "id": "display-box-08",
-      "src": "images/products/display-box-08.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/180#.png",
+    "display-07": {
+      "id": "display-07",
+      "src": "images/products/display-07.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/180#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 180#",
-        "zh": "塑胶展示盒 180#"
+        "en": "Transparent display box 7",
+        "zh": "透明展示盒 7"
       }
     },
-    "display-box-09": {
-      "id": "display-box-09",
-      "src": "images/products/display-box-09.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/185#.png",
+    "display-08": {
+      "id": "display-08",
+      "src": "images/products/display-08.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/185#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 185#",
-        "zh": "塑胶展示盒 185#"
+        "en": "Transparent display box 8",
+        "zh": "透明展示盒 8"
       }
     },
-    "display-box-10": {
-      "id": "display-box-10",
-      "src": "images/products/display-box-10.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/190#.png",
+    "display-09": {
+      "id": "display-09",
+      "src": "images/products/display-09.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/190#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 190#",
-        "zh": "塑胶展示盒 190#"
+        "en": "Transparent display box 9",
+        "zh": "透明展示盒 9"
       }
     },
-    "display-box-11": {
-      "id": "display-box-11",
-      "src": "images/products/display-box-11.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/200#.png",
+    "display-10": {
+      "id": "display-10",
+      "src": "images/products/display-10.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/200#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 200#",
-        "zh": "塑胶展示盒 200#"
+        "en": "Transparent display box 10",
+        "zh": "透明展示盒 10"
       }
     },
-    "display-box-12": {
-      "id": "display-box-12",
-      "src": "images/products/display-box-12.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/330#.png",
+    "display-11": {
+      "id": "display-11",
+      "src": "images/products/display-11.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/330#.png",
       "width": 1200,
       "height": 1200,
       "alt": {
-        "en": "Plastic display box 330#",
-        "zh": "塑胶展示盒 330#"
+        "en": "Transparent display box 11",
+        "zh": "透明展示盒 11"
       }
     },
-    "display-box-13": {
-      "id": "display-box-13",
-      "src": "images/products/display-box-13.webp",
-      "source": "docs/产品画册/产品图片/7.展示盒/340#.png",
+    "display-12": {
+      "id": "display-12",
+      "src": "images/products/display-12.webp",
+      "source": "docs/甲方资料/新建官网资料/产品图片/7.展示盒/340#.png",
       "width": 1200,
       "height": 900,
       "alt": {
-        "en": "Plastic display box 340#",
-        "zh": "塑胶展示盒 340#"
+        "en": "Transparent display box 12",
+        "zh": "透明展示盒 12"
       }
     }
   }

@@ -1,328 +1,224 @@
 {
-  "header": {
-    "eyebrow": {
-      "en": "Company Profile",
-      "zh": "公司简介"
-    },
-    "title": {
-      "en": "About Heanxin",
-      "zh": "关于禾安鑫"
-    }
+  "seo": {
+    "title": "About He An Xin Plastic | Custom Plastic Injection Molding Manufacturer in China",
+    "description": "Learn about He An Xin Plastic, a Dongguan custom plastic injection molding manufacturer with 20+ years of experience, an in-house mold workshop and injection machines up to 800 tons.",
+    "keywords": [
+      "plastic injection molding manufacturer China",
+      "custom plastic parts manufacturer",
+      "OEM ODM plastic manufacturer",
+      "Dongguan injection molding factory"
+    ]
   },
-  "intro": {
-    "body": {
-      "en": "Dongguan Heanxin Hardware & Plastic Products Co., Ltd. is a custom manufacturer focused on plastic injection molding, mold development, hardware-plastic combined parts and OEM / ODM production.",
-      "zh": "东莞市禾安鑫五金塑胶制品有限公司是一家专注塑胶注塑、模具开发、五金塑胶组合件和 OEM / ODM 生产的定制制造企业。"
-    }
-  },
-  "profile": {
-    "eyebrow": {
-      "en": "Who We Are",
-      "zh": "企业定位"
+  "hero": {
+    "title": { "en": "About Us", "zh": "关于我们" },
+    "subtitle": {
+      "en": "Professional Custom Plastic Manufacturing Solutions in China",
+      "zh": "专业塑胶注塑制造商，为全球客户提供定制制造方案"
     },
-    "title": {
-      "en": "A One-stop Plastic Injection Manufacturing Partner",
-      "zh": "一站式塑胶注塑制造伙伴"
-    },
-    "paragraphs": [
+    "image": "about-hero",
+    "ctas": [
       {
-        "en": "Heanxin integrates product review, engineering design support, mold manufacturing, plastic injection molding, hardware matching, assembly and packaging. The company serves buyers who need reliable small and medium custom plastic parts rather than only standard off-the-shelf products.",
-        "zh": "禾安鑫整合产品评审、工程设计协助、模具制造、塑胶注塑、五金配套、组装与包装等环节，服务需要中小型定制塑胶件的客户，而不是只提供标准现货产品。"
+        "label": { "en": "Contact Us", "zh": "联系我们" },
+        "href": "/contact",
+        "icon": "mail",
+        "variant": "ember"
       },
       {
-        "en": "Our work covers electronic housings, industrial plastic components, smart home and small appliance parts, automotive small plastic parts, medical and health equipment housings, hardware-plastic combined parts and plastic mold development.",
-        "zh": "我们的制造范围覆盖电子塑胶外壳、工业设备塑胶零部件、智能家居与小家电配件、汽车小型塑胶件、医疗健康设备外壳、五金塑胶组合件以及塑胶模具设计制造。"
-      },
-      {
-        "en": "For OEM / ODM projects, we help customers move from drawings or samples to tooling, trial molding, stable production and shipment with practical manufacturing feedback at each stage.",
-        "zh": "针对 OEM / ODM 项目，我们协助客户从图纸或样品进入开模、试模、稳定量产与出货，并在各阶段提供贴近制造现场的建议。"
+        "label": { "en": "Our Capabilities", "zh": "了解制造能力" },
+        "href": "/capabilities",
+        "variant": "ghost"
       }
     ]
   },
-  "facilities": {
-    "eyebrow": {
-      "en": "Product Proof",
-      "zh": "产品实拍证明"
-    },
-    "title": {
-      "en": "Representative Custom Plastic Products",
-      "zh": "代表性定制塑胶产品"
-    }
-  },
-  "workshops": [
-    {
-      "image": "electronic-housing-06",
-      "alt": {
-        "en": "Electronic plastic housing group",
-        "zh": "电子塑胶外壳组合"
-      }
-    },
-    {
-      "image": "industrial-component-08",
-      "alt": {
-        "en": "Industrial plastic component group",
-        "zh": "工业塑胶零部件组合"
-      }
-    },
-    {
-      "image": "insert-molding-06",
-      "alt": {
-        "en": "Insert molding component group",
-        "zh": "嵌件注塑产品组合"
-      }
-    },
-    {
-      "image": "display-box-01",
-      "alt": {
-        "en": "Transparent display box group",
-        "zh": "透明展示盒组合"
-      }
-    }
-  ],
   "stats": [
     {
-      "icon": "factory",
-      "title": {
-        "en": "Custom Manufacturing",
-        "zh": "定制制造"
-      },
-      "desc": {
-        "en": "Focused on customer drawings, samples and project requirements.",
-        "zh": "围绕客户图纸、样品和项目需求开展生产。"
-      }
+      "value": 20,
+      "suffix": "+",
+      "icon": "calendar",
+      "label": { "en": "Years of Manufacturing Experience", "zh": "年制造经验" }
     },
     {
+      "value": 800,
+      "suffix": "T",
+      "icon": "press",
+      "label": { "en": "Max Injection Machine Capacity", "zh": "最大注塑机吨位" }
+    },
+    {
+      "text": { "en": "In-house", "zh": "自有" },
       "icon": "mold",
-      "title": {
-        "en": "In-house Tooling",
-        "zh": "自有模具能力"
-      },
-      "desc": {
-        "en": "Mold development supports faster engineering iteration.",
-        "zh": "模具开发能力支持更快的工程迭代。"
-      }
+      "label": { "en": "Mold Workshop", "zh": "模具车间" }
     },
     {
-      "icon": "shield",
-      "title": {
-        "en": "Production Quality",
-        "zh": "量产品质"
-      },
-      "desc": {
-        "en": "Quality checks support stable delivery across repeat orders.",
-        "zh": "通过品质检查支持多批次稳定交付。"
-      }
+      "text": { "en": "OEM / ODM", "zh": "OEM / ODM" },
+      "icon": "handshake",
+      "label": { "en": "One-stop Custom Manufacturing", "zh": "一站式定制制造" }
     }
   ],
-  "capabilities": {
-    "eyebrow": {
-      "en": "Manufacturing Scope",
-      "zh": "制造范围"
-    },
+  "who": {
+    "eyebrow": { "en": "About He An Xin Plastic", "zh": "关于禾安鑫塑胶" },
     "title": {
-      "en": "What We Build",
-      "zh": "我们能制造什么"
+      "en": "Your Reliable Partner for Custom Plastic Manufacturing Solutions",
+      "zh": "值得信赖的定制塑胶制造合作伙伴"
     },
-    "items": [
-      {
-        "icon": "chip",
-        "title": {
-          "en": "Electronic Plastic Housings",
-          "zh": "电子塑胶外壳"
-        },
-        "desc": {
-          "en": "Custom enclosures, covers and structural shells for electronics.",
-          "zh": "电子产品定制外壳、盖件与结构壳体。"
-        }
-      },
-      {
-        "icon": "control",
-        "title": {
-          "en": "Industrial Equipment Plastic Components",
-          "zh": "工业设备塑胶零部件"
-        },
-        "desc": {
-          "en": "Durable molded parts for industrial control and equipment assemblies.",
-          "zh": "用于工业控制和设备配套的耐用注塑件。"
-        }
-      },
-      {
-        "icon": "home",
-        "title": {
-          "en": "Smart Home & Small Appliance Parts",
-          "zh": "智能家居与小家电配件"
-        },
-        "desc": {
-          "en": "Plastic components for connected home devices and small appliances.",
-          "zh": "智能家居设备和小家电产品的塑胶组件。"
-        }
-      },
-      {
-        "icon": "car",
-        "title": {
-          "en": "Automotive Small Plastic Parts",
-          "zh": "汽车小型塑胶件"
-        },
-        "desc": {
-          "en": "Small custom parts for automotive electronics and interior modules.",
-          "zh": "汽车电子和内饰模块用小型定制塑胶件。"
-        }
-      },
-      {
-        "icon": "medical",
-        "title": {
-          "en": "Medical & Health Equipment Housings",
-          "zh": "医疗健康设备外壳"
-        },
-        "desc": {
-          "en": "Plastic shells and components for health device applications.",
-          "zh": "医疗健康设备应用中的塑胶壳体与部件。"
-        }
-      },
-      {
-        "icon": "combine",
-        "title": {
-          "en": "Hardware-Plastic Combined Parts",
-          "zh": "五金塑胶组合件"
-        },
-        "desc": {
-          "en": "Metal and plastic integrated parts through insert molding or assembly.",
-          "zh": "通过嵌件注塑或组装实现的金属塑胶一体化部件。"
-        }
-      },
-      {
-        "icon": "mold",
-        "title": {
-          "en": "Plastic Mold Design & Manufacturing",
-          "zh": "塑胶模具设计制造"
-        },
-        "desc": {
-          "en": "Tooling support from DFM and mold making to trial molding.",
-          "zh": "从 DFM、模具制造到试模验证的模具支持。"
-        }
-      }
-    ]
-  },
-  "advantages": {
-    "eyebrow": {
-      "en": "Why Work With Us",
-      "zh": "合作优势"
+    "lead": {
+      "en": "He An Xin Plastic provides complete plastic manufacturing solutions from product development and mold making to injection molding and final assembly.",
+      "zh": "禾安鑫塑胶提供从产品开发、模具制造、注塑成型到最终组装的完整塑胶制造解决方案。"
     },
-    "title": {
-      "en": "Practical Advantages for OEM / ODM Buyers",
-      "zh": "面向 OEM / ODM 客户的实际优势"
-    },
-    "items": [
+    "subtitle": { "en": "Who We Are", "zh": "我们是谁" },
+    "paragraphs": [
       {
-        "icon": "factory",
-        "title": {
-          "en": "Manufacturing Experience",
-          "zh": "制造经验"
-        },
-        "desc": {
-          "en": "Practical engineering feedback for custom plastic projects.",
-          "zh": "为定制塑胶项目提供贴近生产的工程建议。"
-        }
+        "en": "He An Xin Plastic is a professional custom plastic injection molding manufacturer located in Dongguan, China.",
+        "zh": "禾安鑫塑胶是一家位于中国东莞的专业定制塑胶注塑制造商。"
       },
       {
-        "icon": "custom",
-        "title": {
-          "en": "Small & Medium Custom Parts",
-          "zh": "中小型定制塑胶件"
-        },
-        "desc": {
-          "en": "Focused on parts that need flexible customization and stable repeat orders.",
-          "zh": "专注需要灵活定制和稳定复购的中小型塑胶零件。"
-        }
+        "en": "With more than 20 years of experience in plastic manufacturing, we specialize in customized plastic parts, injection molding, mold development, and OEM/ODM production.",
+        "zh": "凭借 20 多年的塑胶制造经验，我们专注于定制塑胶件、注塑成型、模具开发及 OEM/ODM 生产。"
       },
       {
-        "icon": "oem",
-        "title": {
-          "en": "OEM / ODM Support",
-          "zh": "OEM / ODM 支持"
-        },
-        "desc": {
-          "en": "Support from idea, drawing or sample to production-ready parts.",
-          "zh": "支持从想法、图纸或样品到可量产产品的落地。"
-        }
+        "en": "Our factory integrates engineering development, mold manufacturing, injection molding, secondary processing, assembly, and quality control.",
+        "zh": "我们的工厂整合了工程开发、模具制造、注塑成型、二次加工、组装与品质控制。"
       },
       {
-        "icon": "shield",
-        "title": {
-          "en": "Stable Quality Control",
-          "zh": "稳定品质管控"
-        },
-        "desc": {
-          "en": "Inspection and process control support stable delivery.",
-          "zh": "通过检验和过程管控支持稳定交付。"
-        }
+        "en": "With injection molding machines up to 800 tons and experienced technical teams, we help customers transform product ideas into reliable mass-production solutions.",
+        "zh": "依托最大 800 吨的注塑机与经验丰富的技术团队，我们帮助客户将产品创意转化为可靠的批量生产方案。"
       },
       {
-        "icon": "assembly",
-        "title": {
-          "en": "One-stop Manufacturing",
-          "zh": "一站式制造"
-        },
-        "desc": {
-          "en": "Tooling, injection molding, hardware matching, assembly and packaging in one workflow.",
-          "zh": "模具、注塑、五金配套、组装与包装形成完整流程。"
-        }
-      }
-    ]
-  },
-  "cooperation": {
-    "eyebrow": {
-      "en": "Cooperation Directions",
-      "zh": "合作方向"
-    },
-    "title": {
-      "en": "Industries We Support",
-      "zh": "可合作行业方向"
-    },
-    "desc": {
-      "en": "We welcome custom plastic projects from electronics, industrial equipment, smart home, small appliances, automotive electronics, medical and health devices and other OEM / ODM product categories.",
-      "zh": "我们欢迎电子产品、工业设备、智能家居、小型家电、汽车电子、医疗健康设备及其他 OEM / ODM 产品方向的定制塑胶项目。"
-    },
-    "industries": [
-      {
-        "en": "Electronic Products",
-        "zh": "电子产品"
-      },
-      {
-        "en": "Industrial Equipment",
-        "zh": "工业设备"
-      },
-      {
-        "en": "Smart Home",
-        "zh": "智能家居"
-      },
-      {
-        "en": "Small Appliances",
-        "zh": "小型家电"
-      },
-      {
-        "en": "Automotive Electronics",
-        "zh": "汽车电子"
-      },
-      {
-        "en": "Medical & Health",
-        "zh": "医疗健康"
-      },
-      {
-        "en": "Other Custom Plastic Products",
-        "zh": "其他定制塑胶产品"
+        "en": "We serve customers worldwide in industries including electronics, industrial equipment, smart home, automotive electronics, consumer products, and display solutions.",
+        "zh": "我们服务全球客户，覆盖电子、工业设备、智能家居、汽车电子、消费品及展示解决方案等行业。"
       }
     ],
-    "button": {
-      "en": "Discuss Your Project",
-      "zh": "沟通项目需求"
-    }
+    "image": "factory-exterior"
   },
-  "visuals": [
-    "productLineBanner",
-    "electronic-housing-06",
-    "industrial-component-08",
-    "insert-molding-06",
-    "display-box-01"
-  ]
+  "values": {
+    "eyebrow": { "en": "Mission, Vision & Values", "zh": "使命、愿景与价值观" },
+    "title": { "en": "What Drives Our Work", "zh": "驱动我们前行的力量" },
+    "mission": {
+      "icon": "target",
+      "label": { "en": "Mission", "zh": "使命" },
+      "title": {
+        "en": "Creating Reliable Plastic Manufacturing Solutions",
+        "zh": "打造可靠的塑胶制造解决方案"
+      },
+      "desc": {
+        "en": "We are committed to providing high-quality plastic products and professional manufacturing services to global customers.",
+        "zh": "我们致力于为全球客户提供高品质的塑胶产品与专业的制造服务。"
+      }
+    },
+    "vision": {
+      "icon": "eye",
+      "label": { "en": "Vision", "zh": "愿景" },
+      "title": {
+        "en": "Becoming A Trusted Global Plastic Manufacturing Partner",
+        "zh": "成为值得信赖的全球塑胶制造合作伙伴"
+      },
+      "desc": {
+        "en": "We continuously improve our technology, production capability, and service quality to create long-term partnerships.",
+        "zh": "我们持续提升技术、生产能力与服务品质，与客户建立长期合作关系。"
+      }
+    },
+    "valuesLabel": { "en": "Values", "zh": "价值观" },
+    "items": [
+      {
+        "icon": "shield",
+        "title": { "en": "Quality First", "zh": "品质第一" },
+        "desc": {
+          "en": "Maintaining strict quality control throughout every production stage.",
+          "zh": "在每一个生产环节坚持严格的品质管控。"
+        }
+      },
+      {
+        "icon": "users",
+        "title": { "en": "Customer Focus", "zh": "客户至上" },
+        "desc": {
+          "en": "Understanding customer needs and providing efficient solutions.",
+          "zh": "理解客户需求，提供高效解决方案。"
+        }
+      },
+      {
+        "icon": "repeat",
+        "title": { "en": "Continuous Improvement", "zh": "持续改进" },
+        "desc": {
+          "en": "Improving technology, processes, and manufacturing capability.",
+          "zh": "不断提升技术、工艺与制造能力。"
+        }
+      },
+      {
+        "icon": "handshake",
+        "title": { "en": "Long-term Cooperation", "zh": "长期合作" },
+        "desc": {
+          "en": "Building stable partnerships with customers worldwide.",
+          "zh": "与全球客户建立稳定的合作关系。"
+        }
+      }
+    ]
+  },
+  "factory": {
+    "eyebrow": { "en": "Factory Overview", "zh": "工厂概览" },
+    "title": { "en": "Inside Our Manufacturing Facility", "zh": "走进我们的制造工厂" },
+    "intro": {
+      "en": "Our manufacturing facility includes:",
+      "zh": "我们的制造设施包括："
+    },
+    "items": [
+      {
+        "image": "mold-workshop",
+        "title": { "en": "Mold Workshop", "zh": "模具车间" },
+        "desc": {
+          "en": "Professional mold development and manufacturing.",
+          "zh": "专业的模具开发与制造。"
+        }
+      },
+      {
+        "image": "injection-workshop",
+        "title": { "en": "Injection Molding Workshop", "zh": "注塑车间" },
+        "desc": {
+          "en": "Equipped with injection molding machines up to 800 tons.",
+          "zh": "配备最大 800 吨的注塑机。"
+        }
+      },
+      {
+        "image": "quality-inspection",
+        "title": { "en": "Quality Inspection", "zh": "品质检验" },
+        "desc": {
+          "en": "Strict inspection procedures to ensure product consistency.",
+          "zh": "严格的检验流程，确保产品一致性。"
+        }
+      },
+      {
+        "image": "warehouse-shipping",
+        "title": { "en": "Packaging & Shipment", "zh": "包装与出货" },
+        "desc": {
+          "en": "Professional packaging and reliable delivery.",
+          "zh": "专业包装与可靠交付。"
+        }
+      }
+    ]
+  },
+  "global": {
+    "eyebrow": { "en": "Serving Global Customers", "zh": "服务全球客户" },
+    "title": { "en": "OEM/ODM Plastic Manufacturing for the World", "zh": "为全球客户提供 OEM/ODM 塑胶制造" },
+    "desc": {
+      "en": "We provide OEM/ODM plastic manufacturing services for customers worldwide.",
+      "zh": "我们为全球客户提供 OEM/ODM 塑胶制造服务。"
+    },
+    "exportLabel": { "en": "Our products are exported to:", "zh": "我们的产品出口至：" },
+    "markets": [
+      { "en": "North America", "zh": "北美" },
+      { "en": "Europe", "zh": "欧洲" },
+      { "en": "Asia", "zh": "亚洲" },
+      { "en": "Global markets", "zh": "全球市场" }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Let's Build Your Next Plastic Project Together",
+      "zh": "携手打造您的下一个塑胶项目"
+    },
+    "desc": {
+      "en": "Have a plastic product idea? Send us your drawings, samples, or requirements. Our engineering team will provide professional solutions and quotation.",
+      "zh": "有塑胶产品创意？请发送您的图纸、样品或需求，我们的工程团队将为您提供专业方案与报价。"
+    },
+    "primary": { "label": { "en": "Get A Quote", "zh": "获取报价" }, "href": "/get-a-quote" },
+    "secondary": { "label": { "en": "Contact Us", "zh": "联系我们" }, "href": "/contact" }
+  }
 }

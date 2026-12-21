@@ -1,15 +1,14 @@
 import type { ImageMetadata } from "astro";
 
 const imageModules = import.meta.glob<{ default: ImageMetadata }>(
-  "../assets/images/products/*.{avif,gif,jpeg,jpg,png,webp}",
+  "../assets/images/**/*.{avif,gif,jpeg,jpg,png,webp}",
   { eager: true }
 );
 
 const imageRegistry = new Map<string, ImageMetadata>();
 
 for (const [modulePath, imageModule] of Object.entries(imageModules)) {
-  const filename = modulePath.split("/").at(-1);
-  if (filename) imageRegistry.set(`images/products/${filename}`, imageModule.default);
+  imageRegistry.set(modulePath.replace("../assets/", ""), imageModule.default);
 }
 
 export function resolveImage(src: string): ImageMetadata {

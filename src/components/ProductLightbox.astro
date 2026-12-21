@@ -1,0 +1,52 @@
+---
+import Icon from "./Icon.astro";
+---
+
+<dialog
+  data-lightbox
+  aria-label="Product photo viewer"
+  class="m-0 h-dvh max-h-none w-dvw max-w-none items-center justify-center bg-brand-900/92 p-4 text-white backdrop-blur-md backdrop:bg-transparent open:flex sm:p-8"
+>
+  <figure class="relative mx-auto flex max-h-full w-full max-w-4xl flex-col items-center">
+    <div class="w-full overflow-hidden rounded-lg bg-white">
+      <img
+        data-lightbox-image
+        alt=""
+        class="mx-auto max-h-[78dvh] w-auto max-w-full object-contain"
+      />
+    </div>
+    <figcaption class="mt-4 flex w-full items-center justify-between gap-4 text-sm">
+      <span data-lightbox-caption class="text-brand-100"></span>
+      <span data-lightbox-counter class="font-display text-ember-300 font-semibold"></span>
+    </figcaption>
+  </figure>
+
+  <button
+    type="button"
+    data-lightbox-close
+    class="absolute top-4 right-4 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/12 text-white transition hover:bg-ember-500 hover:text-brand-900"
+    aria-label="Close / 关闭"
+  >
+    <Icon name="close" class="h-5 w-5" />
+  </button>
+  <button
+    type="button"
+    data-lightbox-prev
+    class="absolute top-1/2 left-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/12 text-white transition hover:bg-ember-500 hover:text-brand-900 sm:left-6"
+    aria-label="Previous / 上一张"
+  >
+    <Icon name="chevronLeft" class="h-5 w-5" />
+  </button>
+  <button
+    type="button"
+    data-lightbox-next
+    class="absolute top-1/2 right-3 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/12 text-white transition hover:bg-ember-500 hover:text-brand-900 sm:right-6"
+    aria-label="Next / 下一张"
+  >
+    <Icon name="chevronRight" class="h-5 w-5" />
+  </button>
+</dialog>
+
+<script>
+  import "../scripts/lightbox";
+</script>

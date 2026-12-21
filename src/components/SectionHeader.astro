@@ -42,8 +42,10 @@ const titleSize = {
       </p>
     )
   }
-  <HeadingTag class={`font-display mt-3 leading-tight font-bold ${titleSize} ${titleColor}`}>
-    <span lang="en" class="uppercase">{title.en}</span><span lang="zh">{title.zh}</span>
+  <HeadingTag
+    class={`font-display mt-3 leading-tight font-bold text-balance ${titleSize} ${titleColor}`}
+  >
+    <T text={title} />
   </HeadingTag>
   <div class={`accent-bar mt-4 ${barCenter}`} aria-hidden="true">
     <span></span>

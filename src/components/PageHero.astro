@@ -1,0 +1,192 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import { url } from "../lib/i18n";
+import { Picture } from "astro:assets";
+import { resolveImage, responsiveWidths } from "../lib/images";
+import Icon from "./Icon.astro";
+import T from "./T.astro";
+
+interface ImageAsset {
+  src: string;
+  width: number;
+  height: number;
+  alt: LocalizedText;
+}
+
+interface Cta {
+  label: LocalizedText;
+  href: string;
+  icon?: string;
+  variant?: "ember" | "ghost";
+}
+
+interface Crumb {
+  label: LocalizedText;
+  href?: string;
+}
+
+interface Props {
+  title: LocalizedText;
+  subtitle?: LocalizedText;
+  eyebrow?: LocalizedText;
+  image: ImageAsset;
+  ctas?: Cta[];
+  breadcrumb?: Crumb[];
+  size?: "home" | "page";
+  position?: string;
+  overlap?: boolean;
+}
+
+const {
+  title,
+  subtitle,
+  eyebrow,
+  image,
+  ctas = [],
+  breadcrumb = [],
+  size = "page",
+  position = "68% 50%",
+  overlap = false,
+} = Astro.props;
+
+const source = resolveImage(image.src);
+const widths = responsiveWidths(source, [640, 960, 1280, 1600, 1920]);
+const alt = image.alt.zh;
+const sizeClass =
+  size === "home"
+    ? "min-h-[clamp(34rem,80svh,50rem)] pb-28 pt-16 lg:pb-36"
+    : overlap
+      ? "min-h-[clamp(22rem,52svh,34rem)] pt-16 pb-28 lg:pt-24 lg:pb-36"
+      : "min-h-[clamp(22rem,52svh,34rem)] py-16 lg:py-24";
+---
+
+<section
+  class:list={[
+    "relative isolate overflow-hidden bg-[var(--color-night)] text-white",
+    size === "home" && "hero-home",
+  ]}
+>
+  <div class="hero-media absolute inset-x-0 -inset-y-[6%] -z-20" data-parallax>
+    <Picture
+      src={source}
+      formats={["avif"]}
+      fallbackFormat="webp"
+      widths={widths}
+      width={widths.at(-1)}
+      height={Math.round(((widths.at(-1) ?? source.width) / source.width) * source.height)}
+      alt={alt}
+      data-alt-en={image.alt.en}
+      data-alt-zh={image.alt.zh}
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+      sizes="100vw"
+      pictureAttributes={{ class: "contents" }}
+      class="kenburns h-full w-full object-cover"
+      style={`object-position: ${position}`}
+    />
+  </div>
+  <div class="hero-scrim absolute inset-0 -z-10" aria-hidden="true"></div>
+  <div class="bg-grid absolute inset-0 -z-10 opacity-50" aria-hidden="true"></div>
+  <div
+    class="bg-ember-500/20 animate-glow pointer-events-none absolute -bottom-24 left-[-6rem] -z-10 h-72 w-72 rounded-full blur-3xl"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class:list={["container-wide relative flex items-center", sizeClass]}>
+    <div class:list={["stagger max-w-3xl min-w-0", size === "home" && "lg:max-w-[52%]"]}>
+      {
+        breadcrumb.length > 0 && (
+          <nav aria-label="Breadcrumb" style="--i:0">
+            <ol class="text-brand-100/80 flex flex-wrap items-center gap-2 text-sm">
+              {breadcrumb.map((crumb, index) => (
+                <li class="inline-flex items-center gap-2">
+                  {index > 0 && <Icon name="chevronRight" class="h-3.5 w-3.5 opacity-60" />}
+                  {crumb.href ? (
+                    <a href={url(crumb.href)} class="hover:text-ember-300 transition-colors">
+                      <T text={crumb.label} />
+                    </a>
+                  ) : (
+                    <span aria-current="page" class="text-ember-300">
+                      <T text={crumb.label} />
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )
+      }
+      {
+        eyebrow && (
+          <p class="eyebrow text-ember-300 mt-5" style="--i:1">
+            <T text={eyebrow} />
+          </p>
+        )
+      }
+      <h1
+        class:list={[
+          "font-display mt-5 leading-[1.05] font-bold tracking-[-0.02em] text-balance",
+          size === "home"
+            ? "text-4xl sm:text-5xl xl:text-6xl 2xl:text-7xl"
+            : "text-4xl sm:text-5xl xl:text-6xl",
+        ]}
+        style="--i:2"
+      >
+        <T text={title} />
+      </h1>
+      <span
+        class="draw-line bg-ember-500 mt-6 block h-1 w-24 rounded-full"
+        style="--i:3"
+        aria-hidden="true"></span>
+      {
+        subtitle && (
+          <p class="text-brand-100 mt-6 max-w-2xl text-lg leading-relaxed" style="--i:4">
+            <T text={subtitle} />
+          </p>
+        )
+      }
+      {
+        ctas.length > 0 && (
+          <div class="mt-9 flex flex-col gap-3 sm:flex-row" style="--i:5">
+            {ctas.map((cta) => (
+              <a
+                href={cta.href.startsWith("#") ? cta.href : url(cta.href)}
+                class:list={["btn", cta.variant === "ghost" ? "btn-ghost-light" : "btn-ember"]}
+              >
+                {cta.icon && <Icon name={cta.icon} class="h-5 w-5" />}
+                <T text={cta.label} />
+                {cta.variant !== "ghost" && <Icon name="arrowRight" class="h-4 w-4" />}
+              </a>
+            ))}
+          </div>
+        )
+      }
+    </div>
+    <slot name="aside" />
+  </div>
+</section>
+
+<style>
+  @media (max-width: 767px) {
+    .hero-home .hero-media {
+      position: relative;
+      inset: auto;
+      z-index: 0;
+      height: clamp(10rem, 45vw, 16rem);
+    }
+    .hero-home .hero-scrim {
+      display: none;
+    }
+    .hero-home .container-wide {
+      min-height: auto;
+      padding-top: 1.5rem;
+      padding-bottom: 6rem;
+    }
+    .hero-home h1 {
+      margin-top: 0;
+      font-size: clamp(2rem, 8vw, 2.8rem);
+    }
+  }
+</style>

@@ -1,8 +1,11 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import CtaBand from "../../components/CtaBand.astro";
 import Icon from "../../components/Icon.astro";
-import SectionHeader from "../../components/SectionHeader.astro";
+import PageHero from "../../components/PageHero.astro";
+import ResponsiveImage from "../../components/ResponsiveImage.astro";
 import T from "../../components/T.astro";
+import media from "../../content/media.json";
 import news from "../../content/news.json";
 import { url } from "../../lib/i18n";
 
@@ -14,21 +17,47 @@ export function getStaticPaths() {
 }
 
 const { article } = Astro.props;
+const assets = media.assetMap;
+const category = news.categories.find((item) => item.id === article.category);
+const related = news.articles.filter((item) => item.slug !== article.slug).slice(0, 3);
+const keywords = [...article.keywords.en, ...news.seo.keywords.slice(0, 2)];
 ---
 
-<BaseLayout title={article.title.zh} description={article.summary.zh}>
-  <article class="container-page pt-10 pb-16 sm:pt-12">
-    <a
-      href={url("/news")}
-      class="border-line text-brand-700 hover:border-ember-500 hover:text-ember-700 focus:ring-ember-200 inline-flex items-center gap-2 rounded-full border bg-white px-4 py-2 text-sm font-semibold transition hover:-translate-y-0.5 focus:ring-4 focus:outline-none"
-    >
-      <Icon name="chevronLeft" class="h-4 w-4" />
-      <span lang="en">Back</span><span lang="zh">返回</span>
-    </a>
+<BaseLayout
+  title={`${article.title.en} | He An Xin Plastic`}
+  description={article.summary.en}
+  keywords={keywords}
+>
+  <PageHero
+    title={article.title}
+    image={assets[article.image]}
+    position="50% 40%"
+    breadcrumb={[
+      { label: { en: "Home", zh: "首页" }, href: "/" },
+      { label: news.hero.title, href: "/news" },
+      { label: category?.label ?? news.hero.title },
+    ]}
+  />
 
-    <div class="mt-8 grid gap-10 lg:grid-cols-[16rem_minmax(0,48rem)] lg:justify-center 2xl:gap-16">
+  <article class="container-page py-14 lg:py-20">
+    <div class="grid gap-10 lg:grid-cols-[16rem_minmax(0,48rem)] lg:justify-center 2xl:gap-16">
       <aside class="lg:sticky lg:top-28 lg:self-start">
-        <details open class="border-line border-y py-4">
+        {
+          article.date && (
+            <p class="text-muted flex items-center gap-2 text-sm">
+              <Icon name="calendar" class="text-ember-600 h-4 w-4" />
+              <time datetime={article.date}>{article.date}</time>
+            </p>
+          )
+        }
+        {
+          category && (
+            <p class="bg-brand-50 text-brand-700 mt-3 inline-block rounded-full px-3 py-1 text-xs font-semibold">
+              <T text={category.label} />
+            </p>
+          )
+        }
+        <details open class="border-line mt-6 border-y py-4">
           <summary class="font-display text-brand-700 cursor-pointer font-semibold">
             <T text={news.articleNavTitle} />
           </summary>
@@ -37,7 +66,7 @@ const { article } = Astro.props;
               article.sections.map((section, index) => (
                 <li>
                   <a
-                    href={url(`/news/${article.slug}#section-${index + 1}`)}
+                    href={`#section-${index + 1}`}
                     class="text-muted hover:text-ember-700 flex gap-3 text-sm leading-snug transition"
                   >
                     <span class="text-ember-600 font-semibold">
@@ -50,19 +79,22 @@ const { article } = Astro.props;
             }
           </ol>
         </details>
+        <a
+          href={url("/news")}
+          class="text-brand-700 hover:text-ember-700 mt-6 inline-flex items-center gap-2 text-sm font-semibold transition-colors"
+        >
+          <Icon name="chevronLeft" class="h-4 w-4" />
+          <span lang="en">Back to News</span><span lang="zh">返回新闻列表</span>
+        </a>
       </aside>
 
       <div>
-        <SectionHeader
-          eyebrow={{ en: article.date, zh: article.date }}
-          title={article.title}
-          subtitle={article.summary}
-          as="h1"
-          align="left"
-          size="page"
-        />
-
-        <div class="content-measure mt-12 space-y-10">
+        <p
+          class="text-brand-700 border-l-4 border-[var(--color-ember-500)] pl-5 text-xl leading-relaxed font-medium"
+        >
+          <T text={article.summary} />
+        </p>
+        <div class="mt-12 space-y-10">
           {
             article.sections.map((section, index) => (
               <section
@@ -72,7 +104,7 @@ const { article } = Astro.props;
                 <h2 class="font-display text-brand-700 text-2xl font-semibold sm:text-3xl">
                   <T text={section.heading} />
                 </h2>
-                <p class="text-muted mt-4 leading-relaxed">
+                <p class="text-muted mt-4 text-lg leading-relaxed">
                   <T text={section.body} />
                 </p>
               </section>
@@ -83,24 +115,47 @@ const { article } = Astro.props;
     </div>
   </article>
 
-  <section class="section-tint border-line border-y py-14">
-    <div class="container-page flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-      <div>
-        <p class="eyebrow text-ember-700">
-          <span lang="en">Project Support</span><span lang="zh">项目支持</span>
-        </p>
-        <h2 class="font-display text-brand-700 mt-2 text-3xl font-bold">
-          <span lang="en">Need a custom plastic part quote?</span><span lang="zh"
-            >需要定制塑胶件报价？</span
-          >
-        </h2>
+  <section class="section-tint border-line border-y py-16">
+    <div class="container-page">
+      <h2 class="font-display text-brand-700 text-2xl font-bold sm:text-3xl">
+        <span lang="en">More Articles</span><span lang="zh">更多文章</span>
+      </h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-3">
+        {
+          related.map((item) => (
+            <a
+              data-reveal
+              href={url(`/news/${item.slug}`)}
+              class="group card-base card-interactive overflow-hidden"
+            >
+              <div class="img-zoom">
+                <ResponsiveImage
+                  image={assets[item.image]}
+                  aspect="video"
+                  sizes="(min-width: 768px) 30vw, 100vw"
+                  widths={[320, 480, 640]}
+                />
+              </div>
+              <div class="p-5">
+                <p class="text-muted text-xs">{item.date}</p>
+                <h3 class="font-display text-brand-700 group-hover:text-brand-500 mt-2 text-lg leading-snug font-semibold transition-colors">
+                  <T text={item.title} />
+                </h3>
+              </div>
+            </a>
+          ))
+        }
       </div>
-      <a
-        href={url("/contact#quote")}
-        class="bg-ember-500 hover:bg-ember-600 inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5"
-      >
-        <span lang="en">Get a Quote</span><span lang="zh">获取报价</span>
-      </a>
     </div>
   </section>
+
+  <CtaBand
+    title={{ en: "Need A Custom Plastic Part Quote?", zh: "需要定制塑胶件报价？" }}
+    desc={{
+      en: "Send us your drawings, samples, or project requirements. Our engineering team will provide professional manufacturing solutions and quotation.",
+      zh: "请发送您的图纸、样品或项目需求，我们的工程团队将为您提供专业的制造方案与报价。",
+    }}
+    primary={{ label: { en: "Get A Quote", zh: "获取报价" }, href: "/get-a-quote" }}
+    secondary={{ label: { en: "Contact Us", zh: "联系我们" }, href: "/contact" }}
+  />
 </BaseLayout>

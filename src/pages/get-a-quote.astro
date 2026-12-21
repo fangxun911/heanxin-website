@@ -1,0 +1,152 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CtaBand from "../components/CtaBand.astro";
+import FaqAccordion from "../components/FaqAccordion.astro";
+import IconFeatureCard from "../components/IconFeatureCard.astro";
+import Icon from "../components/Icon.astro";
+import ImageCard from "../components/ImageCard.astro";
+import InquiryForm from "../components/InquiryForm.astro";
+import PageHero from "../components/PageHero.astro";
+import ProcessSteps from "../components/ProcessSteps.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import T from "../components/T.astro";
+import formMessages from "../content/form-messages.json";
+import media from "../content/media.json";
+import quote from "../content/quote.json";
+
+const assets = media.assetMap;
+---
+
+<BaseLayout title={quote.seo.title} description={quote.seo.description} keywords={quote.seo.keywords}>
+  <PageHero
+    title={quote.hero.title}
+    subtitle={quote.hero.subtitle}
+    image={assets[quote.hero.image]}
+    ctas={quote.hero.ctas}
+    position="60% 50%"
+    breadcrumb={[
+      { label: { en: "Home", zh: "首页" }, href: "/" },
+      { label: quote.hero.title },
+    ]}
+  />
+
+  <section class="container-wide py-20 lg:py-28">
+    <div class="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] xl:gap-16">
+      <div data-reveal="left" class="lg:sticky lg:top-28 lg:self-start">
+        <SectionHeader eyebrow={quote.intro.eyebrow} title={quote.intro.title} align="left" />
+        <p class="text-muted mt-6 text-lg leading-relaxed">
+          <T text={quote.intro.text} />
+        </p>
+        <ul class="mt-8 space-y-5">
+          {
+            quote.intro.benefits.map((benefit) => (
+              <li class="group flex gap-4">
+                <span class="bg-brand-50 text-brand-500 group-hover:bg-ember-500 group-hover:text-brand-900 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg transition-colors duration-300">
+                  <Icon name={benefit.icon} class="h-6 w-6" />
+                </span>
+                <div>
+                  <h3 class="font-display text-brand-700 text-lg font-semibold">
+                    <T text={benefit.title} />
+                  </h3>
+                  <p class="text-muted mt-1 text-[15px] leading-relaxed">
+                    <T text={benefit.desc} />
+                  </p>
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div id="rfq" class="scroll-mt-28" data-reveal="right">
+        <div class="card-base border-t-4 border-t-[var(--color-ember-500)] p-6 sm:p-9">
+          <h2 class="font-display text-brand-700 text-3xl font-bold">
+            <T text={quote.form.title} />
+          </h2>
+          <div class="mt-7">
+            <InquiryForm form={{ ...quote.form, messages: formMessages }} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-wide">
+      <SectionHeader eyebrow={quote.canQuote.eyebrow} title={quote.canQuote.title} />
+      <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          quote.canQuote.items.map((item, index) => (
+            <ImageCard
+              image={assets[item.image]}
+              title={item.title}
+              number={String(index + 1).padStart(2, "0")}
+              href={`/get-a-quote?category=${item.slug}#rfq`}
+              aspect="square"
+              fit="contain"
+              bg="white"
+              sizes="(min-width: 1024px) 22vw, (min-width: 640px) 46vw, 100vw"
+            />
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-deep relative overflow-hidden py-20 text-white lg:py-24">
+    <div class="bg-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true"></div>
+    <div class="container-wide relative">
+      <SectionHeader eyebrow={quote.process.eyebrow} title={quote.process.title} tone="dark" />
+      <div class="mt-14">
+        <ProcessSteps steps={quote.process.steps} tone="dark" />
+      </div>
+    </div>
+  </section>
+
+  <section class="container-page py-20 lg:py-24">
+    <SectionHeader eyebrow={quote.why.eyebrow} title={quote.why.title} />
+    <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+      {
+        quote.why.items.map((item, index) => (
+          <IconFeatureCard
+            icon={item.icon}
+            title={item.title}
+            number={String(index + 1).padStart(2, "0")}
+          />
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-page grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div data-reveal="left">
+        <h2 class="font-display text-brand-700 text-3xl font-bold text-balance sm:text-4xl">
+          <T text={quote.tips.title} />
+        </h2>
+        <div class="accent-bar mt-4" aria-hidden="true"><span></span><span></span><span></span></div>
+        <ul class="mt-8 space-y-4">
+          {
+            quote.tips.items.map((tip) => (
+              <li class="flex items-start gap-3">
+                <span class="bg-ember-500 text-brand-900 mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full">
+                  <Icon name="check" class="h-3.5 w-3.5" />
+                </span>
+                <span class="text-ink text-lg leading-snug"><T text={tip} /></span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div data-reveal="right">
+        <p class="eyebrow"><T text={quote.faq.eyebrow} /></p>
+        <h2 class="font-display text-brand-700 mt-3 mb-6 text-3xl font-bold sm:text-4xl">
+          <T text={quote.faq.title} />
+        </h2>
+        <FaqAccordion items={quote.faq.items} />
+      </div>
+    </div>
+  </section>
+
+  <CtaBand title={quote.cta.title} desc={quote.cta.desc} primary={quote.cta.primary} />
+</BaseLayout>

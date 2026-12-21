@@ -1,11 +1,13 @@
 ---
-import { site } from "../lib/i18n";
+import { site, url } from "../lib/i18n";
 import Icon from "./Icon.astro";
-import WorldMapOutline from "./WorldMapOutline.astro";
+import Logo from "./Logo.astro";
 import T from "./T.astro";
+import WorldMapOutline from "./WorldMapOutline.astro";
 
-const { company, contact, footer } = site;
+const { company, contact, footer, nav, quoteCta } = site;
 const year = new Date().getFullYear();
+const quickLinks = [...nav, { href: quoteCta.href, label: quoteCta.label }];
 const contactItems = [
   {
     icon: "location",
@@ -14,139 +16,139 @@ const contactItems = [
     aria: "在高德地图中查看地址 · View address on Amap",
     content: contact.address,
   },
+  { icon: "mail", href: `mailto:${contact.email}`, text: contact.email },
   {
     icon: "chat",
     href: `https://wa.me/${contact.phoneRaw}`,
     external: true,
-    label: `WhatsApp: ${contact.phone}`,
+    text: `${contact.phone} (WhatsApp)`,
   },
-  {
-    icon: "mail",
-    href: `mailto:${contact.email}`,
-    label: contact.email,
-  },
+  { icon: "clock", content: contact.hours },
 ];
 ---
 
-<footer id="contact" class="relative mt-20">
-  <div class="footer-topline relative -mb-px h-9 overflow-hidden leading-[0]" aria-hidden="true">
-    <svg
-      class="absolute inset-0 h-full w-full"
-      viewBox="0 0 1440 44"
-      preserveAspectRatio="none"
-      xmlns="http://www.w3.org/2000/svg"
-    >
-      <path
-        fill="var(--color-brand-700)"
-        d="M0,24 C260,10 421,40 666,22 C894,5 1168,8 1440,20 L1440,44 L0,44 Z"></path>
-    </svg>
-  </div>
-
-  <div class="footer-surface bg-deep text-brand-100 relative overflow-hidden">
+<footer id="contact" class="relative mt-0">
+  <div class="bg-deep text-brand-100 relative overflow-hidden">
+    <div class="bg-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"></div>
     <WorldMapOutline
-      class="footer-global-map text-spark-400/16 lg:text-spark-400/24 pointer-events-none absolute top-20 right-[-12rem] w-[640px] max-w-none sm:right-[-9rem] sm:w-[760px] lg:top-0 lg:right-[-8rem] lg:w-[920px] lg:max-w-[68vw]"
+      class="text-spark-400/14 pointer-events-none absolute top-0 right-[-10rem] w-[760px] max-w-none lg:right-[-6rem] lg:w-[900px]"
     />
-    <div
-      class="pointer-events-none absolute inset-y-0 right-0 hidden w-[48%] bg-gradient-to-l from-white/5 via-white/2 to-transparent lg:block"
-      aria-hidden="true"
-    >
-    </div>
-    <div
-      class="bg-ember-500/8 pointer-events-none absolute right-[18%] bottom-20 hidden h-48 w-48 rounded-full blur-3xl lg:block"
-      aria-hidden="true"
-    >
-    </div>
 
-    <div
-      class="container-wide relative grid gap-8 py-12 sm:py-14 lg:grid-cols-[1.05fr_1.15fr] lg:items-center"
-    >
-      <div class="max-w-xl">
-        <div class="flex items-center gap-3">
-          <span
-            class="font-display flex h-11 items-center justify-center rounded-lg bg-white/14 px-3 text-lg font-bold tracking-tight text-white ring-1 ring-white/12"
-            >HAX</span
-          >
-          <div>
-            <span class="font-display block text-lg font-bold tracking-wide text-white uppercase"
-              >{company.shortName.en}</span
-            >
-            <p class="text-brand-100/85 text-sm font-medium"><T text={company.name} /></p>
-          </div>
-        </div>
-
-        <p class="text-brand-100/86 mt-5 max-w-lg text-sm leading-relaxed sm:text-base">
+    <div class="container-wide relative grid gap-12 py-16 lg:grid-cols-[1.35fr_0.7fr_0.9fr_1.15fr]">
+      <div class="max-w-md">
+        <a href={url("/")} aria-label="He An Xin Plastic — Home"
+          ><Logo tone="light" showTagline={false} /></a
+        >
+        <p class="text-brand-100/80 mt-6 text-sm leading-relaxed">
           <T text={footer.blurb} />
         </p>
-
-        <div class="mt-6 flex flex-wrap gap-2.5 text-xs font-semibold">
+        <div class="mt-6 flex flex-wrap gap-2 text-xs font-semibold">
           <span
-            class="global-node text-brand-100/90 inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-2"
+            class="text-brand-100/90 inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-2"
           >
             <span class="bg-ember-500 h-1.5 w-1.5 rounded-full"></span>
-            <span lang="en">Dongguan manufacturing base</span><span lang="zh">东莞制造基地</span>
+            <span lang="en">Made in Dongguan</span><span lang="zh">东莞制造</span>
           </span>
           <span
-            class="global-node text-brand-100/90 inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-2"
+            class="text-brand-100/90 inline-flex items-center gap-2 rounded-full border border-white/12 bg-white/8 px-3 py-2"
           >
             <span class="bg-spark-400 h-1.5 w-1.5 rounded-full"></span>
-            <span lang="en">Worldwide OEM / ODM support</span><span lang="zh"
-              >全球 OEM / ODM 支持</span
+            <span lang="en">OEM / ODM for global customers</span><span lang="zh"
+              >服务全球 OEM / ODM 客户</span
             >
           </span>
         </div>
       </div>
 
-      <div class="lg:justify-self-end">
-        <div
-          class="max-w-xl rounded-[var(--radius-card)] border border-white/12 bg-white/8 p-4 shadow-[var(--shadow-card)] backdrop-blur-sm sm:p-5"
-        >
-          <div class="mb-4 flex items-end justify-between gap-4">
-            <div>
-              <p class="eyebrow text-ember-400">
-                <span lang="en">Global contact</span><span lang="zh">全球业务联系</span>
-              </p>
-              <h2 class="font-display mt-1 text-2xl leading-tight font-bold text-white">
-                <span lang="en">Talk to Heanxin</span><span lang="zh">联系禾安鑫</span>
-              </h2>
-            </div>
-            <Icon name="globe" class="text-spark-400/70 hidden h-9 w-9 sm:block" />
-          </div>
+      <div>
+        <h2 class="font-display text-base font-semibold text-white">
+          <T text={footer.quickLinksTitle} />
+        </h2>
+        <ul class="mt-5 grid gap-2.5 text-sm">
+          {
+            quickLinks.map((item) => (
+              <li>
+                <a
+                  href={url(item.href)}
+                  class="text-brand-100/80 hover:text-ember-300 inline-flex items-center gap-2 transition-all hover:translate-x-1"
+                >
+                  <T text={item.label} />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
 
-          <ul class="grid gap-3 text-sm">
-            {
-              contactItems.map((item) => (
-                <li>
+      <div>
+        <h2 class="font-display text-base font-semibold text-white">
+          <T text={footer.servicesTitle} />
+        </h2>
+        <ul class="mt-5 grid gap-2.5 text-sm">
+          {
+            footer.services.map((item) => (
+              <li>
+                <a
+                  href={url(item.href)}
+                  class="text-brand-100/80 hover:text-ember-300 inline-flex items-center gap-2 transition-all hover:translate-x-1"
+                >
+                  <T text={item.label} />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-display text-base font-semibold text-white">
+          <T text={footer.contactTitle} />
+        </h2>
+        <ul class="mt-5 grid gap-3.5 text-sm">
+          {
+            contactItems.map((item) => (
+              <li class="flex items-start gap-3">
+                <span class="bg-brand-500/70 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-white ring-1 ring-white/14">
+                  <Icon name={item.icon} class="h-4 w-4" />
+                </span>
+                {item.href ? (
                   <a
                     href={item.href}
                     target={item.external ? "_blank" : undefined}
                     rel={item.external ? "noopener" : undefined}
                     aria-label={item.aria}
-                    class="footer-contact-card group text-brand-100/88 hover:border-spark-400/45 flex items-start gap-3 rounded-lg border border-white/10 bg-white/7 px-3.5 py-3 transition hover:-translate-y-0.5 hover:bg-white/11 hover:text-white"
+                    class="text-brand-100/85 hover:text-ember-300 pt-1 leading-snug break-words transition-colors"
                   >
-                    <span class="bg-brand-500/80 group-hover:bg-ember-500 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white ring-1 ring-white/14 transition">
-                      <Icon name={item.icon} class="h-4.5 w-4.5" />
-                    </span>
-                    <span class="pt-1">
-                      {item.content ? <T text={item.content} /> : item.label}
-                    </span>
+                    {item.content ? <T text={item.content} /> : item.text}
                   </a>
-                </li>
-              ))
-            }
-          </ul>
-        </div>
+                ) : (
+                  <span class="text-brand-100/85 pt-1 leading-snug">
+                    {item.content && <T text={item.content} />}
+                  </span>
+                )}
+              </li>
+            ))
+          }
+        </ul>
       </div>
     </div>
 
     <div class="relative border-t border-white/10">
       <div
-        class="container-wide text-brand-100/68 flex flex-col gap-2 py-5 text-xs sm:flex-row sm:items-center sm:justify-between"
+        class="container-wide text-brand-100/65 flex flex-col gap-3 py-5 text-xs sm:flex-row sm:items-center sm:justify-between"
       >
         <p>
           <span lang="en">© {year} {company.name.en}. All rights reserved.</span><span lang="zh"
-            >© {year} {company.name.zh} · 版权所有</span
+            >© {year} {company.name.zh} 版权所有</span
           >
         </p>
+        <a
+          href="#main"
+          class="hover:text-ember-300 inline-flex items-center gap-1.5 font-semibold transition-colors"
+        >
+          <span lang="en">Back to top</span><span lang="zh">返回顶部</span>
+          <Icon name="arrowRight" class="h-3.5 w-3.5 -rotate-90" />
+        </a>
       </div>
     </div>
   </div>

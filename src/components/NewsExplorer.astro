@@ -1,0 +1,275 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import { site, url } from "../lib/i18n";
+import Icon from "./Icon.astro";
+import ResponsiveImage from "./ResponsiveImage.astro";
+import T from "./T.astro";
+import media from "../content/media.json";
+import news from "../content/news.json";
+
+const assets = media.assetMap;
+const { articles, categories, labels, newsletter } = news;
+
+const categoryLabel = (id: string): LocalizedText =>
+  categories.find((category) => category.id === id)?.label ?? { en: id, zh: id };
+const countFor = (id: string) => articles.filter((article) => article.category === id).length;
+
+const searchTextFor = (article: (typeof articles)[number]) =>
+  [
+    article.slug,
+    article.date ?? "",
+    article.title.en,
+    article.title.zh,
+    article.summary.en,
+    article.summary.zh,
+    ...article.keywords.en,
+    ...article.keywords.zh,
+    ...article.sections.flatMap((section) => [section.heading.en, section.heading.zh]),
+  ]
+    .join(" ")
+    .toLowerCase();
+
+const subscribeSubject = newsletter.subject;
+---
+
+<div
+  data-news-explorer
+  class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]"
+>
+  <div class="min-w-0">
+    <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+      <h2 class="font-display text-brand-700 text-3xl font-bold sm:text-4xl">
+        <T text={labels.latest} />
+        <span class="bg-ember-500 mt-3 block h-1 w-16 rounded-full" aria-hidden="true"></span>
+      </h2>
+      <form data-news-form role="search" class="relative w-full sm:max-w-sm">
+        <label class="sr-only" for="news-search">
+          <T text={labels.search} />
+        </label>
+        <Icon
+          name="search"
+          class="text-brand-400 pointer-events-none absolute top-1/2 left-4 h-5 w-5 -translate-y-1/2"
+        />
+        <input
+          id="news-search"
+          data-news-input
+          type="search"
+          data-placeholder-en={labels.searchPlaceholder.en}
+          data-placeholder-zh={labels.searchPlaceholder.zh}
+          class="border-line text-ink placeholder:text-muted/70 focus:border-brand-500 focus:ring-brand-100 w-full rounded-full border bg-white py-3 pr-12 pl-12 text-sm transition outline-none focus:ring-4"
+        />
+        <button
+          type="button"
+          data-news-clear
+          hidden
+          class="text-muted hover:text-ember-700 absolute top-1/2 right-4 -translate-y-1/2"
+          aria-label="Clear / 清除"
+        >
+          <Icon name="close" class="h-4 w-4" />
+        </button>
+      </form>
+    </div>
+
+    <p class="sr-only" aria-live="polite" data-news-status></p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2" data-news-results>
+      {
+        articles.map((article) => (
+          <a
+            data-reveal
+            data-news-card
+            data-category={article.category}
+            data-search-text={searchTextFor(article)}
+            href={url(`/news/${article.slug}`)}
+            class="group card-base card-interactive spotlight flex flex-col overflow-hidden"
+          >
+            <div class="img-zoom relative">
+              <ResponsiveImage
+                image={assets[article.image]}
+                aspect="video"
+                sizes="(min-width: 1280px) 28vw, (min-width: 768px) 40vw, 100vw"
+                widths={[320, 480, 640, 800]}
+              />
+              <span class="bg-brand-800/90 absolute top-4 left-4 rounded-full px-3 py-1 text-xs font-semibold text-white backdrop-blur">
+                <T text={categoryLabel(article.category)} />
+              </span>
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              {article.date && (
+                <p class="text-muted flex items-center gap-2 text-sm">
+                  <Icon name="calendar" class="text-ember-600 h-4 w-4" />
+                  <time datetime={article.date}>{article.date}</time>
+                </p>
+              )}
+              <h3 class="font-display text-brand-700 group-hover:text-brand-500 mt-3 text-xl leading-snug font-semibold transition-colors">
+                <T text={article.title} />
+              </h3>
+              <p class="text-muted mt-3 text-[15px] leading-relaxed">
+                <T text={article.summary} />
+              </p>
+              <span class="text-ember-700 mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold">
+                <T text={labels.readMore} />
+                <Icon
+                  name="arrowRight"
+                  class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5"
+                />
+              </span>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+
+    <div
+      hidden
+      data-news-empty
+      class="border-line bg-surface mt-10 rounded-[var(--radius-card)] border border-dashed px-6 py-12 text-center"
+    >
+      <p class="font-display text-brand-700 text-2xl font-semibold"><T text={labels.empty} /></p>
+      <p class="text-muted mx-auto mt-3 max-w-md text-sm leading-relaxed">
+        <T text={labels.emptyHint} />
+      </p>
+    </div>
+  </div>
+
+  <aside class="space-y-6 lg:sticky lg:top-28 lg:self-start">
+    <div class="card-base p-6">
+      <h2 class="font-display text-brand-700 text-xl font-semibold">
+        <T text={labels.categories} />
+      </h2>
+      <ul class="mt-4 grid gap-1.5">
+        <li>
+          <button
+            type="button"
+            data-news-filter="all"
+            aria-pressed="true"
+            class="hover:bg-brand-50 aria-pressed:bg-brand-500 flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition aria-pressed:text-white"
+          >
+            <T text={labels.all} />
+            <span class="text-xs opacity-70">{articles.length}</span>
+          </button>
+        </li>
+        {
+          categories.map((category) => (
+            <li>
+              <button
+                type="button"
+                data-news-filter={category.id}
+                aria-pressed="false"
+                class="hover:bg-brand-50 aria-pressed:bg-brand-500 text-ink flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition aria-pressed:text-white"
+              >
+                <T text={category.label} />
+                <span class="text-xs opacity-70">{countFor(category.id)}</span>
+              </button>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <div class="bg-deep relative overflow-hidden rounded-[var(--radius-card)] p-6 text-white">
+      <div
+        class="bg-ember-500/25 animate-glow pointer-events-none absolute -top-10 -right-10 h-32 w-32 rounded-full blur-3xl"
+        aria-hidden="true"
+      >
+      </div>
+      <div class="relative">
+        <Icon name="mail" class="text-ember-300 h-8 w-8" />
+        <h2 class="font-display mt-4 text-xl leading-snug font-semibold">
+          <T text={newsletter.title} />
+        </h2>
+        <p class="text-brand-100/85 mt-3 text-sm leading-relaxed">
+          <T text={newsletter.desc} />
+        </p>
+        <form
+          data-newsletter-form
+          data-recipient={site.contact.email}
+          data-subject={subscribeSubject}
+          class="mt-5 space-y-3"
+        >
+          <label class="sr-only" for="newsletter-email"><T text={newsletter.emailLabel} /></label>
+          <input
+            id="newsletter-email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            data-placeholder-en={newsletter.emailPlaceholder.en}
+            data-placeholder-zh={newsletter.emailPlaceholder.zh}
+            class="focus:border-ember-400 w-full rounded-lg border border-white/25 bg-white/10 px-4 py-3 text-sm text-white outline-none placeholder:text-white/50 focus:ring-4 focus:ring-white/10"
+          />
+          <button type="submit" class="btn btn-ember w-full">
+            <T text={newsletter.button} />
+            <Icon name="send" class="h-4 w-4" />
+          </button>
+          <p class="text-brand-100/65 text-xs"><T text={newsletter.note} /></p>
+        </form>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script>
+  function initNewsExplorer() {
+    const root = document.querySelector<HTMLElement>("[data-news-explorer]");
+    if (!root || root.dataset.bound) return;
+    root.dataset.bound = "true";
+
+    const input = root.querySelector<HTMLInputElement>("[data-news-input]");
+    const clear = root.querySelector<HTMLButtonElement>("[data-news-clear]");
+    const form = root.querySelector<HTMLFormElement>("[data-news-form]");
+    const empty = root.querySelector<HTMLElement>("[data-news-empty]");
+    const status = root.querySelector<HTMLElement>("[data-news-status]");
+    const cards = Array.from(root.querySelectorAll<HTMLElement>("[data-news-card]"));
+    const filters = Array.from(root.querySelectorAll<HTMLButtonElement>("[data-news-filter]"));
+    if (!input || !clear || !form || !empty || !status) return;
+
+    let category = "all";
+
+    const apply = () => {
+      const query = input.value.trim().toLowerCase();
+      let visible = 0;
+      for (const card of cards) {
+        const matchesCategory = category === "all" || card.dataset.category === category;
+        const matchesQuery = !query || (card.dataset.searchText ?? "").includes(query);
+        card.hidden = !(matchesCategory && matchesQuery);
+        if (!card.hidden) visible += 1;
+      }
+      empty.hidden = visible !== 0;
+      clear.hidden = query === "";
+      status.textContent = `${visible} / ${cards.length}`;
+    };
+
+    input.addEventListener("input", apply);
+    form.addEventListener("submit", (event) => event.preventDefault());
+    clear.addEventListener("click", () => {
+      input.value = "";
+      apply();
+      input.focus();
+    });
+    filters.forEach((button) =>
+      button.addEventListener("click", () => {
+        category = button.dataset.newsFilter ?? "all";
+        filters.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+        apply();
+      })
+    );
+
+    root
+      .querySelector<HTMLFormElement>("[data-newsletter-form]")
+      ?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const subscribe = event.currentTarget as HTMLFormElement;
+        const email = new FormData(subscribe).get("email");
+        const body = `Please add this email address to your updates list: ${email}`;
+        window.location.href = `mailto:${subscribe.dataset.recipient}?subject=${encodeURIComponent(
+          subscribe.dataset.subject ?? ""
+        )}&body=${encodeURIComponent(body)}`;
+      });
+
+    apply();
+  }
+
+  document.addEventListener("astro:page-load", initNewsExplorer);
+  initNewsExplorer();
+</script>

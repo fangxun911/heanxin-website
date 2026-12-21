@@ -1,97 +1,213 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import Hero from "../components/Hero.astro";
+import CtaBand from "../components/CtaBand.astro";
 import IconFeatureCard from "../components/IconFeatureCard.astro";
-import QuoteSection from "../components/QuoteSection.astro";
+import Icon from "../components/Icon.astro";
+import InquiryForm from "../components/InquiryForm.astro";
+import PageHero from "../components/PageHero.astro";
+import ResponsiveImage from "../components/ResponsiveImage.astro";
 import SectionHeader from "../components/SectionHeader.astro";
 import T from "../components/T.astro";
 import contact from "../content/contact.json";
+import formMessages from "../content/form-messages.json";
+import media from "../content/media.json";
 import { site } from "../lib/i18n";
+
+const assets = media.assetMap;
+const { company, contact: info } = site;
+
+const values: Record<
+  string,
+  { text?: string; localized?: { en: string; zh: string }; href?: string }
+> = {
+  email: { text: info.email, href: `mailto:${info.email}` },
+  phone: { text: info.phone, href: `https://wa.me/${info.phoneRaw}` },
+  company: { localized: company.name },
+  address: { localized: info.address, href: info.mapUrl },
+  hours: { localized: info.hours },
+  response: { localized: info.responseTime },
+};
+const googleMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(info.address.zh)}`;
 ---
 
 <BaseLayout
-  title="联系我们"
-  description="联系东莞市禾安鑫五金塑胶制品有限公司，发送塑胶注塑、模具开发、嵌件注塑、五金塑胶组合件和 OEM / ODM 项目需求。"
+  title={contact.seo.title}
+  description={contact.seo.description}
+  keywords={contact.seo.keywords}
 >
-  <Hero title={contact.header.title} subtitle={contact.header.subtitle} compact />
+  <PageHero
+    title={contact.hero.title}
+    subtitle={contact.hero.subtitle}
+    image={assets[contact.hero.image]}
+    ctas={contact.hero.ctas}
+    position="72% 50%"
+    breadcrumb={[{ label: { en: "Home", zh: "首页" }, href: "/" }, { label: contact.hero.title }]}
+  />
 
-  <section class="section-tint border-line border-y">
-    <div class="container-wide grid gap-x-8 py-8 sm:grid-cols-3 sm:py-10">
+  <section class="container-wide py-20 lg:py-28">
+    <div class="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] xl:gap-16">
+      <div data-reveal="left">
+        <SectionHeader
+          eyebrow={contact.welcome.eyebrow}
+          title={contact.welcome.title}
+          align="left"
+        />
+        <div class="text-muted mt-7 space-y-4 leading-relaxed">
+          {
+            contact.welcome.paragraphs.map((paragraph) => (
+              <p>
+                <T text={paragraph} />
+              </p>
+            ))
+          }
+        </div>
+        <ul class="mt-9 grid gap-4 sm:grid-cols-2">
+          {
+            contact.cards.map((card) => {
+              const value = values[card.source];
+              const Tag = value.href ? "a" : "div";
+              return (
+                <li>
+                  <Tag
+                    href={value.href}
+                    target={value.href?.startsWith("http") ? "_blank" : undefined}
+                    rel={value.href?.startsWith("http") ? "noopener" : undefined}
+                    class="group card-base spotlight flex h-full gap-4 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--color-spark-400)]"
+                  >
+                    <span class="bg-brand-50 text-brand-500 group-hover:bg-ember-500 group-hover:text-brand-900 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-colors duration-300">
+                      <Icon name={card.icon} class="h-5 w-5" />
+                    </span>
+                    <span class="min-w-0">
+                      <span class="eyebrow block text-[11px]">
+                        <T text={card.label} />
+                      </span>
+                      <span class="text-ink mt-1 block text-[15px] leading-snug font-semibold break-words">
+                        {value.localized ? <T text={value.localized} /> : value.text}
+                      </span>
+                      {card.note && (
+                        <span class="text-muted mt-1 block text-xs leading-snug">
+                          <T text={card.note} />
+                        </span>
+                      )}
+                    </span>
+                  </Tag>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+
+      <div id="inquiry" class="scroll-mt-28" data-reveal="right">
+        <div class="card-base border-t-4 border-t-[var(--color-ember-500)] p-6 sm:p-9">
+          <h2 class="font-display text-brand-700 text-3xl font-bold">
+            <T text={contact.form.title} />
+          </h2>
+          <div class="mt-7">
+            <InquiryForm form={{ ...contact.form, messages: formMessages }} />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-wide">
+      <SectionHeader eyebrow={contact.location.eyebrow} title={contact.location.title} />
+      <div class="mt-14 grid gap-6 lg:grid-cols-[1fr_1fr_1.05fr] lg:items-stretch">
+        <div
+          data-reveal="left"
+          class="bg-deep relative flex min-h-80 flex-col justify-between overflow-hidden rounded-[var(--radius-card)] p-8 text-white"
+        >
+          <div class="bg-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden="true">
+          </div>
+          <span
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[70%]"
+            aria-hidden="true"
+          >
+            <span class="bg-ember-500/40 absolute inset-0 h-5 w-5 rounded-full"></span>
+            <Icon name="location" class="text-ember-400 relative h-12 w-12 drop-shadow-lg" />
+          </span>
+          <p class="eyebrow text-ember-300 relative"><T text={contact.location.eyebrow} /></p>
+          <div class="relative">
+            <p class="font-display text-2xl font-semibold"><T text={contact.location.place} /></p>
+            <p class="text-brand-100/85 mt-2 text-sm leading-relaxed"><T text={info.address} /></p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a
+                href={info.mapUrl}
+                target="_blank"
+                rel="noopener"
+                class="btn btn-ember px-4 py-2.5"
+              >
+                <Icon name="location" class="h-4 w-4" />
+                <T text={contact.location.mapCta} />
+              </a>
+              <a
+                href={googleMapUrl}
+                target="_blank"
+                rel="noopener"
+                class="btn btn-ghost-light px-4 py-2.5"
+              >
+                Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div
+          data-reveal
+          class="overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-lift)]"
+        >
+          <div class="img-zoom h-full">
+            <ResponsiveImage
+              image={assets[contact.location.image]}
+              aspect="auto"
+              class="h-full min-h-80"
+              sizes="(min-width: 1024px) 32vw, 100vw"
+              widths={[480, 768, 1024, 1448]}
+            />
+          </div>
+        </div>
+
+        <div data-reveal="right" class="card-base flex flex-col justify-center p-8">
+          <p class="text-muted leading-relaxed"><T text={contact.location.desc} /></p>
+          <h3 class="font-display text-brand-700 mt-6 text-xl font-semibold">
+            <T text={contact.location.transportTitle} />
+          </h3>
+          <ul class="mt-4 space-y-3">
+            {
+              contact.location.points.map((point) => (
+                <li class="flex items-center gap-3">
+                  <span class="bg-brand-50 text-brand-500 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full">
+                    <Icon name={point.icon} class="h-5 w-5" />
+                  </span>
+                  <span class="text-ink font-medium">
+                    <T text={point.label} />
+                  </span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-page py-20 lg:py-24">
+    <SectionHeader eyebrow={contact.why.eyebrow} title={contact.why.title} />
+    <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
       {
-        contact.highlights.map((item) => (
-          <IconFeatureCard variant="row" icon={item.icon} title={item.title} desc={item.desc} />
+        contact.why.items.map((item, index) => (
+          <IconFeatureCard
+            icon={item.icon}
+            title={item.title}
+            desc={item.desc}
+            number={String(index + 1).padStart(2, "0")}
+          />
         ))
       }
     </div>
   </section>
 
-  <QuoteSection />
-
-  <section class="container-page py-14 sm:py-16">
-    <div class="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start 2xl:gap-16">
-      <div data-reveal="left">
-        <SectionHeader
-          eyebrow={contact.prepare.eyebrow}
-          title={contact.prepare.title}
-          align="left"
-        />
-        <ul class="border-line mt-8 border-y">
-          {
-            contact.prepare.items.map((item, index) => (
-              <li class:list={["flex gap-3 py-4", index > 0 && "border-line border-t"]}>
-                <span class="bg-brand-100 text-brand-700 font-display flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-bold">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span class="text-muted pt-0.5 text-sm font-medium">
-                  <T text={item} />
-                </span>
-              </li>
-            ))
-          }
-        </ul>
-      </div>
-
-      <aside
-        data-reveal="scale"
-        class="bg-deep rounded-[var(--radius-card)] p-6 text-white sm:p-8 2xl:p-10"
-      >
-        <p class="eyebrow text-ember-300">
-          <span lang="en">Direct Contact</span><span lang="zh">直接联系</span>
-        </p>
-        <h2 class="font-display mt-3 text-3xl font-bold">
-          <span lang="en">Factory Contact Information</span><span lang="zh">工厂联系方式</span>
-        </h2>
-        <div class="mt-8 space-y-4">
-          {
-            contact.contactCards.map((card) => (
-              <div class="rounded-[var(--radius-card)] border border-white/15 bg-white/5 p-4">
-                <p class="font-display text-lg font-semibold text-white">
-                  <T text={card.title} />
-                </p>
-                <p class="text-brand-100/85 mt-2 text-sm leading-relaxed">
-                  <T text={card.desc} />
-                </p>
-              </div>
-            ))
-          }
-        </div>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a
-            href={`mailto:${site.contact.email}?subject=${encodeURIComponent("Custom Plastic Injection Molding Quote Request")}`}
-            class="bg-ember-500 hover:bg-ember-600 inline-flex rounded-full px-5 py-3 text-sm font-semibold text-white transition"
-          >
-            <span lang="en">Email Now</span><span lang="zh">发送邮件</span>
-          </a>
-          <a
-            href={`https://wa.me/${site.contact.phoneRaw}`}
-            target="_blank"
-            rel="noopener"
-            class="inline-flex rounded-full border border-white/35 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
-          >
-            WhatsApp
-          </a>
-        </div>
-      </aside>
-    </div>
-  </section>
+  <CtaBand title={contact.cta.title} desc={contact.cta.desc} primary={contact.cta.primary} />
 </BaseLayout>

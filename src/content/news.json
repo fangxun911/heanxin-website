@@ -1,300 +1,443 @@
 {
-  "header": {
-    "eyebrow": {
-      "en": "Manufacturing Insights",
-      "zh": "制造知识"
-    },
+  "seo": {
+    "title": "News & Insights | Plastic Injection Molding Updates | He An Xin Plastic",
+    "description": "Company news, manufacturing technology, project showcases, material knowledge and plastic industry insights from He An Xin Plastic, a custom plastic injection molding manufacturer in China.",
+    "keywords": [
+      "plastic injection molding manufacturer China",
+      "custom plastic parts manufacturer",
+      "OEM plastic manufacturing",
+      "plastic injection molding process",
+      "plastic material selection"
+    ]
+  },
+  "hero": {
     "title": {
-      "en": "News & Resources",
-      "zh": "新闻资讯"
+      "en": "News & Insights",
+      "zh": "新闻动态与行业资讯"
     },
     "subtitle": {
-      "en": "Practical guides for OEM / ODM buyers planning plastic injection molding, material selection and mold development projects.",
-      "zh": "面向 OEM / ODM 买家的实用指南，帮助规划塑胶注塑、选材与模具开发项目。"
+      "en": "Stay updated with our latest company news, manufacturing insights, project updates, and plastic industry knowledge.",
+      "zh": "了解我们的最新公司动态、制造技术分享、项目案例以及塑胶行业资讯。"
+    },
+    "image": "mold-workshop"
+  },
+  "labels": {
+    "latest": {
+      "en": "Latest Updates",
+      "zh": "最新动态"
+    },
+    "categories": {
+      "en": "Categories",
+      "zh": "文章分类"
+    },
+    "all": {
+      "en": "All Articles",
+      "zh": "全部文章"
+    },
+    "readMore": {
+      "en": "Read More",
+      "zh": "阅读全文"
+    },
+    "searchPlaceholder": {
+      "en": "Search materials, molding, mold...",
+      "zh": "搜索材料、注塑、模具..."
+    },
+    "search": {
+      "en": "Search",
+      "zh": "搜索"
+    },
+    "clear": {
+      "en": "Clear",
+      "zh": "清除"
+    },
+    "empty": {
+      "en": "No matching articles",
+      "zh": "没有匹配的文章"
+    },
+    "emptyHint": {
+      "en": "Try a different material, process or project keyword.",
+      "zh": "可以尝试其他材料、工艺或项目关键词。"
     }
+  },
+  "newsletter": {
+    "title": {
+      "en": "Stay Updated With He An Xin Plastic",
+      "zh": "关注禾安鑫塑胶最新动态"
+    },
+    "desc": {
+      "en": "Subscribe to receive our latest company updates, manufacturing knowledge, and plastic industry insights.",
+      "zh": "订阅我们的最新公司动态、制造技术分享和行业资讯。"
+    },
+    "emailLabel": {
+      "en": "Email address",
+      "zh": "邮箱地址"
+    },
+    "emailPlaceholder": {
+      "en": "your@email.com",
+      "zh": "your@email.com"
+    },
+    "button": {
+      "en": "Subscribe",
+      "zh": "订阅"
+    },
+    "note": {
+      "en": "Opens your email app with a subscription request.",
+      "zh": "将打开您的邮件应用并生成订阅申请。"
+    },
+    "subject": "Newsletter subscription request"
   },
   "articleNavTitle": {
     "en": "In this article",
     "zh": "文章目录"
   },
+  "categories": [
+    {
+      "id": "company-news",
+      "label": {
+        "en": "Company News",
+        "zh": "公司新闻"
+      }
+    },
+    {
+      "id": "factory-updates",
+      "label": {
+        "en": "Factory Updates",
+        "zh": "工厂动态"
+      }
+    },
+    {
+      "id": "project-showcase",
+      "label": {
+        "en": "Project Showcase",
+        "zh": "项目案例"
+      }
+    },
+    {
+      "id": "manufacturing-technology",
+      "label": {
+        "en": "Manufacturing Technology",
+        "zh": "制造技术"
+      }
+    },
+    {
+      "id": "materials-applications",
+      "label": {
+        "en": "Materials & Applications",
+        "zh": "材料与应用"
+      }
+    },
+    {
+      "id": "industry-insights",
+      "label": {
+        "en": "Industry Insights",
+        "zh": "行业资讯"
+      }
+    }
+  ],
   "articles": [
     {
-      "slug": "choose-right-material-plastic-enclosures",
-      "date": "2026-01-10",
+      "slug": "new-injection-molding-equipment-added",
+      "category": "company-news",
+      "image": "injection-workshop",
       "title": {
-        "en": "How to Choose the Right Material for Plastic Enclosures",
-        "zh": "如何为塑胶外壳选择合适材料"
+        "en": "Custom Plastic Injection Molding Capacity And Process Control",
+        "zh": "注塑制造能力与生产过程控制"
       },
       "summary": {
-        "en": "A buyer-focused guide to matching enclosure requirements with resin performance, finishing needs and production cost.",
-        "zh": "从外壳性能、表面处理和生产成本出发，帮助买家选择合适塑胶材料。"
+        "en": "He An Xin Plastic coordinates mold preparation, injection molding and inspection to support customer projects from product development through repeat production.",
+        "zh": "禾安鑫塑胶协同管理模具准备、注塑成型与质量检验，为客户项目提供从产品开发到持续生产的支持。"
       },
       "keywords": {
-        "en": [
-          "plastic enclosure",
-          "material selection",
-          "resin performance",
-          "surface finishing",
-          "production cost"
-        ],
-        "zh": ["塑胶外壳", "材料选择", "树脂性能", "表面处理", "生产成本"]
+        "en": ["production capability", "injection molding", "800T injection molding"],
+        "zh": ["生产能力", "注塑成型", "800T 注塑"]
       },
       "sections": [
         {
           "heading": {
-            "en": "Start with the product environment",
-            "zh": "先看产品使用环境"
+            "en": "From small components to larger housings",
+            "zh": "从小型部件到大型外壳"
           },
           "body": {
-            "en": "An enclosure used indoors, outdoors, near heat or around chemicals will need different resin properties. Share the target environment early so the material choice is based on real working conditions.",
-            "zh": "室内、户外、高温或接触化学品的外壳，对材料性能要求不同。尽早说明使用环境，才能让选材基于真实工况。"
+            "en": "He An Xin Plastic works with injection molding machines up to 800 tons. Project dimensions, material selection and expected quantities guide the discussion about tooling and production.",
+            "zh": "禾安鑫塑胶拥有最大 800 吨的注塑设备。项目尺寸、材料选择与预期数量，是评估模具和生产方案的重要依据。"
           }
         },
         {
           "heading": {
-            "en": "Balance appearance and performance",
-            "zh": "平衡外观与性能"
+            "en": "An in-house mold workshop",
+            "zh": "自有模具车间"
           },
           "body": {
-            "en": "Gloss, transparency, color stability and surface texture can affect the material route. Some projects require a resin that is easier to spray, print or laser mark after molding.",
-            "zh": "光泽、透明度、颜色稳定性和表面纹理都会影响材料路线。有些项目还需要材料便于喷涂、印刷或激光标记。"
+            "en": "Mold design, CNC machining, EDM processing, assembly and mold trials are coordinated within the mold manufacturing service. This supports communication between engineering and production teams.",
+            "zh": "模具制造服务涵盖模具设计、CNC 加工、EDM 放电加工、装配和试模，便于工程团队与生产团队协同推进项目。"
           }
         },
         {
           "heading": {
-            "en": "Confirm tooling and volume early",
-            "zh": "尽早确认模具与数量"
+            "en": "Quality checks across production",
+            "zh": "覆盖生产环节的品质检查"
           },
           "body": {
-            "en": "Part size, wall thickness, tolerance and estimated quantity influence both mold design and molding cost. Drawings or 3D files make material recommendations much more accurate.",
-            "zh": "产品尺寸、壁厚、公差和预计数量会影响模具设计与成型成本。提供图纸或 3D 文件能让选材建议更准确。"
+            "en": "Incoming inspection, process inspection and final inspection form the quality-control stages described by the factory. Drawings and agreed specifications provide the basis for project review.",
+            "zh": "工厂品质管理涵盖来料检验、过程检验和出货检验。客户图纸与双方确认的规格，是项目评估与检验的依据。"
           }
         }
       ],
-      "image": "electronic-housing-03"
+      "date": null
     },
     {
-      "slug": "abs-vs-pc-electronic-housings",
-      "date": "2026-01-17",
+      "slug": "understanding-plastic-injection-molding-process",
+      "category": "manufacturing-technology",
+      "image": "mold-workshop",
       "title": {
-        "en": "ABS vs PC Plastic: Which Is Better for Electronic Housings?",
-        "zh": "ABS 和 PC 哪种更适合电子产品外壳？"
+        "en": "Plastic Injection Molding Process From Mold To Delivery",
+        "zh": "从模具到交付的塑胶注塑制造流程"
       },
       "summary": {
-        "en": "Compare two common enclosure materials across strength, heat resistance, transparency, finishing and budget.",
-        "zh": "从强度、耐热、透明、后处理和预算等方面比较两种常见外壳材料。"
+        "en": "Explore how material preparation, mold development, stable molding and inspection support a dependable plastic parts production plan.",
+        "zh": "了解材料准备、模具开发、稳定成型和质量检验如何共同支持可靠的塑胶件生产计划。"
       },
       "keywords": {
-        "en": [
-          "ABS",
-          "PC",
-          "electronic housing",
-          "heat resistance",
-          "transparent plastic",
-          "PC+ABS"
-        ],
-        "zh": ["ABS", "PC", "电子外壳", "耐热", "透明塑胶", "PC+ABS"]
+        "en": ["plastic injection molding process", "mold development", "quality inspection"],
+        "zh": ["塑胶注塑工艺", "模具开发", "品质检验"]
       },
       "sections": [
         {
           "heading": {
-            "en": "ABS is practical for many housings",
-            "zh": "ABS 适合多数常规外壳"
+            "en": "Evaluate the part and material",
+            "zh": "评估零件与材料"
           },
           "body": {
-            "en": "ABS is often selected for electronic housings because it is easy to mold, has good impact resistance and accepts common finishing processes such as painting and printing.",
-            "zh": "ABS 常用于电子外壳，因为它易成型、抗冲击性较好，也适合喷涂、丝印等常见后处理。"
+            "en": "A project starts with drawings, samples or product requirements. Engineering review considers the part structure, suitable plastic materials and mold feasibility before production planning.",
+            "zh": "项目从图纸、样品或产品需求开始。工程评估会结合零件结构、适用材料与模具可行性，制定后续制造方案。"
           }
         },
         {
           "heading": {
-            "en": "PC is stronger in demanding uses",
-            "zh": "PC 更适合高要求场景"
+            "en": "Develop the mold and molding process",
+            "zh": "开发模具与成型工艺"
           },
           "body": {
-            "en": "PC offers higher heat resistance and optical clarity. It can be a better choice when the product needs transparency, stronger mechanical performance or more demanding service conditions.",
-            "zh": "PC 具备更好的耐热性和透明性。当产品需要透明、较高机械性能或更严苛使用条件时，PC 更有优势。"
+            "en": "Mold manufacturing includes machining, assembly and testing. Injection molding then uses the selected material and tooling to produce the required plastic components.",
+            "zh": "模具制造包含加工、装配和试模。随后，注塑生产使用选定材料和模具，制造符合项目要求的塑胶零部件。"
           }
         },
         {
           "heading": {
-            "en": "PC+ABS can be a balanced option",
-            "zh": "PC+ABS 是折中方案"
+            "en": "Finish, inspect and deliver",
+            "zh": "后加工、检验与交付"
           },
           "body": {
-            "en": "For projects needing better toughness than ABS while keeping good moldability, PC+ABS can provide a balanced route for many electronics and industrial components.",
-            "zh": "如果项目需要比 ABS 更好的韧性，同时又希望保持较好的成型性，PC+ABS 常是电子和工业部件的折中选择。"
+            "en": "Printing, painting, laser engraving and texture finishing can be discussed for the project. Assembly, quality inspection and packaging complete the route from molded components to delivery.",
+            "zh": "项目可根据需求选择印刷、喷涂、激光雕刻及纹理处理。再经过组装、品质检验与包装，完成从成型件到交付的制造流程。"
           }
         }
       ],
-      "image": "electronic-housing-06"
+      "date": null
     },
     {
-      "slug": "what-is-plastic-injection-molding",
-      "date": "2026-01-24",
+      "slug": "custom-plastic-display-case-for-collectible-brands",
+      "category": "project-showcase",
+      "image": "cover-display",
       "title": {
-        "en": "What Is Plastic Injection Molding?",
-        "zh": "什么是塑胶注塑成型？"
+        "en": "Custom Plastic Display Cases For Models And Collectibles",
+        "zh": "面向模型与收藏品的定制塑胶展示盒"
       },
       "summary": {
-        "en": "A simple explanation of the injection molding process from resin and mold to sampling, production and inspection.",
-        "zh": "用简单方式说明塑胶注塑从材料、模具到打样、量产和检验的基本流程。"
+        "en": "Transparent display cases can be developed around product dimensions, visibility needs and project-specific packaging requirements.",
+        "zh": "可根据产品尺寸、展示需求和项目包装要求设计透明塑胶展示盒。"
       },
       "keywords": {
-        "en": [
-          "plastic injection molding",
-          "mold cavity",
-          "trial molding",
-          "sampling",
-          "quality inspection"
-        ],
-        "zh": ["塑胶注塑", "模具", "试模", "打样", "品质检验"]
+        "en": ["custom plastic display case", "plastic product development", "custom packaging"],
+        "zh": ["定制塑胶展示盒", "塑胶产品开发", "定制包装"]
       },
       "sections": [
         {
           "heading": {
-            "en": "The mold shapes the product",
-            "zh": "模具决定产品形状"
+            "en": "Start with the object to be displayed",
+            "zh": "从展示对象出发"
           },
           "body": {
-            "en": "Injection molding uses a custom mold cavity to shape molten plastic into repeatable parts. Mold design directly affects appearance, tolerance and production stability.",
-            "zh": "注塑成型通过定制模腔让熔融塑料形成可重复生产的零件。模具设计会直接影响外观、公差和量产稳定性。"
+            "en": "Models, collectibles and retail displays have different size and visibility requirements. Share product dimensions, samples or drawings to discuss the enclosure structure and intended presentation.",
+            "zh": "模型、收藏品与零售陈列具有不同的尺寸和展示需求。提供产品尺寸、样品或图纸，有助于讨论展示盒结构和呈现方式。"
           }
         },
         {
           "heading": {
-            "en": "Sampling proves the process",
-            "zh": "打样验证工艺"
+            "en": "Coordinate tooling and manufacturing",
+            "zh": "协同开发模具与制造方案"
           },
           "body": {
-            "en": "Before mass production, trial molding checks part size, appearance, assembly fit and process window. This step helps correct issues before larger production runs.",
-            "zh": "量产前会通过试模检查尺寸、外观、装配配合和工艺窗口，帮助在大批量生产前修正问题。"
+            "en": "Custom display-box projects can bring together structure evaluation, mold development and injection molding. Material, appearance and quantity requirements are reviewed for the particular application.",
+            "zh": "定制展示盒项目可结合结构评估、模具开发与注塑生产，并根据具体应用讨论材料、外观及数量要求。"
           }
         },
         {
           "heading": {
-            "en": "Quality control continues through production",
-            "zh": "品质控制贯穿生产"
+            "en": "Plan packaging with the product",
+            "zh": "配套规划产品包装"
           },
           "body": {
-            "en": "Stable production depends on material control, machine settings, in-process inspection and final checks before delivery.",
-            "zh": "稳定量产依赖材料管控、设备参数、过程检验以及出货前检查。"
+            "en": "He An Xin Plastic supports customized packaging alongside plastic production. Include packaging requirements and delivery expectations when requesting an engineering review and quotation.",
+            "zh": "禾安鑫塑胶提供与塑胶产品制造配套的定制包装服务。申请工程评估与报价时，可以同时说明包装要求及交付安排。"
           }
         }
       ],
-      "image": "custom-plastic-03"
+      "date": null
     },
     {
-      "slug": "start-custom-plastic-product-project",
-      "date": "2026-01-31",
+      "slug": "abs-vs-pc-vs-pc-abs-material-guide",
+      "category": "materials-applications",
+      "image": "material-abs",
       "title": {
-        "en": "How to Start a Custom Plastic Product Project",
-        "zh": "如何启动一个定制塑胶产品项目"
+        "en": "ABS, PC And PC+ABS Material Selection For Plastic Parts",
+        "zh": "塑胶件 ABS、PC 与 PC+ABS 材料选择"
       },
       "summary": {
-        "en": "What buyers should prepare before asking for a quote: drawings, material needs, quantities, samples and assembly expectations.",
-        "zh": "询价前应准备哪些信息：图纸、材料需求、数量、样品和组装要求。"
+        "en": "Compare commonly used material properties and discuss suitable options against product requirements, appearance and production conditions.",
+        "zh": "对比常用塑料的性能，并结合产品要求、外观和生产条件讨论合适的材料选择。"
       },
       "keywords": {
-        "en": [
-          "custom plastic project",
-          "quote request",
-          "drawings",
-          "samples",
-          "assembly",
-          "packaging"
-        ],
-        "zh": ["定制塑胶项目", "询价", "图纸", "样品", "组装", "包装"]
+        "en": ["plastic material selection", "ABS plastic parts", "PC ABS injection molding"],
+        "zh": ["塑胶材料选择", "ABS 塑胶件", "PC ABS 注塑"]
       },
       "sections": [
         {
           "heading": {
-            "en": "Prepare drawings or samples",
-            "zh": "准备图纸或样品"
+            "en": "ABS for a balance of appearance and processing",
+            "zh": "ABS 的外观与加工平衡"
           },
           "body": {
-            "en": "2D drawings, 3D files or physical samples help the engineering team understand geometry, tolerances and critical surfaces.",
-            "zh": "2D 图纸、3D 文件或实物样品能帮助工程团队理解结构、公差和关键外观面。"
+            "en": "ABS is a commonly used material with impact resistance, processing flexibility and good surface appearance. Electronic housings and appliance parts are among its common applications.",
+            "zh": "ABS 是兼顾抗冲击性、加工性与表面外观的常用材料，常见应用包括电子外壳与家电部件。"
           }
         },
         {
           "heading": {
-            "en": "Define quantity and target use",
-            "zh": "说明数量和用途"
+            "en": "PC and PC+ABS options",
+            "zh": "PC 与 PC+ABS 的选择"
           },
           "body": {
-            "en": "Estimated order quantity, application environment and assembly requirements influence tooling, material choice and production planning.",
-            "zh": "预计数量、应用环境和装配要求会影响模具方案、材料选择和生产计划。"
+            "en": "PC provides impact strength, heat resistance and transparency. PC+ABS combines characteristics of the two materials and can be considered for electronic housings and structural parts.",
+            "zh": "PC 的特点包括抗冲击性、耐热性与透明性。PC+ABS 结合两种材料的特性，可用于电子外壳和结构件。"
           }
         },
         {
           "heading": {
-            "en": "Discuss finishing and packaging",
-            "zh": "沟通表面处理和包装"
+            "en": "Select against the application",
+            "zh": "结合应用进行选型"
           },
           "body": {
-            "en": "Color, printing, laser marking, assembly and packaging should be discussed early because they affect both cost and delivery schedule.",
-            "zh": "颜色、印刷、激光标记、组装和包装应尽早沟通，因为这些会影响成本和交期。"
+            "en": "Application environment, mechanical requirements, appearance and manufacturing needs guide material selection. Send your drawings and requirements so the engineering team can discuss the available options.",
+            "zh": "材料选择应结合使用环境、机械性能要求、外观与制造需求。您可以提供图纸和项目要求，由工程团队协助评估可选方案。"
           }
         }
       ],
-      "image": "industrial-component-08"
+      "date": null
     },
     {
-      "slug": "plastic-mold-development-process",
-      "date": "2026-02-07",
+      "slug": "how-to-select-reliable-injection-molding-manufacturer-china",
+      "category": "industry-insights",
+      "image": "factory-exterior",
       "title": {
-        "en": "Plastic Mold Development Process",
-        "zh": "塑胶模具开发流程"
+        "en": "Selecting A Plastic Injection Molding Manufacturing Partner",
+        "zh": "如何选择塑胶注塑制造合作伙伴"
       },
       "summary": {
-        "en": "Understand how a custom plastic mold moves from product review and DFM to tooling, trial molding and production maintenance.",
-        "zh": "了解定制塑胶模具如何从产品评审、DFM 到开模、试模和量产维护。"
+        "en": "Review manufacturing experience, in-house tooling, engineering communication and quality control when evaluating an OEM or ODM partner.",
+        "zh": "评估 OEM 或 ODM 合作伙伴时，可关注制造经验、自有模具、工程沟通和品质管理。"
       },
       "keywords": {
         "en": [
-          "plastic mold",
-          "mold development",
-          "DFM",
-          "tooling",
-          "trial molding",
-          "mold maintenance"
+          "plastic injection molding manufacturer China",
+          "OEM plastic manufacturer",
+          "custom plastic parts supplier"
         ],
-        "zh": ["塑胶模具", "模具开发", "DFM", "开模", "试模", "模具维护"]
+        "zh": ["中国塑胶注塑制造商", "OEM 塑胶制造商", "定制塑胶件供应商"]
       },
       "sections": [
         {
           "heading": {
-            "en": "DFM before tooling",
-            "zh": "开模前先做 DFM"
+            "en": "Review the manufacturing chain",
+            "zh": "查看完整制造环节"
           },
           "body": {
-            "en": "Design-for-manufacturing review checks wall thickness, draft angle, gate location and assembly risks before cutting steel.",
-            "zh": "可制造性分析会在加工模具前检查壁厚、脱模斜度、进胶位置和装配风险。"
+            "en": "Discuss which stages the supplier can coordinate, from product evaluation and mold development to injection molding, secondary processing, assembly and packaging.",
+            "zh": "可以了解供应商能协同推进哪些环节，包括产品评估、模具开发、注塑、二次加工、组装与包装。"
           }
         },
         {
           "heading": {
-            "en": "Tooling and trial molding",
-            "zh": "模具加工与试模"
+            "en": "Discuss quality and communication",
+            "zh": "沟通品质管理与项目协作"
           },
           "body": {
-            "en": "After mold fabrication, trial molding produces initial samples for dimension review, appearance inspection and functional validation.",
-            "zh": "模具加工完成后，通过试模生产初样，用于尺寸评审、外观检查和功能验证。"
+            "en": "Ask how drawings and project specifications are reviewed and how incoming, process and final inspections are organized. Clear engineering communication helps define the production requirements.",
+            "zh": "可以讨论图纸与规格如何评估，以及来料、过程和出货检验如何组织。清晰的工程沟通有助于明确生产要求。"
           }
         },
         {
           "heading": {
-            "en": "Maintenance supports stable production",
-            "zh": "模具维护保障稳定量产"
+            "en": "Prepare a comparable project brief",
+            "zh": "准备完整的项目资料"
           },
           "body": {
-            "en": "A production mold needs regular maintenance, parameter control and quality feedback to keep parts consistent over repeated orders.",
-            "zh": "量产模具需要定期维护、参数管控和品质反馈，才能在多批次订单中保持产品一致性。"
+            "en": "Provide the same drawings, materials, quantities and finishing requirements when comparing quotations. Include annual demand, packaging and project timing so proposals address the same manufacturing needs.",
+            "zh": "比较报价时，应提供一致的图纸、材料、数量与表面处理要求，并说明年需求量、包装及项目时间安排，使各方方案基于相同的制造需求。"
           }
         }
       ],
-      "image": "insert-molding-06"
+      "date": null
+    },
+    {
+      "slug": "building-a-stronger-team-for-better-customer-service",
+      "category": "factory-updates",
+      "image": "quality-inspection",
+      "title": {
+        "en": "Engineering Support For Custom OEM And ODM Plastic Projects",
+        "zh": "为定制 OEM 与 ODM 塑胶项目提供工程支持"
+      },
+      "summary": {
+        "en": "Product requirements, drawings and application details help engineers assess manufacturability and plan a suitable production approach.",
+        "zh": "产品要求、图纸和应用细节有助于工程团队评估可制造性并制定合适的生产方案。"
+      },
+      "keywords": {
+        "en": ["OEM plastic parts manufacturer", "engineering support", "DFM review"],
+        "zh": ["OEM 塑胶件制造商", "工程支持", "DFM 评估"]
+      },
+      "sections": [
+        {
+          "heading": {
+            "en": "Share drawings, samples or an idea",
+            "zh": "提供图纸、样品或产品构想"
+          },
+          "body": {
+            "en": "He An Xin Plastic supports product structure evaluation, DFM analysis, 3D modeling support, prototype development and mold feasibility assessment.",
+            "zh": "禾安鑫塑胶的工程支持包括产品结构评估、DFM 分析、3D 建模支持、样品开发及模具可行性评估。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Connect engineering to production",
+            "zh": "连接工程开发与制造"
+          },
+          "body": {
+            "en": "The factory coordinates mold manufacturing, injection molding, secondary processing and assembly. Reviewing material and production requirements early helps establish a practical project route.",
+            "zh": "工厂协同推进模具制造、注塑、二次加工及组装。提前评估材料与生产要求，有助于明确项目实施路线。"
+          }
+        },
+        {
+          "heading": {
+            "en": "Prepare the RFQ information",
+            "zh": "准备报价申请资料"
+          },
+          "body": {
+            "en": "Include drawings, quantities, annual volume, material preferences and surface-finish requirements in your RFQ. The engineering team can then discuss project-specific manufacturing solutions.",
+            "zh": "申请报价时，请提供图纸、需求数量、年用量、材料偏好及表面处理要求，便于工程团队讨论适合项目的制造方案。"
+          }
+        }
+      ],
+      "date": null
     }
   ]
 }

@@ -1,46 +1,163 @@
 {
   "company": {
     "name": {
-      "en": "Dongguan Heanxin Hardware & Plastic Products Co., Ltd.",
+      "en": "Dongguan He An Xin Hardware & Plastic Products Co., Ltd.",
       "zh": "东莞市禾安鑫五金塑胶制品有限公司"
     },
-    "shortName": { "en": "Heanxin", "zh": "禾安鑫" },
+    "shortName": {
+      "en": "He An Xin Plastic",
+      "zh": "禾安鑫塑胶"
+    },
+    "brand": "HE AN XIN PLASTIC",
     "tagline": {
-      "en": "Plastic Injection Molding · Mold Development · OEM / ODM",
-      "zh": "塑胶注塑 · 模具开发 · OEM / ODM 代工"
+      "en": "Custom Plastic Injection Molding Manufacturer",
+      "zh": "定制塑胶注塑制造商"
     }
   },
   "contact": {
-    "address": {
-      "en": "Room 101, No. 606 Miaobianwang Road, Shipai Town, Dongguan, Guangdong, China",
-      "zh": "中国广东省东莞市石排镇庙边王路606号101室"
+    "location": {
+      "en": "Dongguan, China",
+      "zh": "中国 · 东莞"
     },
-    "phone": "+86 191 6633 8895",
-    "phoneRaw": "8619166338895",
-    "email": "mia@haxplastic.com",
+    "address": {
+      "en": "No.606 Miaobian Wang Road, Shibai Town, Dongguan City, Guangdong Province, China",
+      "zh": "中国广东省东莞市石排镇庙边王路606号"
+    },
+    "street": "No.606 Miaobian Wang Road, Shibai Town",
+    "city": "Dongguan",
+    "region": "Guangdong",
+    "country": "CN",
+    "phone": "+86 134 1686 2585",
+    "phoneRaw": "8613416862585",
+    "email": "mia@hexplastic.com",
+    "hours": {
+      "en": "Monday - Friday, 8:30 AM - 5:30 PM (GMT+8)",
+      "zh": "周一至周五 8:30 - 17:30（北京时间 GMT+8）"
+    },
+    "responseTime": {
+      "en": "Within 24 Hours",
+      "zh": "24 小时内回复"
+    },
     "mapUrl": "https://uri.amap.com/search?keyword=广东省东莞市石排镇庙边王路606号&src=heanxin&coordinate=gaode&callnative=1"
   },
   "nav": [
-    { "href": "/", "label": { "en": "Home", "zh": "首页" } },
-    { "href": "/about", "label": { "en": "About Us", "zh": "关于我们" } },
-    { "href": "/products", "label": { "en": "Products", "zh": "产品分类" } },
-    { "href": "/capabilities", "label": { "en": "Capabilities", "zh": "制造能力" } },
+    {
+      "href": "/",
+      "label": {
+        "en": "Home",
+        "zh": "首页"
+      }
+    },
+    {
+      "href": "/about",
+      "label": {
+        "en": "About Us",
+        "zh": "关于我们"
+      }
+    },
+    {
+      "href": "/products",
+      "label": {
+        "en": "Products",
+        "zh": "产品中心"
+      }
+    },
+    {
+      "href": "/capabilities",
+      "label": {
+        "en": "Capabilities",
+        "zh": "制造能力"
+      }
+    },
+    {
+      "href": "/industries",
+      "label": {
+        "en": "Industries",
+        "zh": "服务行业"
+      }
+    },
     {
       "href": "/materials-processes",
-      "label": { "en": "Materials & Processes", "zh": "材料工艺" }
+      "label": {
+        "en": "Materials",
+        "zh": "材料工艺"
+      }
     },
-    { "href": "/industries", "label": { "en": "Industries", "zh": "应用行业" } },
-    { "href": "/news", "label": { "en": "News", "zh": "新闻资讯" } },
-    { "href": "/contact", "label": { "en": "Contact Us", "zh": "联系我们" } }
+    {
+      "href": "/news",
+      "label": {
+        "en": "News",
+        "zh": "新闻资讯"
+      }
+    },
+    {
+      "href": "/contact",
+      "label": {
+        "en": "Contact Us",
+        "zh": "联系我们"
+      }
+    }
   ],
   "quoteCta": {
-    "href": "/contact#quote",
-    "label": { "en": "Get a Quote", "zh": "获取报价" }
+    "href": "/get-a-quote",
+    "label": {
+      "en": "Get A Quote",
+      "zh": "获取报价"
+    }
   },
   "footer": {
     "blurb": {
-      "en": "A one-stop manufacturer for plastic injection molding, mold development and hardware-plastic combined parts, serving OEM / ODM customers worldwide.",
-      "zh": "一站式塑胶注塑、模具开发与五金塑胶组合件制造商，为全球 OEM / ODM 客户提供服务。"
+      "en": "Dongguan He An Xin Hardware & Plastic Products Co., Ltd. is a professional custom plastic injection molding manufacturer in China. We provide OEM/ODM solutions including product development, mold manufacturing, injection molding, assembly, and packaging for global customers.",
+      "zh": "东莞市禾安鑫五金塑胶制品有限公司是中国专业的定制塑胶注塑制造商，为全球客户提供涵盖产品开发、模具制造、注塑成型、组装与包装的 OEM/ODM 一站式解决方案。"
+    },
+    "servicesTitle": {
+      "en": "Our Services",
+      "zh": "我们的服务"
+    },
+    "services": [
+      {
+        "href": "/capabilities#injection-molding",
+        "label": {
+          "en": "Plastic Injection Molding",
+          "zh": "塑胶注塑"
+        }
+      },
+      {
+        "href": "/capabilities#mold-manufacturing",
+        "label": {
+          "en": "Mold Manufacturing",
+          "zh": "模具制造"
+        }
+      },
+      {
+        "href": "/capabilities#product-development",
+        "label": {
+          "en": "Product Development",
+          "zh": "产品开发"
+        }
+      },
+      {
+        "href": "/capabilities#assembly-packaging",
+        "label": {
+          "en": "Assembly & Packaging",
+          "zh": "组装与包装"
+        }
+      },
+      {
+        "href": "/get-a-quote",
+        "label": {
+          "en": "OEM/ODM Service",
+          "zh": "OEM/ODM 服务"
+        }
+      }
+    ],
+    "quickLinksTitle": {
+      "en": "Quick Links",
+      "zh": "快速链接"
+    },
+    "contactTitle": {
+      "en": "Contact Us",
+      "zh": "联系我们"
     }
   }
 }

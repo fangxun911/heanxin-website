@@ -1,0 +1,74 @@
+{
+  "remove": {
+    "en": "Remove",
+    "zh": "移除"
+  },
+  "unsupportedType": {
+    "en": "Unsupported file type: {names}.",
+    "zh": "不支持的文件类型：{names}。"
+  },
+  "tooLarge": {
+    "en": "File exceeds {mb}MB: {names}.",
+    "zh": "文件超过 {mb}MB：{names}。"
+  },
+  "readyTitle": {
+    "en": "Your email draft is ready",
+    "zh": "邮件草稿已准备"
+  },
+  "readyBody": {
+    "en": "Open your email draft to review and send it to {email}. You can also copy the complete inquiry below.",
+    "zh": "请打开邮件草稿，核对后发送至 {email}。也可以复制下方的完整询盘。"
+  },
+  "readyBodyWithFiles": {
+    "en": "Open your email draft to review it and manually attach your {count} selected file(s) before sending to {email}. The complete inquiry is available below.",
+    "zh": "请打开邮件草稿核对信息，并手动添加所选的 {count} 个文件，再发送至 {email}。完整询盘内容保留在下方。"
+  },
+  "copy": {
+    "en": "Copy complete inquiry",
+    "zh": "复制完整询盘"
+  },
+  "copied": {
+    "en": "Copied",
+    "zh": "已复制"
+  },
+  "copyFailed": {
+    "en": "Copy failed",
+    "zh": "复制失败"
+  },
+  "openMail": {
+    "en": "Open email draft",
+    "zh": "打开邮件草稿"
+  },
+  "truncated": {
+    "en": "[Open the full inquiry on the website, copy it and paste it here before sending.]",
+    "zh": "[发送前，请复制网页中的完整询盘内容并粘贴至此处。]"
+  },
+  "deliveryNotice": {
+    "en": "Selected files stay in this browser. Please add them manually to your email before sending.",
+    "zh": "所选文件保留在当前浏览器中。发送前，请手动将文件添加到邮件中。"
+  },
+  "directEmail": {
+    "en": "Email your project details and drawings to",
+    "zh": "您可以将项目需求和图纸通过邮件发送至"
+  },
+  "directPhone": {
+    "en": "or call / WhatsApp",
+    "zh": "，或致电 / WhatsApp"
+  },
+  "completeInquiry": {
+    "en": "Complete inquiry",
+    "zh": "完整询盘"
+  },
+  "longMessage": {
+    "en": "For a long inquiry, copy the complete text below and paste it into your email draft.",
+    "zh": "询盘内容较长，请复制下方完整文本并粘贴至邮件草稿。"
+  },
+  "selectedFiles": {
+    "en": "Attachments to add manually",
+    "zh": "需要手动添加的附件"
+  },
+  "noFiles": {
+    "en": "None selected",
+    "zh": "尚未选择"
+  }
+}

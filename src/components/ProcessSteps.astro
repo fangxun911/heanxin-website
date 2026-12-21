@@ -1,0 +1,67 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import Icon from "./Icon.astro";
+import T from "./T.astro";
+
+interface Step {
+  title: LocalizedText;
+  desc?: LocalizedText;
+  icon?: string;
+}
+
+interface Props {
+  steps: Step[];
+  tone?: "light" | "dark";
+}
+
+const { steps, tone = "light" } = Astro.props;
+const dark = tone === "dark";
+---
+
+<ol
+  data-reveal
+  class="relative grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:gap-y-0"
+>
+  <li class="pointer-events-none absolute inset-x-0 top-7 hidden lg:block" aria-hidden="true">
+    <span class:list={["block h-px w-full", dark ? "bg-white/15" : "bg-line"]}>
+      <span class="draw-line bg-ember-500 block h-full w-full"></span>
+    </span>
+  </li>
+  {
+    steps.map((step, index) => (
+      <li class="group relative flex gap-5 lg:block">
+        <span
+          class:list={[
+            "font-display relative z-10 inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full text-lg font-bold ring-4 transition-all duration-300 group-hover:scale-110",
+            dark
+              ? "bg-brand-700 ring-brand-800 group-hover:bg-ember-500 group-hover:text-brand-900 text-white"
+              : "bg-brand-500 ring-white group-hover:bg-ember-500 group-hover:text-brand-900 text-white",
+          ]}
+        >
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        <div class="lg:mt-6 lg:pr-4">
+          {step.icon && (
+            <Icon
+              name={step.icon}
+              class:list={["mb-3 hidden h-6 w-6 lg:block", dark ? "text-ember-300" : "text-brand-400"]}
+            />
+          )}
+          <h3
+            class:list={[
+              "font-display text-lg leading-snug font-semibold",
+              dark ? "text-white" : "text-brand-700",
+            ]}
+          >
+            <T text={step.title} />
+          </h3>
+          {step.desc && (
+            <p class:list={["mt-2 text-sm leading-relaxed", dark ? "text-brand-100/80" : "text-muted"]}>
+              <T text={step.desc} />
+            </p>
+          )}
+        </div>
+      </li>
+    ))
+  }
+</ol>

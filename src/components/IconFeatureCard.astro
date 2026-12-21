@@ -1,62 +1,85 @@
 ---
 import type { LocalizedText } from "../lib/i18n";
+import { url } from "../lib/i18n";
 import Icon from "./Icon.astro";
 import T from "./T.astro";
 
 interface Props {
   icon?: string;
-  no?: string;
   title: LocalizedText;
   desc?: LocalizedText;
-  variant?: "panel" | "row";
+  number?: string;
+  href?: string;
+  variant?: "card" | "dark" | "row";
 }
 
-const { icon, no, title, desc, variant = "panel" } = Astro.props;
-const isRow = variant === "row";
+const { icon, title, desc, number, href, variant = "card" } = Astro.props;
+
+const Tag = href ? "a" : "div";
+const tagProps = href ? { href: href.startsWith("#") ? href : url(href) } : {};
+const shell = {
+  card: "card-base card-interactive bg-white p-7",
+  dark: "rounded-[var(--radius-card)] border border-white/12 bg-white/6 p-7 backdrop-blur-sm transition-colors duration-300 hover:border-spark-400/45 hover:bg-white/10",
+  row: "py-5",
+}[variant];
+const titleColor = variant === "dark" ? "text-white" : "text-brand-700";
+const descColor = variant === "dark" ? "text-brand-100/85" : "text-muted";
+const iconTone =
+  variant === "dark"
+    ? "bg-white/10 text-ember-300 group-hover:bg-ember-500 group-hover:text-brand-900"
+    : "bg-brand-50 text-brand-500 group-hover:bg-ember-500 group-hover:text-brand-900";
 ---
 
-<div
-  data-reveal={isRow ? "left" : "up"}
-  class:list={[
-    "group border-line relative h-full",
-    isRow
-      ? "border-t py-6"
-      : "card-interactive bg-surface overflow-hidden rounded-[var(--radius-card)] border p-6",
-  ]}
+<Tag
+  {...tagProps}
+  data-reveal
+  class:list={["group spotlight relative flex h-full flex-col", shell]}
 >
   {
-    !isRow && (
+    number && (
       <span
-        class="bg-ember-500 absolute inset-x-0 top-0 h-1 origin-left scale-x-0 transition-transform duration-300 group-hover:scale-x-100"
+        class:list={[
+          "font-display pointer-events-none absolute top-4 right-5 text-6xl leading-none font-bold select-none",
+          variant === "dark" ? "text-white/8" : "text-outline opacity-70",
+        ]}
         aria-hidden="true"
-      />
+      >
+        {number}
+      </span>
     )
   }
-  <div class="flex items-start gap-4">
-    {
-      icon && (
-        <div class="bg-brand-500 ring-brand-100 group-hover:bg-ember-500 group-hover:ring-ember-100 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-white ring-4 transition-all duration-200 group-hover:scale-105">
-          <Icon name={icon} class="h-6 w-6" />
-        </div>
-      )
-    }
-    <div class="min-w-0">
-      <h3 class="font-display text-brand-700 text-xl font-semibold">
-        {no && <span class="text-ember-600">{no}) </span>}
-        <T text={title} />
-      </h3>
-    </div>
-  </div>
   {
-    desc && (
-      <p
+    icon && (
+      <span
         class:list={[
-          "text-muted mt-4 text-[15px] leading-relaxed",
-          !isRow && "border-line border-t pt-4",
+          "inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg transition-colors duration-300",
+          iconTone,
         ]}
       >
+        <Icon name={icon} class="h-6 w-6" />
+      </span>
+    )
+  }
+  <h3 class:list={["font-display mt-5 text-xl leading-snug font-semibold", titleColor]}>
+    <T text={title} />
+  </h3>
+  {
+    desc && (
+      <p class:list={["mt-3 text-[15px] leading-relaxed", descColor]}>
         <T text={desc} />
       </p>
     )
   }
-</div>
+  {
+    href && (
+      <span class="text-ember-700 mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold">
+        <span lang="en">Learn more</span>
+        <span lang="zh">了解详情</span>
+        <Icon
+          name="arrowRight"
+          class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5"
+        />
+      </span>
+    )
+  }
+</Tag>

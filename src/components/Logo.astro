@@ -1,0 +1,48 @@
+---
+import { site } from "../lib/i18n";
+
+interface Props {
+  tone?: "light" | "dark";
+  showTagline?: boolean;
+  class?: string;
+}
+
+const { tone = "dark", showTagline = true, class: className = "" } = Astro.props;
+const { company } = site;
+
+const markColor = tone === "dark" ? "text-brand-500" : "text-white";
+const wordColor = tone === "dark" ? "text-brand-800" : "text-white";
+const subColor = tone === "dark" ? "text-muted" : "text-brand-100/80";
+---
+
+<span class:list={["logo inline-flex items-center gap-3", className]}>
+  <svg
+    class:list={["logo__mark h-10 w-11 shrink-0", markColor]}
+    viewBox="0 0 48 40"
+    fill="currentColor"
+    aria-hidden="true"
+  >
+    <path d="M2 3h7v12h6V3h7v34h-7V23H9v14H2z"></path>
+    <path
+      fill-rule="evenodd"
+      d="M24.5 37 33 3h4l8.5 34h-7l-1.4-6h-4.2l-1.4 6zM35 14.5 32.9 24h4.2z"
+    ></path>
+    <rect class="text-ember-500" x="3" y="39" width="42" height="1.4" rx="0.7" fill="currentColor"
+    ></rect>
+  </svg>
+  <span class="leading-none">
+    <span
+      class:list={["font-display block text-lg font-bold tracking-[0.04em] uppercase", wordColor]}
+    >
+      {company.brand}
+    </span>
+    {
+      showTagline && (
+        <span class:list={["mt-1.5 hidden text-[11px] tracking-wide min-[1400px]:block", subColor]}>
+          <span lang="en">{company.tagline.en}</span>
+          <span lang="zh">{company.tagline.zh}</span>
+        </span>
+      )
+    }
+  </span>
+</span>

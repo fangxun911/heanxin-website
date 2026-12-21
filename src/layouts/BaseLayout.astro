@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import theme from "../styles/global.css?raw";
 // Self-hosted Latin fonts — no external Google Fonts request (reliable in China).
 import "@fontsource/outfit/400.css";
 import "@fontsource/outfit/500.css";
@@ -15,28 +16,30 @@ import { site, url } from "../lib/i18n";
 import { ClientRouter } from "astro:transitions";
 
 interface Props {
+  /** Complete <title> text, already including the brand suffix. */
   title: string;
   description: string;
+  keywords?: string[];
   canonicalPath?: string;
 }
 
-const { title, description, canonicalPath } = Astro.props;
+const { title, description, keywords = [], canonicalPath } = Astro.props;
 const { company, contact } = site;
+const themeColor = theme.match(/--color-brand-800:\s*([^;]+);/)?.[1].trim();
 
-const fullTitle = `${title} | ${company.shortName.zh} Heanxin`;
 const canonical = new URL(
   canonicalPath ? url(canonicalPath) : Astro.url.pathname,
   Astro.site
 ).toString();
-const ogImage = new URL(url("og-image.svg"), Astro.site).toString();
+const ogImage = new URL(url("og-image.jpg"), Astro.site).toString();
 const homeUrl = new URL(url("/"), Astro.site).toString();
 const serviceOffers = [
   "Plastic Injection Molding",
-  "Mold Development",
+  "Mold Manufacturing",
   "Insert Molding",
-  "Hardware-Plastic Combined Parts",
+  "Product Development",
   "OEM / ODM Manufacturing",
-  "Assembly and Finishing",
+  "Assembly and Packaging",
 ];
 
 // Structured data helps OEM/ODM buyers find the company via search engines.
@@ -46,18 +49,18 @@ const jsonLd = [
     "@type": "Organization",
     "@id": `${homeUrl}#organization`,
     name: company.name.en,
-    alternateName: company.name.zh,
+    alternateName: [company.name.zh, company.shortName.en],
     url: homeUrl,
     logo: ogImage,
     email: contact.email,
     telephone: contact.phone,
-    description: description,
+    description,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Room 101, No. 606 Miaobianwang Road, Shipai Town",
-      addressLocality: "Dongguan",
-      addressRegion: "Guangdong",
-      addressCountry: "CN",
+      streetAddress: contact.street,
+      addressLocality: contact.city,
+      addressRegion: contact.region,
+      addressCountry: contact.country,
     },
     contactPoint: {
       "@type": "ContactPoint",
@@ -66,6 +69,12 @@ const jsonLd = [
       email: contact.email,
       areaServed: "Worldwide",
       availableLanguage: ["zh-CN", "en"],
+      hoursAvailable: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "08:30",
+        closes: "17:30",
+      },
     },
     makesOffer: serviceOffers,
     hasOfferCatalog: {
@@ -73,23 +82,18 @@ const jsonLd = [
       name: "Plastic injection molding and OEM / ODM services",
       itemListElement: serviceOffers.map((offer) => ({
         "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: offer,
-        },
+        itemOffered: { "@type": "Service", name: offer },
       })),
     },
   },
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: `${company.shortName.en} Website`,
+    name: company.shortName.en,
     alternateName: company.name.zh,
     url: homeUrl,
     inLanguage: ["zh-CN", "en"],
-    publisher: {
-      "@id": `${homeUrl}#organization`,
-    },
+    publisher: { "@id": `${homeUrl}#organization` },
   },
 ];
 ---
@@ -138,19 +142,23 @@ const jsonLd = [
     <link rel="icon" type="image/svg+xml" href={url("favicon.svg")} />
     <link rel="canonical" href={canonical} />
 
-    <title>{fullTitle}</title>
+    <title>{title}</title>
     <meta name="description" content={description} />
+    {keywords.length > 0 && <meta name="keywords" content={keywords.join(", ")} />}
     <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content={themeColor} />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={fullTitle} />
+    <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:site_name" content={company.name.en} />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
     <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Smooth cross-page transitions (progressive enhancement; static HTML
@@ -160,9 +168,10 @@ const jsonLd = [
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
     <a
       href="#main"
-      class="focus:bg-brand-600 sr-only focus:not-sr-only focus:absolute focus:z-50 focus:rounded-md focus:px-4 focus:py-2 focus:text-white"
+      class="focus:bg-brand-600 sr-only focus:not-sr-only focus:absolute focus:z-[80] focus:rounded-md focus:px-4 focus:py-2 focus:text-white"
       >Skip to content</a
     >
     <Header />
@@ -217,17 +226,19 @@ const jsonLd = [
                 var sibs = Array.prototype.filter.call(el.parentElement.children, function (c) {
                   return c.hasAttribute("data-reveal");
                 });
-                var requestedOrder = Number(el.getAttribute("data-reveal-order"));
+                var requestedOrder = el.hasAttribute("data-reveal-order")
+                  ? Number(el.getAttribute("data-reveal-order"))
+                  : NaN;
                 var order = Number.isFinite(requestedOrder)
                   ? requestedOrder
                   : Math.max(0, sibs.indexOf(el));
-                el.style.transitionDelay = Math.min(order, 6) * 70 + "ms";
+                el.style.transitionDelay = Math.min(order, 6) * 80 + "ms";
                 el.classList.add("is-visible");
                 el.removeAttribute("data-reveal-bound");
                 io.unobserve(el);
               });
             },
-            { rootMargin: "0px 0px -10% 0px", threshold: 0.08 }
+            { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
           );
           for (var j = 0; j < els.length; j++) {
             els[j].setAttribute("data-reveal-bound", "");
@@ -238,116 +249,8 @@ const jsonLd = [
         document.addEventListener("astro:page-load", initReveal);
       })();
     </script>
-    <script is:inline>
-      // Product carousel: auto-advance every 5s, infinite loop, prev/next + dots,
-      // swipe, keyboard (←/→), pause on hover/focus/tab-hidden. Re-inits after
-      // each view transition. Honors reduced-motion (no autoplay).
-      (function () {
-        function initCarousels() {
-          var roots = document.querySelectorAll("[data-carousel]:not([data-carousel-ready])");
-          Array.prototype.forEach.call(roots, function (root) {
-            var track = root.querySelector("[data-carousel-track]");
-            var slides = Array.prototype.slice.call(root.querySelectorAll("[data-carousel-slide]"));
-            var dots = Array.prototype.slice.call(root.querySelectorAll("[data-carousel-dot]"));
-            var status = root.querySelector("[data-carousel-status]");
-            var prevBtn = root.querySelector("[data-carousel-prev]");
-            var nextBtn = root.querySelector("[data-carousel-next]");
-            var n = slides.length;
-            if (!track || !n) return;
-            root.setAttribute("data-carousel-ready", "");
-            var index = 0;
-            var timer = null;
-            var reduce =
-              window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-            function update() {
-              for (var i = 0; i < dots.length; i++) {
-                var active = i === index;
-                dots[i].classList.toggle("is-active", active);
-                dots[i].setAttribute("aria-current", active ? "true" : "false");
-              }
-              for (var s = 0; s < slides.length; s++) {
-                slides[s].setAttribute("aria-hidden", s === index ? "false" : "true");
-              }
-              if (status) status.textContent = index + 1 + " / " + n;
-            }
-            function go(i) {
-              index = ((i % n) + n) % n;
-              track.scrollTo({
-                left: index * track.clientWidth,
-                behavior: reduce ? "auto" : "smooth",
-              });
-              update();
-            }
-            function start() {
-              if (reduce || timer) return;
-              timer = setInterval(function () {
-                go(index + 1);
-              }, 5000);
-            }
-            function stop() {
-              if (timer) {
-                clearInterval(timer);
-                timer = null;
-              }
-            }
-            function nav(i) {
-              go(i);
-              stop();
-              start();
-            }
-
-            if (nextBtn)
-              nextBtn.addEventListener("click", function () {
-                nav(index + 1);
-              });
-            if (prevBtn)
-              prevBtn.addEventListener("click", function () {
-                nav(index - 1);
-              });
-            for (var d = 0; d < dots.length; d++) {
-              (function (di) {
-                dots[di].addEventListener("click", function () {
-                  nav(di);
-                });
-              })(d);
-            }
-
-            root.addEventListener("mouseenter", stop);
-            root.addEventListener("mouseleave", start);
-            root.addEventListener("focusin", stop);
-            root.addEventListener("focusout", start);
-            root.addEventListener("keydown", function (e) {
-              if (e.key === "ArrowLeft") nav(index - 1);
-              else if (e.key === "ArrowRight") nav(index + 1);
-            });
-
-            // Keep index in sync when the user swipes/scrolls the track.
-            var st;
-            track.addEventListener("scroll", function () {
-              clearTimeout(st);
-              st = setTimeout(function () {
-                var i = Math.round(track.scrollLeft / track.clientWidth);
-                if (i !== index) {
-                  index = Math.max(0, Math.min(n - 1, i));
-                  update();
-                }
-              }, 120);
-            });
-            window.addEventListener("resize", function () {
-              track.scrollTo({ left: index * track.clientWidth, behavior: "auto" });
-            });
-            document.addEventListener("visibilitychange", function () {
-              if (document.hidden) stop();
-              else start();
-            });
-
-            update();
-            start();
-          });
-        }
-        document.addEventListener("astro:page-load", initCarousels);
-      })();
+    <script>
+      import "../scripts/motion.ts";
     </script>
   </body>
 </html>

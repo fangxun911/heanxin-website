@@ -1,138 +1,225 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import SectionHeader from "../components/SectionHeader.astro";
+import CtaBand from "../components/CtaBand.astro";
 import IconFeatureCard from "../components/IconFeatureCard.astro";
-import ImageHero from "../components/ImageHero.astro";
+import Icon from "../components/Icon.astro";
+import PageHero from "../components/PageHero.astro";
 import ResponsiveImage from "../components/ResponsiveImage.astro";
+import SectionHeader from "../components/SectionHeader.astro";
+import StatStrip from "../components/StatStrip.astro";
 import T from "../components/T.astro";
+import WorldMapDots from "../components/WorldMapDots.astro";
 import about from "../content/about.json";
 import media from "../content/media.json";
-import { url } from "../lib/i18n";
 
 const assets = media.assetMap;
+const [leadParagraph, ...otherParagraphs] = about.who.paragraphs;
+const markets = [
+  { icon: "location", label: about.global.markets[0] },
+  { icon: "location", label: about.global.markets[1] },
+  { icon: "location", label: about.global.markets[2] },
+  { icon: "globe", label: about.global.markets[3] },
+];
+const mapPins = [
+  { left: "16%", top: "25%" },
+  { left: "59%", top: "25%" },
+  { left: "77%", top: "25%" },
+];
 ---
 
 <BaseLayout
-  title="公司简介"
-  description="东莞市禾安鑫五金塑胶制品有限公司是一家专注塑胶注塑、模具开发、嵌件注塑与五金塑胶组合件的一站式 OEM / ODM 制造企业。"
+  title={about.seo.title}
+  description={about.seo.description}
+  keywords={about.seo.keywords}
 >
-  <ImageHero
-    title={about.header.title}
-    subtitle={about.intro.body}
-    image={assets[about.visuals[0]]}
+  <PageHero
+    overlap
+    title={about.hero.title}
+    subtitle={about.hero.subtitle}
+    image={assets[about.hero.image]}
+    ctas={about.hero.ctas}
+    breadcrumb={[{ label: { en: "Home", zh: "首页" }, href: "/" }, { label: about.hero.title }]}
   />
+  <StatStrip overlap items={about.stats} />
 
-  <section class="container-page py-14 sm:py-16">
-    <div class="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:items-start 2xl:gap-16">
-      <div data-reveal="left" class="lg:sticky lg:top-28">
-        <SectionHeader
-          eyebrow={about.profile.eyebrow}
-          title={about.profile.title}
-          align="left"
-          size="section"
+  <section class="container-page py-20 lg:py-28">
+    <div class="grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center xl:gap-20">
+      <div data-reveal="left" class="relative pb-8 pl-4 sm:pl-6">
+        <span
+          class="border-ember-500 absolute bottom-0 left-0 h-32 w-32 rounded-bl-[var(--radius-card)] border-b-2 border-l-2"
+          aria-hidden="true"></span>
+        <ResponsiveImage
+          image={assets[about.who.image]}
+          aspect="photo"
+          class="rounded-[var(--radius-card)] shadow-[var(--shadow-lift)]"
+          sizes="(min-width: 1024px) 42vw, 100vw"
+          widths={[480, 768, 1024, 1448]}
         />
       </div>
-      <div data-reveal="right" class="content-measure text-muted space-y-5 leading-relaxed">
+      <div data-reveal="right">
+        <SectionHeader eyebrow={about.who.eyebrow} title={about.who.title} align="left" />
+        <p
+          class="text-brand-700 mt-7 border-l-4 border-[var(--color-ember-500)] pl-5 text-lg leading-relaxed font-medium"
+        >
+          <T text={about.who.lead} />
+        </p>
+        <h3 class="font-display text-brand-700 mt-8 text-xl font-semibold">
+          <T text={about.who.subtitle} />
+        </h3>
+        <div class="text-muted mt-4 space-y-4 leading-relaxed">
+          <p><T text={leadParagraph} /></p>
+          {
+            otherParagraphs.map((paragraph) => (
+              <p>
+                <T text={paragraph} />
+              </p>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-deep relative overflow-hidden py-20 text-white lg:py-24">
+    <div class="bg-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true"></div>
+    <div class="container-page relative">
+      <SectionHeader eyebrow={about.values.eyebrow} title={about.values.title} tone="dark" />
+      <div class="mt-14 grid gap-6 lg:grid-cols-2">
         {
-          about.profile.paragraphs.map((paragraph) => (
-            <p>
-              <T text={paragraph} />
-            </p>
+          [about.values.mission, about.values.vision].map((item) => (
+            <article
+              data-reveal
+              class="group spotlight relative overflow-hidden rounded-[var(--radius-card)] border border-white/12 bg-white/6 p-8 backdrop-blur-sm sm:p-10"
+            >
+              <Icon
+                name={item.icon}
+                class="absolute -top-6 -right-6 h-44 w-44 text-white/6 transition-transform duration-700 group-hover:rotate-12"
+              />
+              <p class="eyebrow text-ember-300 relative">
+                <T text={item.label} />
+              </p>
+              <h3 class="font-display relative mt-4 text-2xl leading-snug font-semibold sm:text-3xl">
+                <T text={item.title} />
+              </h3>
+              <p class="text-brand-100/85 relative mt-4 leading-relaxed">
+                <T text={item.desc} />
+              </p>
+            </article>
+          ))
+        }
+      </div>
+      <p class="eyebrow text-ember-300 mt-12">
+        <T text={about.values.valuesLabel} />
+      </p>
+      <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          about.values.items.map((item) => (
+            <IconFeatureCard variant="dark" icon={item.icon} title={item.title} desc={item.desc} />
           ))
         }
       </div>
     </div>
   </section>
 
-  <section class="section-tint border-line border-y py-14 sm:py-16">
-    <div class="container-wide">
-      <SectionHeader
-        eyebrow={about.facilities.eyebrow}
-        title={about.facilities.title}
-        align="left"
-      />
-      <div class="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        {
-          about.workshops.map((w) => (
-            <div data-reveal="scale" class="border-line group overflow-hidden border bg-white p-3">
+  <section class="container-wide py-20 lg:py-28">
+    <SectionHeader eyebrow={about.factory.eyebrow} title={about.factory.title} />
+    <p class="text-muted mx-auto mt-5 max-w-2xl text-center text-lg">
+      <T text={about.factory.intro} />
+    </p>
+    <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {
+        about.factory.items.map((item, index) => (
+          <article
+            data-reveal
+            class="group relative overflow-hidden rounded-[var(--radius-card)] shadow-[var(--shadow-card)]"
+          >
+            <div class="img-zoom">
               <ResponsiveImage
-                image={assets[w.image]}
-                aspect="video"
-                fit="contain"
-                class="bg-white"
-                imgClass="transition duration-500 group-hover:scale-105"
-                sizes="(min-width: 1536px) 24vw, (min-width: 1024px) 25vw, 50vw"
+                image={assets[item.image]}
+                aspect="portrait"
+                sizes="(min-width: 1024px) 24vw, (min-width: 640px) 46vw, 100vw"
+                widths={[480, 640, 800, 1024]}
               />
             </div>
-          ))
-        }
-      </div>
-      <div class="mt-10 grid gap-x-8 sm:grid-cols-3">
-        {
-          about.stats.map((s) => (
-            <IconFeatureCard variant="row" icon={s.icon} title={s.title} desc={s.desc} />
-          ))
-        }
-      </div>
-    </div>
-  </section>
-
-  <section class="py-14 sm:py-16">
-    <div class="container-page">
-      <SectionHeader
-        eyebrow={about.capabilities.eyebrow}
-        title={about.capabilities.title}
-        align="left"
-      />
-      <div class="mt-10 grid gap-x-8 sm:grid-cols-2">
-        {
-          about.capabilities.items.map((item) => (
-            <IconFeatureCard variant="row" icon={item.icon} title={item.title} desc={item.desc} />
-          ))
-        }
-      </div>
-    </div>
-  </section>
-
-  <section class="border-line container-page border-t py-14 sm:py-16">
-    <SectionHeader eyebrow={about.advantages.eyebrow} title={about.advantages.title} align="left" />
-    <div class="mt-10 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5">
-      {
-        about.advantages.items.map((item) => (
-          <IconFeatureCard variant="row" icon={item.icon} title={item.title} desc={item.desc} />
+            <div
+              class="from-brand-900/92 via-brand-900/40 absolute inset-0 bg-gradient-to-t to-transparent"
+              aria-hidden="true"
+            />
+            <span
+              class="font-display text-outline absolute top-4 left-5 text-5xl font-bold"
+              aria-hidden="true"
+            >
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <div class="absolute inset-x-0 bottom-0 p-6 text-white">
+              <span
+                class="bg-ember-500 mb-4 block h-1 w-10 transition-all duration-500 group-hover:w-20"
+                aria-hidden="true"
+              />
+              <h3 class="font-display text-xl font-semibold">
+                <T text={item.title} />
+              </h3>
+              <p class="text-brand-100/90 mt-2 text-sm leading-relaxed">
+                <T text={item.desc} />
+              </p>
+            </div>
+          </article>
         ))
       }
     </div>
   </section>
 
-  <section class="bg-deep py-14 text-white">
-    <div class="container-wide">
-      <div class="grid gap-8 lg:grid-cols-[1fr_1.2fr] lg:items-center">
-        <SectionHeader
-          eyebrow={about.cooperation.eyebrow}
-          title={about.cooperation.title}
-          subtitle={about.cooperation.desc}
-          align="left"
-          tone="dark"
-        />
-        <div>
-          <div class="flex flex-wrap gap-2.5">
-            {
-              about.cooperation.industries.map((industry) => (
-                <span class="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm font-semibold text-white">
-                  <T text={industry} />
-                </span>
-              ))
-            }
-          </div>
-          <a
-            href={url("/contact#quote")}
-            class="bg-ember-500 hover:bg-ember-600 mt-8 inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5"
-          >
-            <T text={about.cooperation.button} />
-          </a>
-        </div>
+  <section class="section-tint border-line border-y py-20 lg:py-24">
+    <div class="container-page grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+      <div data-reveal="left">
+        <SectionHeader eyebrow={about.global.eyebrow} title={about.global.title} align="left" />
+        <p class="text-muted mt-6 text-lg leading-relaxed">
+          <T text={about.global.desc} />
+        </p>
+        <p class="text-brand-700 mt-6 text-sm font-semibold">
+          <T text={about.global.exportLabel} />
+        </p>
+        <ul class="mt-4 flex flex-wrap gap-3">
+          {
+            markets.map((market) => (
+              <li class="border-brand-100 text-brand-700 inline-flex items-center gap-2 rounded-full border bg-white px-4 py-2 text-sm font-semibold shadow-sm">
+                <Icon name={market.icon} class="text-ember-600 h-4 w-4" />
+                <T text={market.label} />
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div data-reveal="right" class="relative">
+        <WorldMapDots class="text-brand-300 h-auto w-full" />
+        {
+          mapPins.map((pin, index) => (
+            <span
+              class="absolute -translate-x-1/2 -translate-y-1/2"
+              style={`left:${pin.left};top:${pin.top}`}
+              aria-hidden="true"
+            >
+              <span class="bg-ember-500/40 absolute inset-0 h-3 w-3 rounded-full" />
+              <span class="bg-ember-500 relative block h-3 w-3 rounded-full ring-4 ring-white" />
+            </span>
+          ))
+        }
+        <span
+          class="absolute -translate-x-1/2 -translate-y-1/2"
+          style="left:83%;top:42%"
+          aria-hidden="true"
+        >
+          <span class="bg-brand-500/40 absolute inset-0 h-4 w-4 rounded-full"></span>
+          <span class="bg-brand-500 relative block h-4 w-4 rounded-full ring-4 ring-white"></span>
+        </span>
       </div>
     </div>
   </section>
+
+  <CtaBand
+    title={about.cta.title}
+    desc={about.cta.desc}
+    primary={about.cta.primary}
+    secondary={about.cta.secondary}
+  />
 </BaseLayout>

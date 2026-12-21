@@ -1,0 +1,121 @@
+---
+import type { LocalizedText } from "../lib/i18n";
+import { url } from "../lib/i18n";
+import Icon from "./Icon.astro";
+import ResponsiveImage from "./ResponsiveImage.astro";
+import PhotoPlaceholder from "./PhotoPlaceholder.astro";
+import T from "./T.astro";
+
+interface ImageAsset {
+  src: string;
+  width: number;
+  height: number;
+  alt: LocalizedText;
+}
+
+interface Props {
+  image?: ImageAsset | null;
+  title: LocalizedText;
+  desc?: LocalizedText;
+  number?: string;
+  icon?: string;
+  href?: string;
+  linkLabel?: LocalizedText;
+  aspect?: "square" | "video" | "photo";
+  fit?: "cover" | "contain";
+  bg?: "surface" | "white";
+  sizes?: string;
+  revealOrder?: number;
+  compact?: boolean;
+}
+
+const {
+  image,
+  title,
+  desc,
+  number,
+  icon,
+  href,
+  linkLabel,
+  aspect = "photo",
+  fit = "cover",
+  bg = "surface",
+  sizes = "(min-width: 1280px) 24vw, (min-width: 768px) 46vw, 100vw",
+  revealOrder,
+  compact = false,
+} = Astro.props;
+
+const Tag = href ? "a" : "div";
+const tagProps = href ? { href: href.startsWith("#") ? href : url(href) } : {};
+---
+
+<Tag
+  {...tagProps}
+  data-reveal
+  data-reveal-order={revealOrder}
+  class="group card-base card-interactive spotlight flex h-full flex-col overflow-hidden"
+>
+  <div class="img-zoom relative">
+    {
+      image ? (
+        <ResponsiveImage
+          image={image}
+          aspect={aspect}
+          fit={fit}
+          bg={bg}
+          sizes={sizes}
+          widths={[320, 480, 640, 800]}
+        />
+      ) : (
+        <PhotoPlaceholder alt={title} ratio={aspect === "photo" ? "video" : aspect} />
+      )
+    }
+    {
+      number && (
+        <span class="font-display bg-brand-800/90 absolute top-4 left-4 inline-flex h-9 min-w-9 items-center justify-center rounded-full px-2 text-sm font-bold text-white backdrop-blur">
+          {number}
+        </span>
+      )
+    }
+    <span
+      class="bg-ember-500 absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 transition-transform duration-500 group-hover:scale-x-100"
+      aria-hidden="true"></span>
+  </div>
+  <div class:list={["flex flex-1 flex-col", compact ? "p-4 sm:p-6" : "p-6"]}>
+    <div class="flex items-start gap-3">
+      {
+        icon && (
+          <span class="bg-brand-50 text-brand-500 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg">
+            <Icon name={icon} class="h-5 w-5" />
+          </span>
+        )
+      }
+      <h3
+        class:list={[
+          "font-display text-brand-700 group-hover:text-brand-500 leading-snug font-semibold transition-colors",
+          compact ? "text-base sm:text-xl" : "text-xl",
+        ]}
+      >
+        <T text={title} />
+      </h3>
+    </div>
+    {
+      desc && (
+        <p class="text-muted mt-3 text-[15px] leading-relaxed">
+          <T text={desc} />
+        </p>
+      )
+    }
+    {
+      href && linkLabel && (
+        <span class="text-ember-700 mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold">
+          <T text={linkLabel} />
+          <Icon
+            name="arrowRight"
+            class="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1.5"
+          />
+        </span>
+      )
+    }
+  </div>
+</Tag>

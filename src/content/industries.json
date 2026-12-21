@@ -1,114 +1,216 @@
 {
-  "header": {
-    "eyebrow": {
-      "en": "Applications",
-      "zh": "应用领域"
-    },
+  "seo": {
+    "title": "Industries We Serve | Custom Plastic Injection Molding for Electronics, Automotive & More",
+    "description": "He An Xin Plastic provides custom plastic injection molding for electronics, industrial equipment, smart appliances, automotive electronics, medical and healthcare products, display cases and collectibles.",
+    "keywords": [
+      "electronics plastic parts manufacturer",
+      "industrial equipment plastic components",
+      "smart home plastic parts supplier",
+      "automotive plastic injection molding",
+      "consumer product plastic parts",
+      "collectible display case manufacturer"
+    ]
+  },
+  "hero": {
     "title": {
       "en": "Industries We Serve",
-      "zh": "服务的行业领域"
+      "zh": "我们服务的行业"
     },
     "subtitle": {
-      "en": "Our custom plastic and hardware parts power products across many sectors.",
-      "zh": "我们的定制塑胶与五金零件广泛应用于多个行业。"
+      "en": "With professional plastic injection molding, mold manufacturing, and OEM/ODM capabilities, we provide customized plastic manufacturing solutions for customers across different industries.",
+      "zh": "凭借专业的塑胶注塑制造及 OEM/ODM 能力，我们为不同行业客户提供定制化塑胶制造解决方案。"
+    },
+    "image": "hero-workshop",
+    "ctas": [
+      {
+        "label": {
+          "en": "Discuss Your Project",
+          "zh": "洽谈您的项目"
+        },
+        "href": "/get-a-quote",
+        "icon": "chat",
+        "variant": "ember"
+      }
+    ]
+  },
+  "section": {
+    "eyebrow": {
+      "en": "Industries",
+      "zh": "服务行业"
+    },
+    "title": {
+      "en": "Customized Plastic Solutions For Different Industries",
+      "zh": "面向不同行业的塑胶制造解决方案"
+    },
+    "related": {
+      "en": "View Related Products",
+      "zh": "查看相关产品"
     }
   },
-  "industries": [
+  "items": [
     {
-      "icon": "chip",
+      "no": "01",
+      "icon": "signal",
+      "image": "electronics-group",
+      "href": "/products#plastic-electronic-enclosures",
       "title": {
-        "en": "Electronic Devices",
-        "zh": "电子设备"
-      },
-      "alt": {
-        "en": "Electronic device plastic housing application",
-        "zh": "电子设备塑胶外壳应用"
+        "en": "Electronics & Communication",
+        "zh": "电子与通讯"
       },
       "desc": {
-        "en": "Plastic housings and structural parts for electronics, smart products, communication equipment, adapters, controllers and sensors.",
-        "zh": "可为电子设备、智能产品、通信设备、电源适配器、控制器及传感器等产品提供塑胶外壳和结构件。"
-      },
-      "image": "electronic-housing-06"
+        "en": "Custom plastic enclosures and components for electronic and communication equipment.",
+        "zh": "为电子及通讯设备定制生产塑料外壳和零部件。"
+      }
     },
     {
+      "no": "02",
       "icon": "control",
+      "image": "cover-industrial",
+      "href": "/products#industrial-plastic-components",
       "title": {
-        "en": "Industrial Control",
-        "zh": "工业控制"
-      },
-      "alt": {
-        "en": "Industrial control plastic component application",
-        "zh": "工业控制塑胶零部件应用"
+        "en": "Industrial Equipment",
+        "zh": "工业设备"
       },
       "desc": {
-        "en": "Durable molded parts for automation equipment, control systems, instruments, electrical devices, switches and panels.",
-        "zh": "适用于自动化设备、控制系统、仪器仪表、电气设备、开关、面板及工业零部件。"
-      },
-      "image": "industrial-component-08"
+        "en": "Custom plastic enclosure design and manufacturing for industrial equipment and control systems.",
+        "zh": "为工业设备及控制系统设计和生产定制塑料外壳。"
+      }
     },
     {
+      "no": "03",
       "icon": "home",
+      "image": "cover-smart-home",
+      "href": "/products#smart-home-small-appliance-parts",
       "title": {
-        "en": "Smart Home",
-        "zh": "智能家居"
-      },
-      "alt": {
-        "en": "Smart home plastic part application",
-        "zh": "智能家居塑胶件应用"
+        "en": "Smart Appliances & Home Storage",
+        "zh": "智能小家电及家庭收纳"
       },
       "desc": {
-        "en": "Plastic shells and internal parts for smart switches, smart sockets, thermostats and connected home devices.",
-        "zh": "可制造智能开关、智能插座、温控器及智能家居设备的塑胶外壳和内部结构件。"
-      },
-      "image": "smart-home-appliance-03"
+        "en": "Custom plastic parts and enclosures for smart appliances and home storage products.",
+        "zh": "为智能小家电及家庭收纳产品定制生产塑料外壳和零部件。"
+      }
     },
     {
-      "icon": "appliance",
-      "title": {
-        "en": "Small Appliances",
-        "zh": "小型家电"
-      },
-      "alt": {
-        "en": "Small appliance plastic component application",
-        "zh": "小型家电塑胶配件应用"
-      },
-      "desc": {
-        "en": "Reliable molded housings, panels, buttons and internal supports for small appliance products.",
-        "zh": "为小型家电产品提供可靠外壳、面板、按键和内部支撑件。"
-      },
-      "image": "custom-plastic-06"
-    },
-    {
+      "no": "04",
       "icon": "car",
+      "image": "cover-automotive",
+      "href": "/products#automotive-electronics-components",
       "title": {
-        "en": "Automotive Electronics",
-        "zh": "汽车电子"
-      },
-      "alt": {
-        "en": "Automotive electronics plastic component application",
-        "zh": "汽车电子塑胶配件应用"
+        "en": "Automotive Electronics & Plastic Components",
+        "zh": "汽车电子及塑胶零部件"
       },
       "desc": {
-        "en": "Custom plastic parts for automotive electronics, sensors, connectors, wire protection, brackets, clips and small functional parts.",
-        "zh": "支持汽车电子、传感器、连接器、线束保护件、支架、卡扣及小型功能件的塑胶定制生产。"
-      },
-      "image": "automotive-component-08"
+        "en": "Custom plastic enclosures and components for automotive electronics and related applications.",
+        "zh": "为汽车电子及相关应用定制生产塑料外壳和零部件。"
+      }
     },
     {
+      "no": "05",
       "icon": "medical",
+      "image": null,
+      "href": "/products#plastic-electronic-enclosures",
       "title": {
-        "en": "Medical & Health",
-        "zh": "医疗健康"
-      },
-      "alt": {
-        "en": "Medical and health device plastic housing application",
-        "zh": "医疗健康设备塑胶外壳应用"
+        "en": "Medical & Healthcare Products",
+        "zh": "医疗及健康用品"
       },
       "desc": {
-        "en": "Plastic housings and components for medical, beauty, testing, therapy and home health products.",
-        "zh": "为医疗健康设备、美容仪器、检测仪器、理疗设备及家用健康产品提供塑胶外壳和结构件。"
+        "en": "Custom plastic enclosures and components for medical and healthcare product development.",
+        "zh": "为医疗及健康用品开发定制塑料外壳和零部件。"
+      }
+    },
+    {
+      "no": "06",
+      "icon": "display",
+      "image": "cover-display",
+      "href": "/products#display-boxes",
+      "title": {
+        "en": "Display & Collectibles",
+        "zh": "展示及收藏品"
       },
-      "image": "custom-plastic-05"
+      "desc": {
+        "en": "Custom clear display cases for models, collectibles and retail displays.",
+        "zh": "为模型、收藏品及零售陈列定制透明展示盒。"
+      }
     }
-  ]
+  ],
+  "why": {
+    "eyebrow": {
+      "en": "Why Us",
+      "zh": "选择我们的理由"
+    },
+    "title": {
+      "en": "Why Choose Us For Your Industry?",
+      "zh": "为什么客户选择我们"
+    },
+    "items": [
+      {
+        "icon": "factory",
+        "title": {
+          "en": "One-stop Manufacturing Solution",
+          "zh": "一站式制造方案"
+        },
+        "desc": {
+          "en": "From mold development to final production, we provide complete manufacturing services.",
+          "zh": "从模具开发到产品交付，一站式制造服务。"
+        }
+      },
+      {
+        "icon": "drawing",
+        "title": {
+          "en": "Engineering Support",
+          "zh": "工程支持"
+        },
+        "desc": {
+          "en": "Professional engineering support helps optimize product design and manufacturing efficiency.",
+          "zh": "专业工程支持，优化产品结构和生产效率。"
+        }
+      },
+      {
+        "icon": "handshake",
+        "title": {
+          "en": "Flexible OEM/ODM Cooperation",
+          "zh": "灵活的 OEM/ODM 合作"
+        },
+        "desc": {
+          "en": "Supporting different project stages from prototype to mass production.",
+          "zh": "支持从样品开发到批量生产。"
+        }
+      },
+      {
+        "icon": "shield",
+        "title": {
+          "en": "Stable Production Capability",
+          "zh": "稳定的生产能力"
+        },
+        "desc": {
+          "en": "Reliable equipment, production management, and quality control ensure consistent delivery.",
+          "zh": "稳定设备、生产管理和品质控制，保证持续交付。"
+        }
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Looking For A Reliable Plastic Manufacturing Partner?",
+      "zh": "正在寻找可靠的塑胶制造合作伙伴？"
+    },
+    "desc": {
+      "en": "Tell us about your industry and application. Our engineering team will respond with a suitable manufacturing plan and quotation.",
+      "zh": "请告诉我们您的行业与应用场景，我们的工程团队将为您提供合适的制造方案与报价。"
+    },
+    "primary": {
+      "label": {
+        "en": "Get A Quote",
+        "zh": "获取报价"
+      },
+      "href": "/get-a-quote"
+    },
+    "secondary": {
+      "label": {
+        "en": "Contact Us",
+        "zh": "联系我们"
+      },
+      "href": "/contact"
+    }
+  }
 }
